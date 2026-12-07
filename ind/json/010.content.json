@@ -2445,6 +2445,18 @@
 "end_ref_usfm": "2KI 18:37"
 },
 {
+"start_ref": "12019029",
+"start_ref_usfm": "2KI 19:29",
+"end_ref": "12019037",
+"end_ref_usfm": "2KI 19:37"
+},
+{
+"start_ref": "12025008",
+"start_ref_usfm": "2KI 25:8",
+"end_ref": "12025021",
+"end_ref_usfm": "2KI 25:21"
+},
+{
 "start_ref": "13027025",
 "start_ref_usfm": "1CH 27:25",
 "end_ref": "13027031",
@@ -2577,7 +2589,7 @@
 {
 "id": "flora:Vine",
 "type": "flora",
-"confidence": 0.617,
+"confidence": 0.6142,
 "match_method": "scored",
 "preferred_label": "pokok anggur"
 }
@@ -3564,6 +3576,42 @@
 "end_ref_usfm": "2KI 17:23"
 },
 {
+"start_ref": "12021001",
+"start_ref_usfm": "2KI 21:1",
+"end_ref": "12021009",
+"end_ref_usfm": "2KI 21:9"
+},
+{
+"start_ref": "12021010",
+"start_ref_usfm": "2KI 21:10",
+"end_ref": "12021018",
+"end_ref_usfm": "2KI 21:18"
+},
+{
+"start_ref": "12021019",
+"start_ref_usfm": "2KI 21:19",
+"end_ref": "12021026",
+"end_ref_usfm": "2KI 21:26"
+},
+{
+"start_ref": "12023031",
+"start_ref_usfm": "2KI 23:31",
+"end_ref": "12024007",
+"end_ref_usfm": "2KI 24:7"
+},
+{
+"start_ref": "12024008",
+"start_ref_usfm": "2KI 24:8",
+"end_ref": "12024017",
+"end_ref_usfm": "2KI 24:17"
+},
+{
+"start_ref": "12024018",
+"start_ref_usfm": "2KI 24:18",
+"end_ref": "12025007",
+"end_ref_usfm": "2KI 25:7"
+},
+{
 "start_ref": "13002001",
 "start_ref_usfm": "1CH 2:1",
 "end_ref": "13002008",
@@ -3724,42 +3772,6 @@
 "start_ref_usfm": "MAT 24:45",
 "end_ref": "40024051",
 "end_ref_usfm": "MAT 24:51"
-},
-{
-"start_ref": "41007014",
-"start_ref_usfm": "MRK 7:14",
-"end_ref": "41007023",
-"end_ref_usfm": "MRK 7:23"
-},
-{
-"start_ref": "42013022",
-"start_ref_usfm": "LUK 13:22",
-"end_ref": "42013030",
-"end_ref_usfm": "LUK 13:30"
-},
-{
-"start_ref": "43003009",
-"start_ref_usfm": "JHN 3:9",
-"end_ref": "43003021",
-"end_ref_usfm": "JHN 3:21"
-},
-{
-"start_ref": "43007001",
-"start_ref_usfm": "JHN 7:1",
-"end_ref": "43007010",
-"end_ref_usfm": "JHN 7:10"
-},
-{
-"start_ref": "44001006",
-"start_ref_usfm": "ACT 1:6",
-"end_ref": "44001011",
-"end_ref_usfm": "ACT 1:11"
-},
-{
-"start_ref": "46010001",
-"start_ref_usfm": "1CO 10:1",
-"end_ref": "46010013",
-"end_ref_usfm": "1CO 10:13"
 }
 ],
 "resource": [
@@ -5806,6 +5818,18 @@
 "end_ref_usfm": "2KI 19:19"
 },
 {
+"start_ref": "12019029",
+"start_ref_usfm": "2KI 19:29",
+"end_ref": "12019037",
+"end_ref_usfm": "2KI 19:37"
+},
+{
+"start_ref": "12020012",
+"start_ref_usfm": "2KI 20:12",
+"end_ref": "12020021",
+"end_ref_usfm": "2KI 20:21"
+},
+{
 "start_ref": "13011010",
 "start_ref_usfm": "1CH 11:10",
 "end_ref": "13011019",
@@ -6206,18 +6230,6 @@
 "start_ref_usfm": "LUK 21:5",
 "end_ref": "42021011",
 "end_ref_usfm": "LUK 21:11"
-},
-{
-"start_ref": "42022024",
-"start_ref_usfm": "LUK 22:24",
-"end_ref": "42022038",
-"end_ref_usfm": "LUK 22:38"
-},
-{
-"start_ref": "42023026",
-"start_ref_usfm": "LUK 23:26",
-"end_ref": "42023043",
-"end_ref_usfm": "LUK 23:43"
 }
 ],
 "resource": [
@@ -7349,6 +7361,12 @@
 "end_ref_usfm": "2KI 11:12"
 },
 {
+"start_ref": "12023001",
+"start_ref_usfm": "2KI 23:1",
+"end_ref": "12023007",
+"end_ref_usfm": "2KI 23:7"
+},
+{
 "start_ref": "13029010",
 "start_ref_usfm": "1CH 29:10",
 "end_ref": "13029020",
@@ -7552,7 +7570,7 @@
 {
 "id": "keyterm:Witness.2",
 "type": "keyterm",
-"confidence": 0.5672,
+"confidence": 0.5677,
 "match_method": "scored",
 "preferred_label": "kesaksian"
 }
@@ -8345,6 +8363,12 @@
 "end_ref_usfm": "2KI 10:36"
 },
 {
+"start_ref": "12015008",
+"start_ref_usfm": "2KI 15:8",
+"end_ref": "12015016",
+"end_ref_usfm": "2KI 15:16"
+},
+{
 "start_ref": "12017007",
 "start_ref_usfm": "2KI 17:7",
 "end_ref": "12017023",
@@ -8355,6 +8379,12 @@
 "start_ref_usfm": "2KI 17:24",
 "end_ref": "12017041",
 "end_ref_usfm": "2KI 17:41"
+},
+{
+"start_ref": "12020012",
+"start_ref_usfm": "2KI 20:12",
+"end_ref": "12020021",
+"end_ref_usfm": "2KI 20:21"
 },
 {
 "start_ref": "13001001",
@@ -8565,18 +8595,6 @@
 "start_ref_usfm": "1CH 24:1",
 "end_ref": "13024019",
 "end_ref_usfm": "1CH 24:19"
-},
-{
-"start_ref": "13024020",
-"start_ref_usfm": "1CH 24:20",
-"end_ref": "13024031",
-"end_ref_usfm": "1CH 24:31"
-},
-{
-"start_ref": "13026001",
-"start_ref_usfm": "1CH 26:1",
-"end_ref": "13026019",
-"end_ref_usfm": "1CH 26:19"
 }
 ],
 "resource": [],
@@ -9502,6 +9520,12 @@
 "end_ref_usfm": "2KI 12:16"
 },
 {
+"start_ref": "12014001",
+"start_ref_usfm": "2KI 14:1",
+"end_ref": "12014007",
+"end_ref_usfm": "2KI 14:7"
+},
+{
 "start_ref": "12015001",
 "start_ref_usfm": "2KI 15:1",
 "end_ref": "12015007",
@@ -9520,10 +9544,28 @@
 "end_ref_usfm": "2KI 16:9"
 },
 {
+"start_ref": "12017007",
+"start_ref_usfm": "2KI 17:7",
+"end_ref": "12017023",
+"end_ref_usfm": "2KI 17:23"
+},
+{
 "start_ref": "12017024",
 "start_ref_usfm": "2KI 17:24",
 "end_ref": "12017041",
 "end_ref_usfm": "2KI 17:41"
+},
+{
+"start_ref": "12021001",
+"start_ref_usfm": "2KI 21:1",
+"end_ref": "12021009",
+"end_ref_usfm": "2KI 21:9"
+},
+{
+"start_ref": "12023008",
+"start_ref_usfm": "2KI 23:8",
+"end_ref": "12023014",
+"end_ref_usfm": "2KI 23:14"
 },
 {
 "start_ref": "13015025",
@@ -9566,30 +9608,6 @@
 "start_ref_usfm": "2CH 11:13",
 "end_ref": "14011017",
 "end_ref_usfm": "2CH 11:17"
-},
-{
-"start_ref": "14015001",
-"start_ref_usfm": "2CH 15:1",
-"end_ref": "14015019",
-"end_ref_usfm": "2CH 15:19"
-},
-{
-"start_ref": "14025014",
-"start_ref_usfm": "2CH 25:14",
-"end_ref": "14025028",
-"end_ref_usfm": "2CH 25:28"
-},
-{
-"start_ref": "14028001",
-"start_ref_usfm": "2CH 28:1",
-"end_ref": "14028008",
-"end_ref_usfm": "2CH 28:8"
-},
-{
-"start_ref": "14028016",
-"start_ref_usfm": "2CH 28:16",
-"end_ref": "14028027",
-"end_ref_usfm": "2CH 28:27"
 }
 ],
 "resource": [
@@ -9724,7 +9742,7 @@
 {
 "id": "keyterm:Slaughtering",
 "type": "keyterm",
-"confidence": 0.5747,
+"confidence": 0.575,
 "match_method": "scored",
 "preferred_label": "penyembelihan kurban"
 }
@@ -10218,12 +10236,6 @@
 "end_ref_usfm": "2KI 10:27"
 },
 {
-"start_ref": "12015001",
-"start_ref_usfm": "2KI 15:1",
-"end_ref": "12015007",
-"end_ref_usfm": "2KI 15:7"
-},
-{
 "start_ref": "12016010",
 "start_ref_usfm": "2KI 16:10",
 "end_ref": "12016020",
@@ -10342,6 +10354,12 @@
 "start_ref_usfm": "2CH 29:31",
 "end_ref": "14029036",
 "end_ref_usfm": "2CH 29:36"
+},
+{
+"start_ref": "14030013",
+"start_ref_usfm": "2CH 30:13",
+"end_ref": "14030020",
+"end_ref_usfm": "2CH 30:20"
 }
 ],
 "resource": [
@@ -11776,6 +11794,12 @@
 "end_ref_usfm": "2KI 12:21"
 },
 {
+"start_ref": "12019020",
+"start_ref_usfm": "2KI 19:20",
+"end_ref": "12019028",
+"end_ref_usfm": "2KI 19:28"
+},
+{
 "start_ref": "13009028",
 "start_ref_usfm": "1CH 9:28",
 "end_ref": "13009034",
@@ -11786,12 +11810,6 @@
 "start_ref_usfm": "1CH 16:8",
 "end_ref": "13016013",
 "end_ref_usfm": "1CH 16:13"
-},
-{
-"start_ref": "13016023",
-"start_ref_usfm": "1CH 16:23",
-"end_ref": "13016033",
-"end_ref_usfm": "1CH 16:33"
 }
 ],
 "resource": [
@@ -12433,6 +12451,12 @@
 "start_ref_usfm": "2KI 2:13",
 "end_ref": "12002025",
 "end_ref_usfm": "2KI 2:25"
+},
+{
+"start_ref": "12022008",
+"start_ref_usfm": "2KI 22:8",
+"end_ref": "12022020",
+"end_ref_usfm": "2KI 22:20"
 },
 {
 "start_ref": "14034022",

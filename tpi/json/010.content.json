@@ -741,7 +741,7 @@
 {
 "id": "place:Jerusalem",
 "type": "place",
-"confidence": 0.6677,
+"confidence": 0.6781,
 "match_method": "scored",
 "preferred_label": "Jerusalem"
 },
@@ -2739,95 +2739,11 @@
 "resource": [],
 "acai": [
 {
-"id": "place:Judea",
-"type": "place",
-"confidence": 1.0,
-"match_method": "embedding",
-"preferred_label": "Judia"
-},
-{
-"id": "person:Judah.3",
-"type": "person",
-"confidence": 0.9535,
-"match_method": "embedding",
-"preferred_label": "Juda"
-},
-{
-"id": "person:Judah.4",
-"type": "person",
-"confidence": 0.9535,
-"match_method": "embedding",
-"preferred_label": "Juda"
-},
-{
-"id": "person:Judah.5",
-"type": "person",
-"confidence": 0.9535,
-"match_method": "embedding",
-"preferred_label": "Juda"
-},
-{
-"id": "person:Judah.6",
-"type": "person",
-"confidence": 0.9535,
-"match_method": "embedding",
-"preferred_label": "Juda"
-},
-{
-"id": "person:Judah.7",
-"type": "person",
-"confidence": 0.9535,
-"match_method": "embedding",
-"preferred_label": "Juda"
-},
-{
-"id": "person:Judah.8",
-"type": "person",
-"confidence": 0.9535,
-"match_method": "embedding",
-"preferred_label": "Juda"
-},
-{
-"id": "place:Judea.2",
-"type": "place",
-"confidence": 0.9535,
-"match_method": "embedding",
-"preferred_label": "Juda"
-},
-{
-"id": "person:Judas",
-"type": "person",
-"confidence": 0.8645,
-"match_method": "embedding",
-"preferred_label": "Judas"
-},
-{
-"id": "person:Judas.2",
-"type": "person",
-"confidence": 0.8645,
-"match_method": "embedding",
-"preferred_label": "Judas"
-},
-{
-"id": "person:Judas.3",
-"type": "person",
-"confidence": 0.8645,
-"match_method": "embedding",
-"preferred_label": "Judas"
-},
-{
-"id": "person:Judas.4",
-"type": "person",
-"confidence": 0.8645,
-"match_method": "embedding",
-"preferred_label": "Judas"
-},
-{
-"id": "person:Judas.5",
-"type": "person",
-"confidence": 0.8645,
-"match_method": "embedding",
-"preferred_label": "Judas"
+"id": "group:Jews",
+"type": "group",
+"confidence": 0.5599,
+"match_method": "scored",
+"preferred_label": "ol Juda"
 }
 ]
 }

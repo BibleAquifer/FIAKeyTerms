@@ -210,6 +210,18 @@
 "end_ref_usfm": "2KI 19:7"
 },
 {
+"start_ref": "12020001",
+"start_ref_usfm": "2KI 20:1",
+"end_ref": "12020011",
+"end_ref_usfm": "2KI 20:11"
+},
+{
+"start_ref": "12020012",
+"start_ref_usfm": "2KI 20:12",
+"end_ref": "12020021",
+"end_ref_usfm": "2KI 20:21"
+},
+{
 "start_ref": "41007001",
 "start_ref_usfm": "MRK 7:1",
 "end_ref": "41007008",
@@ -221,7 +233,7 @@
 {
 "id": "person:Isaiah",
 "type": "person",
-"confidence": 0.5567,
+"confidence": 0.7444,
 "match_method": "scored",
 "preferred_label": "以赛亚"
 }

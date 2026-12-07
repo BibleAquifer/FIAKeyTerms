@@ -426,7 +426,7 @@
 {
 "id": "keyterm:Witness.2",
 "type": "keyterm",
-"confidence": 0.5672,
+"confidence": 0.5677,
 "match_method": "scored",
 "preferred_label": "गवाही"
 }
@@ -566,7 +566,7 @@
 {
 "id": "group:Samaritan",
 "type": "group",
-"confidence": 0.6097,
+"confidence": 0.6083,
 "match_method": "scored",
 "preferred_label": "सामरीहरू"
 },
@@ -626,7 +626,7 @@
 {
 "id": "place:Jerusalem",
 "type": "place",
-"confidence": 0.6828,
+"confidence": 0.6762,
 "match_method": "scored",
 "preferred_label": "यरूशलेम"
 }
@@ -656,18 +656,18 @@
 ],
 "acai": [
 {
-"id": "group:Phoenicia",
-"type": "group",
-"confidence": 0.6571,
-"match_method": "scored",
-"preferred_label": "सिरोफोनिकेलीहरू"
-},
-{
 "id": "place:Phoenicia",
 "type": "place",
 "confidence": 0.6571,
 "match_method": "scored",
 "preferred_label": "फोनिसिया"
+},
+{
+"id": "group:Phoenicia",
+"type": "group",
+"confidence": 0.6571,
+"match_method": "scored",
+"preferred_label": "सिरोफोनिकेलीहरू"
 }
 ]
 }

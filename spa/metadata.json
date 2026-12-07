@@ -29,21 +29,21 @@
 },
 "adaptation_notice": "<p><b>Familiarization, Internalization, Articulation (FIA) Key Terms</b> © 2025 Word Collective Released under CC BY-SA 4.0 license. <cite>Familiarization, Internalization, Articulation (FIA) Key Terms</cite> has been adapted in the following languages Tok Pisin, عربي, Français, हिंदी, Bahasa Indonesia, Português, Русский, Español, Kiswahili, 简体中文 from <cite>Familiarization, Internalization, Articulation (FIA)</cite> © 2025 Word Collective. Released under CC BY-SA 4.0 license by Mission Mutual</p>",
 "resource_code": "FIAKeyTerms",
-"date_created": "2026-11-19",
+"date_created": "2026-12-07",
 "language": "spa",
 "localizations": [
 "arb",
 "eng",
 "fra",
-"hin",
 "ind",
 "nep",
 "por",
-"rus",
 "swh",
 "tpi",
+"zht",
+"hin",
 "zhs",
-"zht"
+"rus"
 ],
 "order": "alphabetical",
 "content_type": "Html"
@@ -54,7 +54,7 @@
 "version": "1.0.0",
 "category": "source",
 "defaultLocale": "en",
-"dateCreated": "2026-11-19T13:45:00.918507"
+"dateCreated": "2026-12-07T10:22:20.676056"
 },
 "idAuthorities": {
 "aquifer": {
@@ -68,7 +68,7 @@
 "primary": {
 "aquifer": {
 "FIAKeyTerms": {
-"timestamp": "2026-11-19T13:45:00.918507"
+"timestamp": "2026-12-07T10:22:20.676056"
 }
 }
 },
@@ -100,7 +100,7 @@
 "ingredients": {
 "json/001.content.json": {
 "mimeType": "text/json",
-"size": 35650,
+"size": 86792,
 "scope": {
 "a": [
 "abba",
@@ -122,7 +122,7 @@
 },
 "json/002.content.json": {
 "mimeType": "text/json",
-"size": 44410,
+"size": 90320,
 "scope": {
 "b": [
 "baptism",
@@ -145,7 +145,7 @@
 },
 "json/003.content.json": {
 "mimeType": "text/json",
-"size": 64198,
+"size": 158012,
 "scope": {
 "c": [
 "caesar",
@@ -178,7 +178,7 @@
 },
 "json/004.content.json": {
 "mimeType": "text/json",
-"size": 50784,
+"size": 86284,
 "scope": {
 "d": [
 "david",
@@ -201,7 +201,7 @@
 },
 "json/005.content.json": {
 "mimeType": "text/json",
-"size": 23918,
+"size": 53227,
 "scope": {
 "e": [
 "elder",
@@ -219,7 +219,7 @@
 },
 "json/006.content.json": {
 "mimeType": "text/json",
-"size": 50070,
+"size": 76077,
 "scope": {
 "f": [
 "fasting",
@@ -238,7 +238,7 @@
 },
 "json/007.content.json": {
 "mimeType": "text/json",
-"size": 29295,
+"size": 98066,
 "scope": {
 "g": [
 "gabriel",
@@ -259,7 +259,7 @@
 },
 "json/008.content.json": {
 "mimeType": "text/json",
-"size": 52432,
+"size": 134713,
 "scope": {
 "h": [
 "hades",
@@ -285,7 +285,7 @@
 },
 "json/009.content.json": {
 "mimeType": "text/json",
-"size": 20582,
+"size": 54822,
 "scope": {
 "i": [
 "i-am",
@@ -301,7 +301,7 @@
 },
 "json/010.content.json": {
 "mimeType": "text/json",
-"size": 32582,
+"size": 83115,
 "scope": {
 "j": [
 "james",
@@ -319,7 +319,7 @@
 },
 "json/011.content.json": {
 "mimeType": "text/json",
-"size": 10666,
+"size": 41847,
 "scope": {
 "k": [
 "king",
@@ -330,7 +330,7 @@
 },
 "json/012.content.json": {
 "mimeType": "text/json",
-"size": 13451,
+"size": 39438,
 "scope": {
 "l": [
 "law",
@@ -343,7 +343,7 @@
 },
 "json/013.content.json": {
 "mimeType": "text/json",
-"size": 43979,
+"size": 59178,
 "scope": {
 "m": [
 "maestro",
@@ -361,7 +361,7 @@
 },
 "json/014.content.json": {
 "mimeType": "text/json",
-"size": 2850,
+"size": 15800,
 "scope": {
 "n": [
 "nation",
@@ -371,7 +371,7 @@
 },
 "json/015.content.json": {
 "mimeType": "text/json",
-"size": 4336,
+"size": 25947,
 "scope": {
 "o": [
 "oath",
@@ -382,7 +382,7 @@
 },
 "json/016.content.json": {
 "mimeType": "text/json",
-"size": 91664,
+"size": 174641,
 "scope": {
 "p": [
 "parable",
@@ -409,7 +409,7 @@
 },
 "json/017.content.json": {
 "mimeType": "text/json",
-"size": 12449,
+"size": 35536,
 "scope": {
 "r": [
 "rabbi",
@@ -424,7 +424,7 @@
 },
 "json/018.content.json": {
 "mimeType": "text/json",
-"size": 122865,
+"size": 242418,
 "scope": {
 "s": [
 "sabbath",
@@ -467,7 +467,7 @@
 },
 "json/019.content.json": {
 "mimeType": "text/json",
-"size": 42263,
+"size": 85670,
 "scope": {
 "t": [
 "tabernacle",
@@ -486,7 +486,7 @@
 },
 "json/020.content.json": {
 "mimeType": "text/json",
-"size": 5626,
+"size": 17022,
 "scope": {
 "v": [
 "vineyard",
@@ -497,7 +497,7 @@
 },
 "json/021.content.json": {
 "mimeType": "text/json",
-"size": 13110,
+"size": 56448,
 "scope": {
 "w": [
 "watchtower",
@@ -513,7 +513,7 @@
 },
 "json/022.content.json": {
 "mimeType": "text/json",
-"size": 5410,
+"size": 17055,
 "scope": {
 "y": [
 "yahweh",
@@ -523,7 +523,7 @@
 },
 "json/023.content.json": {
 "mimeType": "text/json",
-"size": 1768,
+"size": 2982,
 "scope": {
 "z": [
 "zion"
@@ -532,95 +532,95 @@
 },
 "md/008.content.md": {
 "mimeType": "text/markdown",
-"size": 32491
+"size": 46149
 },
 "md/009.content.md": {
 "mimeType": "text/markdown",
-"size": 13090
+"size": 18713
 },
 "md/003.content.md": {
 "mimeType": "text/markdown",
-"size": 38013
+"size": 53783
 },
 "md/004.content.md": {
 "mimeType": "text/markdown",
-"size": 20368
+"size": 26342
 },
 "md/011.content.md": {
 "mimeType": "text/markdown",
-"size": 7308
+"size": 12214
 },
 "md/016.content.md": {
 "mimeType": "text/markdown",
-"size": 49659
+"size": 63384
 },
 "md/020.content.md": {
 "mimeType": "text/markdown",
-"size": 4060
+"size": 5942
 },
 "md/017.content.md": {
 "mimeType": "text/markdown",
-"size": 9540
+"size": 13275
 },
 "md/010.content.md": {
 "mimeType": "text/markdown",
-"size": 20205
+"size": 28179
 },
 "md/005.content.md": {
 "mimeType": "text/markdown",
-"size": 14161
+"size": 18953
 },
 "md/002.content.md": {
 "mimeType": "text/markdown",
-"size": 23090
+"size": 30871
 },
 "md/021.content.md": {
 "mimeType": "text/markdown",
-"size": 9699
+"size": 16854
 },
 "md/012.content.md": {
 "mimeType": "text/markdown",
-"size": 9041
+"size": 13401
 },
 "md/015.content.md": {
 "mimeType": "text/markdown",
-"size": 3130
+"size": 6690
 },
 "md/007.content.md": {
 "mimeType": "text/markdown",
-"size": 18207
+"size": 29431
 },
 "md/023.content.md": {
 "mimeType": "text/markdown",
-"size": 1488
+"size": 1703
 },
 "md/006.content.md": {
 "mimeType": "text/markdown",
-"size": 22336
+"size": 26706
 },
 "md/001.content.md": {
 "mimeType": "text/markdown",
-"size": 20277
+"size": 28590
 },
 "md/014.content.md": {
 "mimeType": "text/markdown",
-"size": 1972
+"size": 4123
 },
 "md/013.content.md": {
 "mimeType": "text/markdown",
-"size": 19105
+"size": 21565
 },
 "md/022.content.md": {
 "mimeType": "text/markdown",
-"size": 4476
+"size": 6326
 },
 "md/019.content.md": {
 "mimeType": "text/markdown",
-"size": 27796
+"size": 34984
 },
 "md/018.content.md": {
 "mimeType": "text/markdown",
-"size": 60699
+"size": 80326
 },
 "docx/001.content.docx": {
 "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
@@ -823,786 +823,6 @@
 }
 },
 "article_metadata": {
-"spa-t17-v1": {
-"content_id": "spa-t17-v1",
-"reference_id": 0,
-"index_reference": "barco",
-"localizations": {
-"arb": {
-"content_id": "arb-t17-v1",
-"language": "arb",
-"title": "سفينة (قارب)"
-},
-"eng": {
-"content_id": "eng-t17-v1",
-"language": "eng",
-"title": "boat"
-},
-"fra": {
-"content_id": "fra-t17-v1",
-"language": "fra",
-"title": "barque"
-},
-"hin": {
-"content_id": "hin-t17-v1",
-"language": "hin",
-"title": "नाव"
-},
-"ind": {
-"content_id": "ind-t17-v1",
-"language": "ind",
-"title": "perahu"
-},
-"nep": {
-"content_id": "nep-t17-v1",
-"language": "nep",
-"title": "डुङ्गा"
-},
-"por": {
-"content_id": "por-t17-v1",
-"language": "por",
-"title": "barco"
-},
-"rus": {
-"content_id": "rus-t17-v1",
-"language": "rus",
-"title": "Лодка"
-},
-"swh": {
-"content_id": "swh-t17-v1",
-"language": "swh",
-"title": "mashua"
-},
-"tpi": {
-"content_id": "tpi-t17-v1",
-"language": "tpi",
-"title": "boat"
-},
-"zhs": {
-"content_id": "zhs-t17-v1",
-"language": "zhs",
-"title": "船"
-}
-}
-},
-"spa-t17-v1-audio": {
-"content_id": "spa-t17-v1-audio",
-"reference_id": 0,
-"index_reference": "barco",
-"localizations": {
-"eng": {
-"content_id": "eng-t17-v1-audio",
-"language": "eng",
-"title": "boat"
-},
-"fra": {
-"content_id": "fra-t17-v1-audio",
-"language": "fra",
-"title": "barque"
-},
-"rus": {
-"content_id": "rus-t17-v1-audio",
-"language": "rus",
-"title": "Лодка"
-}
-}
-},
-"spa-t22-v1": {
-"content_id": "spa-t22-v1",
-"reference_id": 0,
-"index_reference": "cafarnaúm",
-"localizations": {
-"arb": {
-"content_id": "arb-t22-v1",
-"language": "arb",
-"title": "كفرناحوم"
-},
-"eng": {
-"content_id": "eng-t22-v1",
-"language": "eng",
-"title": "Capernaum"
-},
-"fra": {
-"content_id": "fra-t22-v1.0.1",
-"language": "fra",
-"title": "Capernaüm"
-},
-"hin": {
-"content_id": "hin-t22-v1",
-"language": "hin",
-"title": "कफरनहूम"
-},
-"ind": {
-"content_id": "ind-t22-v1",
-"language": "ind",
-"title": "Kapernaum"
-},
-"nep": {
-"content_id": "nep-t22-v1",
-"language": "nep",
-"title": "कफर्नहुम"
-},
-"por": {
-"content_id": "por-t22-v1",
-"language": "por",
-"title": "Cafarnaum"
-},
-"rus": {
-"content_id": "rus-t22-v1",
-"language": "rus",
-"title": "Капернаум"
-},
-"swh": {
-"content_id": "swh-t22-v1",
-"language": "swh",
-"title": "Kapernaumu"
-},
-"tpi": {
-"content_id": "tpi-t22-v1",
-"language": "tpi",
-"title": "capernaum"
-},
-"zhs": {
-"content_id": "zhs-t22-v1",
-"language": "zhs",
-"title": "迦百农"
-}
-}
-},
-"spa-t22-v1-audio": {
-"content_id": "spa-t22-v1-audio",
-"reference_id": 0,
-"index_reference": "cafarnaúm",
-"localizations": {
-"eng": {
-"content_id": "eng-t22-v1-audio",
-"language": "eng",
-"title": "Capernaum"
-},
-"fra": {
-"content_id": "fra-t22-v1.0.1-audio",
-"language": "fra",
-"title": "Capernaüm"
-},
-"rus": {
-"content_id": "rus-t22-v1-audio",
-"language": "rus",
-"title": "Капернаум"
-}
-}
-},
-"spa-t39-v1": {
-"content_id": "spa-t39-v1",
-"reference_id": 0,
-"index_reference": "discípulo",
-"localizations": {
-"arb": {
-"content_id": "arb-t39-v1",
-"language": "arb",
-"title": "التلميذ"
-},
-"eng": {
-"content_id": "eng-t39-v1",
-"language": "eng",
-"title": "disciple"
-},
-"fra": {
-"content_id": "fra-t39-v1",
-"language": "fra",
-"title": "disciple"
-},
-"hin": {
-"content_id": "hin-t39-v1",
-"language": "hin",
-"title": "चेला"
-},
-"ind": {
-"content_id": "ind-t39-v1",
-"language": "ind",
-"title": "murid"
-},
-"nep": {
-"content_id": "nep-t39-v1",
-"language": "nep",
-"title": "चेला"
-},
-"por": {
-"content_id": "por-t39-v1",
-"language": "por",
-"title": "discípulo"
-},
-"swh": {
-"content_id": "swh-t39-v1",
-"language": "swh",
-"title": "mfuasi"
-},
-"tpi": {
-"content_id": "tpi-t39-v1",
-"language": "tpi",
-"title": "disciple"
-},
-"zhs": {
-"content_id": "zhs-t39-v1",
-"language": "zhs",
-"title": "门徒"
-}
-}
-},
-"spa-t39-v1-audio": {
-"content_id": "spa-t39-v1-audio",
-"reference_id": 0,
-"index_reference": "discípulo",
-"localizations": {
-"eng": {
-"content_id": "eng-t39-v1-audio",
-"language": "eng",
-"title": "disciple"
-},
-"fra": {
-"content_id": "fra-t39-v1-audio",
-"language": "fra",
-"title": "disciple"
-}
-}
-},
-"spa-t48-v1": {
-"content_id": "spa-t48-v1",
-"reference_id": 0,
-"index_reference": "fe",
-"localizations": {
-"arb": {
-"content_id": "arb-t48-v1",
-"language": "arb",
-"title": "الإيمان"
-},
-"eng": {
-"content_id": "eng-t48-v1",
-"language": "eng",
-"title": "faith"
-},
-"fra": {
-"content_id": "fra-t48-v1",
-"language": "fra",
-"title": "foi"
-},
-"hin": {
-"content_id": "hin-t48-v1",
-"language": "hin",
-"title": "विश्वास"
-},
-"ind": {
-"content_id": "ind-t48-v1",
-"language": "ind",
-"title": "iman"
-},
-"nep": {
-"content_id": "nep-t48-v1",
-"language": "nep",
-"title": "विश्वास"
-},
-"por": {
-"content_id": "por-t48-v1",
-"language": "por",
-"title": "fé"
-},
-"rus": {
-"content_id": "rus-t48-v1",
-"language": "rus",
-"title": "Вера/верить"
-},
-"swh": {
-"content_id": "swh-t48-v1",
-"language": "swh",
-"title": "imani"
-},
-"tpi": {
-"content_id": "tpi-t48-v1",
-"language": "tpi",
-"title": "faith"
-},
-"zhs": {
-"content_id": "zhs-t48-v1",
-"language": "zhs",
-"title": "信心"
-}
-}
-},
-"spa-t48-v1-audio": {
-"content_id": "spa-t48-v1-audio",
-"reference_id": 0,
-"index_reference": "fe",
-"localizations": {
-"eng": {
-"content_id": "eng-t48-v1-audio",
-"language": "eng",
-"title": "faith"
-},
-"fra": {
-"content_id": "fra-t48-v1-audio",
-"language": "fra",
-"title": "foi"
-},
-"rus": {
-"content_id": "rus-t48-v1-audio",
-"language": "rus",
-"title": "Вера/верить"
-}
-}
-},
-"spa-t87-v1": {
-"content_id": "spa-t87-v1",
-"reference_id": 0,
-"index_reference": "señor",
-"localizations": {
-"arb": {
-"content_id": "arb-t87-v1",
-"language": "arb",
-"title": "رب"
-},
-"eng": {
-"content_id": "eng-t87-v1",
-"language": "eng",
-"title": "Lord"
-},
-"fra": {
-"content_id": "fra-t87-v1",
-"language": "fra",
-"title": "Seigneur"
-},
-"hin": {
-"content_id": "hin-t87-v1",
-"language": "hin",
-"title": "प्रभु"
-},
-"ind": {
-"content_id": "ind-t87-v1",
-"language": "ind",
-"title": "Tuhan"
-},
-"nep": {
-"content_id": "nep-t87-v1",
-"language": "nep",
-"title": "प्रभु"
-},
-"por": {
-"content_id": "por-t87-v1",
-"language": "por",
-"title": "Senhor"
-},
-"swh": {
-"content_id": "swh-t87-v1",
-"language": "swh",
-"title": "Bwana"
-},
-"tpi": {
-"content_id": "tpi-t87-v1",
-"language": "tpi",
-"title": "lord"
-},
-"zhs": {
-"content_id": "zhs-t87-v1",
-"language": "zhs",
-"title": "主"
-}
-}
-},
-"spa-t87-v1-audio": {
-"content_id": "spa-t87-v1-audio",
-"reference_id": 0,
-"index_reference": "señor",
-"localizations": {
-"eng": {
-"content_id": "eng-t87-v1-audio",
-"language": "eng",
-"title": "Lord"
-},
-"fra": {
-"content_id": "fra-t87-v1-audio",
-"language": "fra",
-"title": "Seigneur"
-}
-}
-},
-"spa-t88-v1": {
-"content_id": "spa-t88-v1",
-"reference_id": 0,
-"index_reference": "señor",
-"localizations": {
-"arb": {
-"content_id": "arb-t88-v1",
-"language": "arb",
-"title": "الرب"
-},
-"eng": {
-"content_id": "eng-t88-v1",
-"language": "eng",
-"title": "Lord"
-},
-"fra": {
-"content_id": "fra-t88-v1",
-"language": "fra",
-"title": "Seigneur"
-},
-"hin": {
-"content_id": "hin-t88-v1",
-"language": "hin",
-"title": "प्रभु"
-},
-"ind": {
-"content_id": "ind-t88-v1",
-"language": "ind",
-"title": "Tuhan"
-},
-"nep": {
-"content_id": "nep-t88-v1",
-"language": "nep",
-"title": "प्रभु"
-},
-"por": {
-"content_id": "por-t88-v1",
-"language": "por",
-"title": "Senhor"
-},
-"swh": {
-"content_id": "swh-t88-v1",
-"language": "swh",
-"title": "Bwana"
-},
-"tpi": {
-"content_id": "tpi-t88-v1",
-"language": "tpi",
-"title": "lord"
-},
-"zhs": {
-"content_id": "zhs-t88-v1",
-"language": "zhs",
-"title": "主、耶和华"
-}
-}
-},
-"spa-t88-v1-audio": {
-"content_id": "spa-t88-v1-audio",
-"reference_id": 0,
-"index_reference": "señor",
-"localizations": {
-"eng": {
-"content_id": "eng-t88-v1-audio",
-"language": "eng",
-"title": "Lord"
-},
-"fra": {
-"content_id": "fra-t88-v1-audio",
-"language": "fra",
-"title": "Seigneur"
-}
-}
-},
-"spa-t90-v1": {
-"content_id": "spa-t90-v1",
-"reference_id": 0,
-"index_reference": "maestro",
-"localizations": {
-"arb": {
-"content_id": "arb-t90-v1",
-"language": "arb",
-"title": "السيِّد"
-},
-"eng": {
-"content_id": "eng-t90-v1",
-"language": "eng",
-"title": "master"
-},
-"fra": {
-"content_id": "fra-t90-v1",
-"language": "fra",
-"title": "maître"
-},
-"ind": {
-"content_id": "ind-t90-v1",
-"language": "ind",
-"title": "tuan"
-},
-"nep": {
-"content_id": "nep-t90-v1",
-"language": "nep",
-"title": "मालिक"
-},
-"por": {
-"content_id": "por-t90-v1",
-"language": "por",
-"title": "mestre"
-},
-"swh": {
-"content_id": "swh-t90-v1",
-"language": "swh",
-"title": "bwana"
-},
-"tpi": {
-"content_id": "tpi-t90-v1",
-"language": "tpi",
-"title": "master"
-},
-"zht": {
-"content_id": "zht-t90-v1",
-"language": "zht",
-"title": "主人"
-}
-}
-},
-"spa-t90-v1-audio": {
-"content_id": "spa-t90-v1-audio",
-"reference_id": 0,
-"index_reference": "maestro",
-"localizations": {
-"eng": {
-"content_id": "eng-t90-v1-audio",
-"language": "eng",
-"title": "master"
-}
-}
-},
-"spa-t121-v1": {
-"content_id": "spa-t121-v1",
-"reference_id": 0,
-"index_reference": "mar de galilea",
-"localizations": {
-"arb": {
-"content_id": "arb-t121-v1",
-"language": "arb",
-"title": "بحر الجليل"
-},
-"eng": {
-"content_id": "eng-t121-v1",
-"language": "eng",
-"title": "Sea of Galilee"
-},
-"fra": {
-"content_id": "fra-t121-v1",
-"language": "fra",
-"title": "mer de Galilée"
-},
-"hin": {
-"content_id": "hin-t121-v1",
-"language": "hin",
-"title": "गलील की झील"
-},
-"ind": {
-"content_id": "ind-t121-v1",
-"language": "ind",
-"title": "Danau Galilea"
-},
-"nep": {
-"content_id": "nep-t121-v1",
-"language": "nep",
-"title": "गालीलको समुद्र"
-},
-"por": {
-"content_id": "por-t121-v1",
-"language": "por",
-"title": "Mar da Galileia"
-},
-"rus": {
-"content_id": "rus-t121-v1",
-"language": "rus",
-"title": "Море Галилейское"
-},
-"swh": {
-"content_id": "swh-t121-v1",
-"language": "swh",
-"title": "Bahari ya Galilaya"
-},
-"tpi": {
-"content_id": "tpi-t121-v1",
-"language": "tpi",
-"title": "sea-of-galilee"
-},
-"zhs": {
-"content_id": "zhs-t121-v1",
-"language": "zhs",
-"title": "加利利海"
-}
-}
-},
-"spa-t121-v1-audio": {
-"content_id": "spa-t121-v1-audio",
-"reference_id": 0,
-"index_reference": "mar de galilea",
-"localizations": {
-"eng": {
-"content_id": "eng-t121-v1-audio",
-"language": "eng",
-"title": "Sea of Galilee"
-},
-"fra": {
-"content_id": "fra-t121-v1-audio",
-"language": "fra",
-"title": "mer de Galilée"
-},
-"rus": {
-"content_id": "rus-t121-v1-audio",
-"language": "rus",
-"title": "Море Галилейское"
-}
-}
-},
-"spa-t125-v1": {
-"content_id": "spa-t125-v1",
-"reference_id": 0,
-"index_reference": "pecado",
-"localizations": {
-"arb": {
-"content_id": "arb-t125-v1",
-"language": "arb",
-"title": "خطية"
-},
-"eng": {
-"content_id": "eng-t125-v1",
-"language": "eng",
-"title": "sin"
-},
-"fra": {
-"content_id": "fra-t125-v1",
-"language": "fra",
-"title": "péché"
-},
-"hin": {
-"content_id": "hin-t125-v1",
-"language": "hin",
-"title": "पाप"
-},
-"ind": {
-"content_id": "ind-t125-v1",
-"language": "ind",
-"title": "dosa"
-},
-"nep": {
-"content_id": "nep-t125-v1",
-"language": "nep",
-"title": "पाप"
-},
-"por": {
-"content_id": "por-t125-v1",
-"language": "por",
-"title": "pecado"
-},
-"rus": {
-"content_id": "rus-t125-v1",
-"language": "rus",
-"title": "Грех"
-},
-"swh": {
-"content_id": "swh-t125-v1",
-"language": "swh",
-"title": "Dhambi"
-},
-"tpi": {
-"content_id": "tpi-t125-v1",
-"language": "tpi",
-"title": "sin"
-},
-"zhs": {
-"content_id": "zhs-t125-v1",
-"language": "zhs",
-"title": "罪"
-}
-}
-},
-"spa-t125-v1-audio": {
-"content_id": "spa-t125-v1-audio",
-"reference_id": 0,
-"index_reference": "pecado",
-"localizations": {
-"eng": {
-"content_id": "eng-t125-v1-audio",
-"language": "eng",
-"title": "sin"
-},
-"fra": {
-"content_id": "fra-t125-v1-audio",
-"language": "fra",
-"title": "péché"
-},
-"rus": {
-"content_id": "rus-t125-v1-audio",
-"language": "rus",
-"title": "Грех"
-}
-}
-},
-"spa-t160-v1": {
-"content_id": "spa-t160-v1",
-"reference_id": 0,
-"index_reference": "buenas nuevas",
-"localizations": {
-"arb": {
-"content_id": "arb-t160-v1",
-"language": "arb",
-"title": "أخبار سارة (بشارة الإنجيل)"
-},
-"eng": {
-"content_id": "eng-t160-v1",
-"language": "eng",
-"title": "good news"
-},
-"fra": {
-"content_id": "fra-t160-v1",
-"language": "fra",
-"title": "Bonne Nouvelle"
-},
-"hin": {
-"content_id": "hin-t160-v1",
-"language": "hin",
-"title": "शुभ संदेश"
-},
-"ind": {
-"content_id": "ind-t160-v1",
-"language": "ind",
-"title": "kabar baik"
-},
-"nep": {
-"content_id": "nep-t160-v1",
-"language": "nep",
-"title": "सुसमाचार"
-},
-"por": {
-"content_id": "por-t160-v1",
-"language": "por",
-"title": "boas novas"
-},
-"swh": {
-"content_id": "swh-t160-v1",
-"language": "swh",
-"title": "habari njema"
-},
-"tpi": {
-"content_id": "tpi-t160-v1",
-"language": "tpi",
-"title": "good-news"
-},
-"zhs": {
-"content_id": "zhs-t160-v1",
-"language": "zhs",
-"title": "好消息"
-}
-}
-},
-"spa-t160-v1-audio": {
-"content_id": "spa-t160-v1-audio",
-"reference_id": 0,
-"index_reference": "buenas nuevas",
-"localizations": {
-"eng": {
-"content_id": "eng-t160-v1-audio",
-"language": "eng",
-"title": "good news"
-},
-"fra": {
-"content_id": "fra-t160-v1-audio",
-"language": "fra",
-"title": "Bonne Nouvelle"
-}
-}
-},
 "spa-t1-v1": {
 "content_id": "spa-t1-v1",
 "reference_id": 0,
@@ -2116,68 +1336,6 @@
 }
 }
 },
-"spa-t11-v1": {
-"content_id": "spa-t11-v1",
-"reference_id": 0,
-"index_reference": "belief",
-"localizations": {
-"arb": {
-"content_id": "arb-t11-v1",
-"language": "arb",
-"title": "إيمان"
-},
-"eng": {
-"content_id": "eng-t11-v1",
-"language": "eng",
-"title": "belief"
-},
-"fra": {
-"content_id": "fra-t11-v1",
-"language": "fra",
-"title": "croire"
-},
-"hin": {
-"content_id": "hin-t11-v1",
-"language": "hin",
-"title": "मानना"
-},
-"ind": {
-"content_id": "ind-t11-v1",
-"language": "ind",
-"title": "percaya"
-},
-"nep": {
-"content_id": "nep-t11-v1",
-"language": "nep",
-"title": "विश्वास"
-},
-"por": {
-"content_id": "por-t11-v1",
-"language": "por",
-"title": "crença"
-},
-"rus": {
-"content_id": "rus-t11-v1",
-"language": "rus",
-"title": "Вера/верить"
-},
-"swh": {
-"content_id": "swh-t11-v1",
-"language": "swh",
-"title": "imani"
-},
-"tpi": {
-"content_id": "tpi-t11-v1",
-"language": "tpi",
-"title": "belief"
-},
-"zhs": {
-"content_id": "zhs-t11-v1",
-"language": "zhs",
-"title": "信"
-}
-}
-},
 "spa-t12-v1": {
 "content_id": "spa-t12-v1",
 "reference_id": 0,
@@ -2453,6 +1611,90 @@
 }
 }
 },
+"spa-t17-v1": {
+"content_id": "spa-t17-v1",
+"reference_id": 0,
+"index_reference": "barco",
+"localizations": {
+"arb": {
+"content_id": "arb-t17-v1",
+"language": "arb",
+"title": "سفينة (قارب)"
+},
+"eng": {
+"content_id": "eng-t17-v1",
+"language": "eng",
+"title": "boat"
+},
+"fra": {
+"content_id": "fra-t17-v1",
+"language": "fra",
+"title": "barque"
+},
+"hin": {
+"content_id": "hin-t17-v1",
+"language": "hin",
+"title": "नाव"
+},
+"ind": {
+"content_id": "ind-t17-v1",
+"language": "ind",
+"title": "perahu"
+},
+"nep": {
+"content_id": "nep-t17-v1",
+"language": "nep",
+"title": "डुङ्गा"
+},
+"por": {
+"content_id": "por-t17-v1",
+"language": "por",
+"title": "barco"
+},
+"rus": {
+"content_id": "rus-t17-v1",
+"language": "rus",
+"title": "Лодка"
+},
+"swh": {
+"content_id": "swh-t17-v1",
+"language": "swh",
+"title": "mashua"
+},
+"tpi": {
+"content_id": "tpi-t17-v1",
+"language": "tpi",
+"title": "boat"
+},
+"zhs": {
+"content_id": "zhs-t17-v1",
+"language": "zhs",
+"title": "船"
+}
+}
+},
+"spa-t17-v1-audio": {
+"content_id": "spa-t17-v1-audio",
+"reference_id": 0,
+"index_reference": "barco",
+"localizations": {
+"eng": {
+"content_id": "eng-t17-v1-audio",
+"language": "eng",
+"title": "boat"
+},
+"fra": {
+"content_id": "fra-t17-v1-audio",
+"language": "fra",
+"title": "barque"
+},
+"rus": {
+"content_id": "rus-t17-v1-audio",
+"language": "rus",
+"title": "Лодка"
+}
+}
+},
 "spa-t18-v1": {
 "content_id": "spa-t18-v1",
 "reference_id": 0,
@@ -2678,6 +1920,90 @@
 "content_id": "zhs-t21-v1",
 "language": "zhs",
 "title": "骆驼"
+}
+}
+},
+"spa-t22-v1": {
+"content_id": "spa-t22-v1",
+"reference_id": 0,
+"index_reference": "cafarnaúm",
+"localizations": {
+"arb": {
+"content_id": "arb-t22-v1",
+"language": "arb",
+"title": "كفرناحوم"
+},
+"eng": {
+"content_id": "eng-t22-v1",
+"language": "eng",
+"title": "Capernaum"
+},
+"fra": {
+"content_id": "fra-t22-v1.0.1",
+"language": "fra",
+"title": "Capernaüm"
+},
+"hin": {
+"content_id": "hin-t22-v1",
+"language": "hin",
+"title": "कफरनहूम"
+},
+"ind": {
+"content_id": "ind-t22-v1",
+"language": "ind",
+"title": "Kapernaum"
+},
+"nep": {
+"content_id": "nep-t22-v1",
+"language": "nep",
+"title": "कफर्नहुम"
+},
+"por": {
+"content_id": "por-t22-v1",
+"language": "por",
+"title": "Cafarnaum"
+},
+"rus": {
+"content_id": "rus-t22-v1",
+"language": "rus",
+"title": "Капернаум"
+},
+"swh": {
+"content_id": "swh-t22-v1",
+"language": "swh",
+"title": "Kapernaumu"
+},
+"tpi": {
+"content_id": "tpi-t22-v1",
+"language": "tpi",
+"title": "capernaum"
+},
+"zhs": {
+"content_id": "zhs-t22-v1",
+"language": "zhs",
+"title": "迦百农"
+}
+}
+},
+"spa-t22-v1-audio": {
+"content_id": "spa-t22-v1-audio",
+"reference_id": 0,
+"index_reference": "cafarnaúm",
+"localizations": {
+"eng": {
+"content_id": "eng-t22-v1-audio",
+"language": "eng",
+"title": "Capernaum"
+},
+"fra": {
+"content_id": "fra-t22-v1.0.1-audio",
+"language": "fra",
+"title": "Capernaüm"
+},
+"rus": {
+"content_id": "rus-t22-v1-audio",
+"language": "rus",
+"title": "Капернаум"
 }
 }
 },
@@ -3489,6 +2815,80 @@
 }
 }
 },
+"spa-t39-v1": {
+"content_id": "spa-t39-v1",
+"reference_id": 0,
+"index_reference": "discípulo",
+"localizations": {
+"arb": {
+"content_id": "arb-t39-v1",
+"language": "arb",
+"title": "التلميذ"
+},
+"eng": {
+"content_id": "eng-t39-v1",
+"language": "eng",
+"title": "disciple"
+},
+"fra": {
+"content_id": "fra-t39-v1",
+"language": "fra",
+"title": "disciple"
+},
+"hin": {
+"content_id": "hin-t39-v1",
+"language": "hin",
+"title": "चेला"
+},
+"ind": {
+"content_id": "ind-t39-v1",
+"language": "ind",
+"title": "murid"
+},
+"nep": {
+"content_id": "nep-t39-v1",
+"language": "nep",
+"title": "चेला"
+},
+"por": {
+"content_id": "por-t39-v1",
+"language": "por",
+"title": "discípulo"
+},
+"swh": {
+"content_id": "swh-t39-v1",
+"language": "swh",
+"title": "mfuasi"
+},
+"tpi": {
+"content_id": "tpi-t39-v1",
+"language": "tpi",
+"title": "disciple"
+},
+"zhs": {
+"content_id": "zhs-t39-v1",
+"language": "zhs",
+"title": "门徒"
+}
+}
+},
+"spa-t39-v1-audio": {
+"content_id": "spa-t39-v1-audio",
+"reference_id": 0,
+"index_reference": "discípulo",
+"localizations": {
+"eng": {
+"content_id": "eng-t39-v1-audio",
+"language": "eng",
+"title": "disciple"
+},
+"fra": {
+"content_id": "fra-t39-v1-audio",
+"language": "fra",
+"title": "disciple"
+}
+}
+},
 "spa-t40-v1": {
 "content_id": "spa-t40-v1",
 "reference_id": 0,
@@ -3883,60 +3283,87 @@
 }
 }
 },
-"spa-t47-v1": {
-"content_id": "spa-t47-v1",
+"spa-t48-v1": {
+"content_id": "spa-t48-v1",
 "reference_id": 0,
-"index_reference": "evilspirit",
+"index_reference": "fe",
 "localizations": {
 "arb": {
-"content_id": "arb-t47-v1",
+"content_id": "arb-t48-v1",
 "language": "arb",
-"title": "روح شرير"
+"title": "الإيمان"
 },
 "eng": {
-"content_id": "eng-t47-v1",
+"content_id": "eng-t48-v1",
 "language": "eng",
-"title": "evil spirit"
+"title": "faith"
 },
 "fra": {
-"content_id": "fra-t47-v1",
+"content_id": "fra-t48-v1",
 "language": "fra",
-"title": "mauvais esprit"
+"title": "foi"
 },
 "hin": {
-"content_id": "hin-t47-v1",
+"content_id": "hin-t48-v1",
 "language": "hin",
-"title": "दुष्ट आत्मा"
+"title": "विश्वास"
 },
 "ind": {
-"content_id": "ind-t47-v1",
+"content_id": "ind-t48-v1",
 "language": "ind",
-"title": "roh jahat"
+"title": "iman"
 },
 "nep": {
-"content_id": "nep-t47-v1",
+"content_id": "nep-t48-v1",
 "language": "nep",
-"title": "दुष्ट आत्मा"
+"title": "विश्वास"
 },
 "por": {
-"content_id": "por-t47-v1",
+"content_id": "por-t48-v1",
 "language": "por",
-"title": "espírito maligno"
+"title": "fé"
+},
+"rus": {
+"content_id": "rus-t48-v1",
+"language": "rus",
+"title": "Вера/верить"
 },
 "swh": {
-"content_id": "swh-t47-v1",
+"content_id": "swh-t48-v1",
 "language": "swh",
-"title": "pepo mbaya"
+"title": "imani"
 },
 "tpi": {
-"content_id": "tpi-t47-v1",
+"content_id": "tpi-t48-v1",
 "language": "tpi",
-"title": "evil-spirit"
+"title": "faith"
 },
 "zhs": {
-"content_id": "zhs-t47-v1",
+"content_id": "zhs-t48-v1",
 "language": "zhs",
-"title": "邪灵"
+"title": "信心"
+}
+}
+},
+"spa-t48-v1-audio": {
+"content_id": "spa-t48-v1-audio",
+"reference_id": 0,
+"index_reference": "fe",
+"localizations": {
+"eng": {
+"content_id": "eng-t48-v1-audio",
+"language": "eng",
+"title": "faith"
+},
+"fra": {
+"content_id": "fra-t48-v1-audio",
+"language": "fra",
+"title": "foi"
+},
+"rus": {
+"content_id": "rus-t48-v1-audio",
+"language": "rus",
+"title": "Вера/верить"
 }
 }
 },
@@ -4346,63 +3773,6 @@
 "content_id": "zhs-t56-v1",
 "language": "zhs",
 "title": "外邦人"
-}
-}
-},
-"spa-t57-v2.1": {
-"content_id": "spa-t57-v2.1",
-"reference_id": 0,
-"index_reference": "gerasenes",
-"localizations": {
-"arb": {
-"content_id": "arb-t57-v2",
-"language": "arb",
-"title": "كورة الجدريين (الجرجسيين)"
-},
-"eng": {
-"content_id": "eng-t57-v2.1",
-"language": "eng",
-"title": "Gerasenes"
-},
-"fra": {
-"content_id": "fra-t57-v1",
-"language": "fra",
-"title": "Gérasa"
-},
-"hin": {
-"content_id": "hin-t57-v1",
-"language": "hin",
-"title": "गिरासेनियों"
-},
-"ind": {
-"content_id": "ind-t57-v1",
-"language": "ind",
-"title": "Gerasa"
-},
-"nep": {
-"content_id": "nep-t57-v2",
-"language": "nep",
-"title": "गेरासेनीहरू"
-},
-"por": {
-"content_id": "por-t57-v1",
-"language": "por",
-"title": "Gerasenos"
-},
-"swh": {
-"content_id": "swh-t57-v2",
-"language": "swh",
-"title": "Wagerasi"
-},
-"tpi": {
-"content_id": "tpi-t57-v2.1",
-"language": "tpi",
-"title": "gerasenes"
-},
-"zhs": {
-"content_id": "zhs-t57-v1",
-"language": "zhs",
-"title": "格拉森人"
 }
 }
 },
@@ -5970,6 +5340,154 @@
 }
 }
 },
+"spa-t87-v1": {
+"content_id": "spa-t87-v1",
+"reference_id": 0,
+"index_reference": "señor",
+"localizations": {
+"arb": {
+"content_id": "arb-t87-v1",
+"language": "arb",
+"title": "رب"
+},
+"eng": {
+"content_id": "eng-t87-v1",
+"language": "eng",
+"title": "Lord"
+},
+"fra": {
+"content_id": "fra-t87-v1",
+"language": "fra",
+"title": "Seigneur"
+},
+"hin": {
+"content_id": "hin-t87-v1",
+"language": "hin",
+"title": "प्रभु"
+},
+"ind": {
+"content_id": "ind-t87-v1",
+"language": "ind",
+"title": "Tuhan"
+},
+"nep": {
+"content_id": "nep-t87-v1",
+"language": "nep",
+"title": "प्रभु"
+},
+"por": {
+"content_id": "por-t87-v1",
+"language": "por",
+"title": "Senhor"
+},
+"swh": {
+"content_id": "swh-t87-v1",
+"language": "swh",
+"title": "Bwana"
+},
+"tpi": {
+"content_id": "tpi-t87-v1",
+"language": "tpi",
+"title": "lord"
+},
+"zhs": {
+"content_id": "zhs-t87-v1",
+"language": "zhs",
+"title": "主"
+}
+}
+},
+"spa-t87-v1-audio": {
+"content_id": "spa-t87-v1-audio",
+"reference_id": 0,
+"index_reference": "señor",
+"localizations": {
+"eng": {
+"content_id": "eng-t87-v1-audio",
+"language": "eng",
+"title": "Lord"
+},
+"fra": {
+"content_id": "fra-t87-v1-audio",
+"language": "fra",
+"title": "Seigneur"
+}
+}
+},
+"spa-t88-v1": {
+"content_id": "spa-t88-v1",
+"reference_id": 0,
+"index_reference": "señor",
+"localizations": {
+"arb": {
+"content_id": "arb-t88-v1",
+"language": "arb",
+"title": "الرب"
+},
+"eng": {
+"content_id": "eng-t88-v1",
+"language": "eng",
+"title": "Lord"
+},
+"fra": {
+"content_id": "fra-t88-v1",
+"language": "fra",
+"title": "Seigneur"
+},
+"hin": {
+"content_id": "hin-t88-v1",
+"language": "hin",
+"title": "प्रभु"
+},
+"ind": {
+"content_id": "ind-t88-v1",
+"language": "ind",
+"title": "Tuhan"
+},
+"nep": {
+"content_id": "nep-t88-v1",
+"language": "nep",
+"title": "प्रभु"
+},
+"por": {
+"content_id": "por-t88-v1",
+"language": "por",
+"title": "Senhor"
+},
+"swh": {
+"content_id": "swh-t88-v1",
+"language": "swh",
+"title": "Bwana"
+},
+"tpi": {
+"content_id": "tpi-t88-v1",
+"language": "tpi",
+"title": "lord"
+},
+"zhs": {
+"content_id": "zhs-t88-v1",
+"language": "zhs",
+"title": "主、耶和华"
+}
+}
+},
+"spa-t88-v1-audio": {
+"content_id": "spa-t88-v1-audio",
+"reference_id": 0,
+"index_reference": "señor",
+"localizations": {
+"eng": {
+"content_id": "eng-t88-v1-audio",
+"language": "eng",
+"title": "Lord"
+},
+"fra": {
+"content_id": "fra-t88-v1-audio",
+"language": "fra",
+"title": "Seigneur"
+}
+}
+},
 "spa-t89-v1": {
 "content_id": "spa-t89-v1",
 "reference_id": 0,
@@ -6019,6 +5537,70 @@
 "content_id": "zht-t89-v1",
 "language": "zht",
 "title": "馬利亞"
+}
+}
+},
+"spa-t90-v1": {
+"content_id": "spa-t90-v1",
+"reference_id": 0,
+"index_reference": "maestro",
+"localizations": {
+"arb": {
+"content_id": "arb-t90-v1",
+"language": "arb",
+"title": "السيِّد"
+},
+"eng": {
+"content_id": "eng-t90-v1",
+"language": "eng",
+"title": "master"
+},
+"fra": {
+"content_id": "fra-t90-v1",
+"language": "fra",
+"title": "maître"
+},
+"ind": {
+"content_id": "ind-t90-v1",
+"language": "ind",
+"title": "tuan"
+},
+"nep": {
+"content_id": "nep-t90-v1",
+"language": "nep",
+"title": "मालिक"
+},
+"por": {
+"content_id": "por-t90-v1",
+"language": "por",
+"title": "mestre"
+},
+"swh": {
+"content_id": "swh-t90-v1",
+"language": "swh",
+"title": "bwana"
+},
+"tpi": {
+"content_id": "tpi-t90-v1",
+"language": "tpi",
+"title": "master"
+},
+"zht": {
+"content_id": "zht-t90-v1",
+"language": "zht",
+"title": "主人"
+}
+}
+},
+"spa-t90-v1-audio": {
+"content_id": "spa-t90-v1-audio",
+"reference_id": 0,
+"index_reference": "maestro",
+"localizations": {
+"eng": {
+"content_id": "eng-t90-v1-audio",
+"language": "eng",
+"title": "master"
 }
 }
 },
@@ -6076,63 +5658,6 @@
 "content_id": "zhs-t91-v1",
 "language": "zhs",
 "title": "怜悯"
-}
-}
-},
-"spa-t92-v1": {
-"content_id": "spa-t92-v1",
-"reference_id": 0,
-"index_reference": "messiah",
-"localizations": {
-"arb": {
-"content_id": "arb-t92-v1",
-"language": "arb",
-"title": "المسيَّا"
-},
-"eng": {
-"content_id": "eng-t92-v1",
-"language": "eng",
-"title": "Messiah"
-},
-"fra": {
-"content_id": "fra-t92-v1",
-"language": "fra",
-"title": "Messie"
-},
-"hin": {
-"content_id": "hin-t92-v1",
-"language": "hin",
-"title": "मसीहा"
-},
-"ind": {
-"content_id": "ind-t92-v1",
-"language": "ind",
-"title": "Mesias"
-},
-"nep": {
-"content_id": "nep-t92-v1",
-"language": "nep",
-"title": "मसीह"
-},
-"por": {
-"content_id": "por-t92-v1",
-"language": "por",
-"title": "Messias"
-},
-"swh": {
-"content_id": "swh-t92-v1",
-"language": "swh",
-"title": "Masihi"
-},
-"tpi": {
-"content_id": "tpi-t92-v1",
-"language": "tpi",
-"title": "messiah"
-},
-"zhs": {
-"content_id": "zhs-t92-v1",
-"language": "zhs",
-"title": "弥赛亚"
 }
 }
 },
@@ -7152,63 +6677,6 @@
 }
 }
 },
-"spa-t112-v1": {
-"content_id": "spa-t112-v1",
-"reference_id": 0,
-"index_reference": "robe",
-"localizations": {
-"arb": {
-"content_id": "arb-t112-v1",
-"language": "arb",
-"title": "ثوب (رداء)"
-},
-"eng": {
-"content_id": "eng-t112-v1",
-"language": "eng",
-"title": "robe"
-},
-"fra": {
-"content_id": "fra-t112-v1",
-"language": "fra",
-"title": "robe"
-},
-"hin": {
-"content_id": "hin-t112-v1",
-"language": "hin",
-"title": "वस्त्र"
-},
-"ind": {
-"content_id": "ind-t112-v1",
-"language": "ind",
-"title": "jubah"
-},
-"nep": {
-"content_id": "nep-t112-v1",
-"language": "nep",
-"title": "लुगा"
-},
-"por": {
-"content_id": "por-t112-v1",
-"language": "por",
-"title": "manto"
-},
-"swh": {
-"content_id": "swh-t112-v1",
-"language": "swh",
-"title": "vazi"
-},
-"tpi": {
-"content_id": "tpi-t112-v1",
-"language": "tpi",
-"title": "robe"
-},
-"zhs": {
-"content_id": "zhs-t112-v1",
-"language": "zhs",
-"title": "外袍"
-}
-}
-},
 "spa-t113-v1": {
 "content_id": "spa-t113-v1",
 "reference_id": 0,
@@ -7494,68 +6962,6 @@
 }
 }
 },
-"spa-t118-v1": {
-"content_id": "spa-t118-v1",
-"reference_id": 0,
-"index_reference": "satan",
-"localizations": {
-"arb": {
-"content_id": "arb-t118-v1",
-"language": "arb",
-"title": "الشيطان"
-},
-"eng": {
-"content_id": "eng-t118-v1",
-"language": "eng",
-"title": "Satan"
-},
-"fra": {
-"content_id": "fra-t118-v1.0.1",
-"language": "fra",
-"title": "Satan"
-},
-"hin": {
-"content_id": "hin-t118-v1",
-"language": "hin",
-"title": "शैतान"
-},
-"ind": {
-"content_id": "ind-t118-v1",
-"language": "ind",
-"title": "Iblis"
-},
-"nep": {
-"content_id": "nep-t118-v1",
-"language": "nep",
-"title": "शैतान"
-},
-"por": {
-"content_id": "por-t118-v1",
-"language": "por",
-"title": "Satanás"
-},
-"rus": {
-"content_id": "rus-t118-v1",
-"language": "rus",
-"title": "Сатана"
-},
-"swh": {
-"content_id": "swh-t118-v1",
-"language": "swh",
-"title": "Shetani"
-},
-"tpi": {
-"content_id": "tpi-t118-v1",
-"language": "tpi",
-"title": "satan"
-},
-"zhs": {
-"content_id": "zhs-t118-v1",
-"language": "zhs",
-"title": "撒但"
-}
-}
-},
 "spa-t119-v1": {
 "content_id": "spa-t119-v1",
 "reference_id": 0,
@@ -7662,6 +7068,90 @@
 "content_id": "zhs-t120-v1",
 "language": "zhs",
 "title": "经文"
+}
+}
+},
+"spa-t121-v1": {
+"content_id": "spa-t121-v1",
+"reference_id": 0,
+"index_reference": "mar de galilea",
+"localizations": {
+"arb": {
+"content_id": "arb-t121-v1",
+"language": "arb",
+"title": "بحر الجليل"
+},
+"eng": {
+"content_id": "eng-t121-v1",
+"language": "eng",
+"title": "Sea of Galilee"
+},
+"fra": {
+"content_id": "fra-t121-v1",
+"language": "fra",
+"title": "mer de Galilée"
+},
+"hin": {
+"content_id": "hin-t121-v1",
+"language": "hin",
+"title": "गलील की झील"
+},
+"ind": {
+"content_id": "ind-t121-v1",
+"language": "ind",
+"title": "Danau Galilea"
+},
+"nep": {
+"content_id": "nep-t121-v1",
+"language": "nep",
+"title": "गालीलको समुद्र"
+},
+"por": {
+"content_id": "por-t121-v1",
+"language": "por",
+"title": "Mar da Galileia"
+},
+"rus": {
+"content_id": "rus-t121-v1",
+"language": "rus",
+"title": "Море Галилейское"
+},
+"swh": {
+"content_id": "swh-t121-v1",
+"language": "swh",
+"title": "Bahari ya Galilaya"
+},
+"tpi": {
+"content_id": "tpi-t121-v1",
+"language": "tpi",
+"title": "sea-of-galilee"
+},
+"zhs": {
+"content_id": "zhs-t121-v1",
+"language": "zhs",
+"title": "加利利海"
+}
+}
+},
+"spa-t121-v1-audio": {
+"content_id": "spa-t121-v1-audio",
+"reference_id": 0,
+"index_reference": "mar de galilea",
+"localizations": {
+"eng": {
+"content_id": "eng-t121-v1-audio",
+"language": "eng",
+"title": "Sea of Galilee"
+},
+"fra": {
+"content_id": "fra-t121-v1-audio",
+"language": "fra",
+"title": "mer de Galilée"
+},
+"rus": {
+"content_id": "rus-t121-v1-audio",
+"language": "rus",
+"title": "Море Галилейское"
 }
 }
 },
@@ -7836,60 +7326,87 @@
 }
 }
 },
-"spa-t126-v2": {
-"content_id": "spa-t126-v2",
+"spa-t125-v1": {
+"content_id": "spa-t125-v1",
 "reference_id": 0,
-"index_reference": "slave",
+"index_reference": "pecado",
 "localizations": {
 "arb": {
-"content_id": "arb-t126-v2",
+"content_id": "arb-t125-v1",
 "language": "arb",
-"title": "عبد"
+"title": "خطية"
 },
 "eng": {
-"content_id": "eng-t126-v3",
+"content_id": "eng-t125-v1",
 "language": "eng",
-"title": "slave"
+"title": "sin"
 },
 "fra": {
-"content_id": "fra-t126-v2",
+"content_id": "fra-t125-v1",
 "language": "fra",
-"title": "esclave"
+"title": "péché"
 },
 "hin": {
-"content_id": "hin-t126-v2",
+"content_id": "hin-t125-v1",
 "language": "hin",
-"title": "दास"
+"title": "पाप"
 },
 "ind": {
-"content_id": "ind-t126-v2",
+"content_id": "ind-t125-v1",
 "language": "ind",
-"title": "budak"
+"title": "dosa"
 },
 "nep": {
-"content_id": "nep-t126-v2",
+"content_id": "nep-t125-v1",
 "language": "nep",
-"title": "दास"
+"title": "पाप"
 },
 "por": {
-"content_id": "por-t126-v2",
+"content_id": "por-t125-v1",
 "language": "por",
-"title": "escravo"
+"title": "pecado"
+},
+"rus": {
+"content_id": "rus-t125-v1",
+"language": "rus",
+"title": "Грех"
 },
 "swh": {
-"content_id": "swh-t126-v2",
+"content_id": "swh-t125-v1",
 "language": "swh",
-"title": "mtumwa"
+"title": "Dhambi"
 },
 "tpi": {
-"content_id": "tpi-t126-v2",
+"content_id": "tpi-t125-v1",
 "language": "tpi",
-"title": "slave"
+"title": "sin"
 },
 "zhs": {
-"content_id": "zhs-t126-v2",
+"content_id": "zhs-t125-v1",
 "language": "zhs",
-"title": "奴隶"
+"title": "罪"
+}
+}
+},
+"spa-t125-v1-audio": {
+"content_id": "spa-t125-v1-audio",
+"reference_id": 0,
+"index_reference": "pecado",
+"localizations": {
+"eng": {
+"content_id": "eng-t125-v1-audio",
+"language": "eng",
+"title": "sin"
+},
+"fra": {
+"content_id": "fra-t125-v1-audio",
+"language": "fra",
+"title": "péché"
+},
+"rus": {
+"content_id": "rus-t125-v1-audio",
+"language": "rus",
+"title": "Грех"
 }
 }
 },
@@ -8468,68 +7985,6 @@
 }
 }
 },
-"spa-t137-v1": {
-"content_id": "spa-t137-v1",
-"reference_id": 0,
-"index_reference": "teachersofthelaw",
-"localizations": {
-"arb": {
-"content_id": "arb-t137-v1",
-"language": "arb",
-"title": "معلّمو الناموس (الشريعة)"
-},
-"eng": {
-"content_id": "eng-t137-v1",
-"language": "eng",
-"title": "teachers of the Law"
-},
-"fra": {
-"content_id": "fra-t137-v1",
-"language": "fra",
-"title": "docteurs de la loi"
-},
-"hin": {
-"content_id": "hin-t137-v1",
-"language": "hin",
-"title": "व्यवस्था के शिक्षक"
-},
-"ind": {
-"content_id": "ind-t137-v1",
-"language": "ind",
-"title": "Para pengajar hukum Taurat"
-},
-"nep": {
-"content_id": "nep-t137-v1",
-"language": "nep",
-"title": "व्यवस्थाको शिक्षकहरू"
-},
-"por": {
-"content_id": "por-t137-v1",
-"language": "por",
-"title": "mestres da Lei"
-},
-"rus": {
-"content_id": "rus-t137-v1",
-"language": "rus",
-"title": "Учителя Закона"
-},
-"swh": {
-"content_id": "swh-t137-v1",
-"language": "swh",
-"title": "walimu wa sheria"
-},
-"tpi": {
-"content_id": "tpi-t137-v1",
-"language": "tpi",
-"title": "teachers-of-the-law"
-},
-"zhs": {
-"content_id": "zhs-t137-v1",
-"language": "zhs",
-"title": "律法教师、教法师"
-}
-}
-},
 "spa-t138-v1": {
 "content_id": "spa-t138-v1",
 "reference_id": 0,
@@ -8921,63 +8376,6 @@
 "content_id": "zhs-t144-v1",
 "language": "zhs",
 "title": "守望台"
-}
-}
-},
-"spa-t145-v1": {
-"content_id": "spa-t145-v1",
-"reference_id": 0,
-"index_reference": "wilderness",
-"localizations": {
-"arb": {
-"content_id": "arb-t145-v1",
-"language": "arb",
-"title": "البرية (قفر)"
-},
-"eng": {
-"content_id": "eng-t145-v1",
-"language": "eng",
-"title": "wilderness"
-},
-"fra": {
-"content_id": "fra-t145-v1",
-"language": "fra",
-"title": "désert"
-},
-"hin": {
-"content_id": "hin-t145-v1",
-"language": "hin",
-"title": "जंगल"
-},
-"ind": {
-"content_id": "ind-t145-v1",
-"language": "ind",
-"title": "padang gurun"
-},
-"nep": {
-"content_id": "nep-t145-v1",
-"language": "nep",
-"title": "मरुभूमि"
-},
-"por": {
-"content_id": "por-t145-v1",
-"language": "por",
-"title": "região desabitada"
-},
-"swh": {
-"content_id": "swh-t145-v1",
-"language": "swh",
-"title": "jangwa"
-},
-"tpi": {
-"content_id": "tpi-t145-v1",
-"language": "tpi",
-"title": "wilderness"
-},
-"zhs": {
-"content_id": "zhs-t145-v1",
-"language": "zhs",
-"title": "旷野"
 }
 }
 },
@@ -9702,6 +9100,80 @@
 }
 }
 },
+"spa-t160-v1": {
+"content_id": "spa-t160-v1",
+"reference_id": 0,
+"index_reference": "buenas nuevas",
+"localizations": {
+"arb": {
+"content_id": "arb-t160-v1",
+"language": "arb",
+"title": "أخبار سارة (بشارة الإنجيل)"
+},
+"eng": {
+"content_id": "eng-t160-v1",
+"language": "eng",
+"title": "good news"
+},
+"fra": {
+"content_id": "fra-t160-v1",
+"language": "fra",
+"title": "Bonne Nouvelle"
+},
+"hin": {
+"content_id": "hin-t160-v1",
+"language": "hin",
+"title": "शुभ संदेश"
+},
+"ind": {
+"content_id": "ind-t160-v1",
+"language": "ind",
+"title": "kabar baik"
+},
+"nep": {
+"content_id": "nep-t160-v1",
+"language": "nep",
+"title": "सुसमाचार"
+},
+"por": {
+"content_id": "por-t160-v1",
+"language": "por",
+"title": "boas novas"
+},
+"swh": {
+"content_id": "swh-t160-v1",
+"language": "swh",
+"title": "habari njema"
+},
+"tpi": {
+"content_id": "tpi-t160-v1",
+"language": "tpi",
+"title": "good-news"
+},
+"zhs": {
+"content_id": "zhs-t160-v1",
+"language": "zhs",
+"title": "好消息"
+}
+}
+},
+"spa-t160-v1-audio": {
+"content_id": "spa-t160-v1-audio",
+"reference_id": 0,
+"index_reference": "buenas nuevas",
+"localizations": {
+"eng": {
+"content_id": "eng-t160-v1-audio",
+"language": "eng",
+"title": "good news"
+},
+"fra": {
+"content_id": "fra-t160-v1-audio",
+"language": "fra",
+"title": "Bonne Nouvelle"
+}
+}
+},
 "spa-t161-v1": {
 "content_id": "spa-t161-v1",
 "reference_id": 0,
@@ -9860,63 +9332,6 @@
 "content_id": "zht-t163-v1",
 "language": "zht",
 "title": "除罪祭或相關儀式"
-}
-}
-},
-"spa-t164-v1": {
-"content_id": "spa-t164-v1",
-"reference_id": 0,
-"index_reference": "festivalofunleavenedbread",
-"localizations": {
-"arb": {
-"content_id": "arb-t164-v1",
-"language": "arb",
-"title": "عيد الفطير (الخبز غير المُختمر)"
-},
-"eng": {
-"content_id": "eng-t164-v1",
-"language": "eng",
-"title": "Festival of Unleavened Bread"
-},
-"fra": {
-"content_id": "fra-t164-v1",
-"language": "fra",
-"title": "fête des Pains sans levain"
-},
-"hin": {
-"content_id": "hin-t164-v1",
-"language": "hin",
-"title": "अख़मीरी रोटी का त्योहार"
-},
-"ind": {
-"content_id": "ind-t164-v1",
-"language": "ind",
-"title": "Perayaan Roti Tidak Beragi"
-},
-"nep": {
-"content_id": "nep-t164-v1",
-"language": "nep",
-"title": "अखमिरी रोटीको चाड"
-},
-"por": {
-"content_id": "por-t164-v1",
-"language": "por",
-"title": "Festa dos Pães Asmos"
-},
-"swh": {
-"content_id": "swh-t164-v1",
-"language": "swh",
-"title": "Tamasha la Mikate isiyotiwa chachu"
-},
-"tpi": {
-"content_id": "tpi-t164-v1",
-"language": "tpi",
-"title": "festival-of-unleavened-bread"
-},
-"zhs": {
-"content_id": "zhs-t164-v1",
-"language": "zhs",
-"title": "无酵节"
 }
 }
 },
@@ -11394,58 +10809,6 @@
 }
 }
 },
-"spa-t193-v1": {
-"content_id": "spa-t193-v1",
-"reference_id": 0,
-"index_reference": "sojourner",
-"localizations": {
-"arb": {
-"content_id": "arb-t193-v1",
-"language": "arb",
-"title": "النزيل"
-},
-"eng": {
-"content_id": "eng-t193-v2",
-"language": "eng",
-"title": "sojourner"
-},
-"fra": {
-"content_id": "fra-t193-v1",
-"language": "fra",
-"title": "voyager"
-},
-"ind": {
-"content_id": "ind-t193-v1",
-"language": "ind",
-"title": "orang asing"
-},
-"nep": {
-"content_id": "nep-t193-v1",
-"language": "nep",
-"title": "प्रवासी"
-},
-"por": {
-"content_id": "por-t193-v1",
-"language": "por",
-"title": "peregrino"
-},
-"swh": {
-"content_id": "swh-t193-v1",
-"language": "swh",
-"title": "mgeni"
-},
-"tpi": {
-"content_id": "tpi-t193-v1",
-"language": "tpi",
-"title": "sojourner"
-},
-"zht": {
-"content_id": "zht-t193-v1",
-"language": "zht",
-"title": "寄居者"
-}
-}
-},
 "spa-t194-v1": {
 "content_id": "spa-t194-v1",
 "reference_id": 0,
@@ -11713,63 +11076,6 @@
 "content_id": "zht-t198-v1",
 "language": "zht",
 "title": "軛"
-}
-}
-},
-"spa-t199-v1": {
-"content_id": "spa-t199-v1",
-"reference_id": 0,
-"index_reference": "glorify",
-"localizations": {
-"arb": {
-"content_id": "arb-t199-v1",
-"language": "arb",
-"title": "تمجيد"
-},
-"eng": {
-"content_id": "eng-t199-v1",
-"language": "eng",
-"title": "glorify"
-},
-"fra": {
-"content_id": "fra-t199-v1",
-"language": "fra",
-"title": "glorifier"
-},
-"hin": {
-"content_id": "hin-t199-v1",
-"language": "hin",
-"title": "महिमा करना"
-},
-"ind": {
-"content_id": "ind-t199-v1",
-"language": "ind",
-"title": "memuliakan"
-},
-"nep": {
-"content_id": "nep-t199-v1",
-"language": "nep",
-"title": "महिमा दिनु"
-},
-"por": {
-"content_id": "por-t199-v1",
-"language": "por",
-"title": "glorificar"
-},
-"swh": {
-"content_id": "swh-t199-v1",
-"language": "swh",
-"title": "kumtukuza"
-},
-"tpi": {
-"content_id": "tpi-t199-v1",
-"language": "tpi",
-"title": "glorify"
-},
-"zhs": {
-"content_id": "zhs-t199-v1",
-"language": "zhs",
-"title": "荣耀"
 }
 }
 },
@@ -14306,6 +13612,700 @@
 "content_id": "zht-t293-v1",
 "language": "zht",
 "title": "淫亂"
+}
+}
+},
+"spa-t11-v1": {
+"content_id": "spa-t11-v1",
+"reference_id": 0,
+"index_reference": "belief",
+"localizations": {
+"arb": {
+"content_id": "arb-t11-v1",
+"language": "arb",
+"title": "إيمان"
+},
+"eng": {
+"content_id": "eng-t11-v1",
+"language": "eng",
+"title": "belief"
+},
+"fra": {
+"content_id": "fra-t11-v1",
+"language": "fra",
+"title": "croire"
+},
+"hin": {
+"content_id": "hin-t11-v1",
+"language": "hin",
+"title": "मानना"
+},
+"ind": {
+"content_id": "ind-t11-v1",
+"language": "ind",
+"title": "percaya"
+},
+"nep": {
+"content_id": "nep-t11-v1",
+"language": "nep",
+"title": "विश्वास"
+},
+"por": {
+"content_id": "por-t11-v1",
+"language": "por",
+"title": "crença"
+},
+"rus": {
+"content_id": "rus-t11-v1",
+"language": "rus",
+"title": "Вера/верить"
+},
+"swh": {
+"content_id": "swh-t11-v1",
+"language": "swh",
+"title": "imani"
+},
+"tpi": {
+"content_id": "tpi-t11-v1",
+"language": "tpi",
+"title": "belief"
+},
+"zhs": {
+"content_id": "zhs-t11-v1",
+"language": "zhs",
+"title": "信"
+}
+}
+},
+"spa-t47-v1": {
+"content_id": "spa-t47-v1",
+"reference_id": 0,
+"index_reference": "evilspirit",
+"localizations": {
+"arb": {
+"content_id": "arb-t47-v1",
+"language": "arb",
+"title": "روح شرير"
+},
+"eng": {
+"content_id": "eng-t47-v1",
+"language": "eng",
+"title": "evil spirit"
+},
+"fra": {
+"content_id": "fra-t47-v1",
+"language": "fra",
+"title": "mauvais esprit"
+},
+"hin": {
+"content_id": "hin-t47-v1",
+"language": "hin",
+"title": "दुष्ट आत्मा"
+},
+"ind": {
+"content_id": "ind-t47-v1",
+"language": "ind",
+"title": "roh jahat"
+},
+"nep": {
+"content_id": "nep-t47-v1",
+"language": "nep",
+"title": "दुष्ट आत्मा"
+},
+"por": {
+"content_id": "por-t47-v1",
+"language": "por",
+"title": "espírito maligno"
+},
+"swh": {
+"content_id": "swh-t47-v1",
+"language": "swh",
+"title": "pepo mbaya"
+},
+"tpi": {
+"content_id": "tpi-t47-v1",
+"language": "tpi",
+"title": "evil-spirit"
+},
+"zhs": {
+"content_id": "zhs-t47-v1",
+"language": "zhs",
+"title": "邪灵"
+}
+}
+},
+"spa-t57-v2.1": {
+"content_id": "spa-t57-v2.1",
+"reference_id": 0,
+"index_reference": "gerasenes",
+"localizations": {
+"arb": {
+"content_id": "arb-t57-v2",
+"language": "arb",
+"title": "كورة الجدريين (الجرجسيين)"
+},
+"eng": {
+"content_id": "eng-t57-v2.1",
+"language": "eng",
+"title": "Gerasenes"
+},
+"fra": {
+"content_id": "fra-t57-v1",
+"language": "fra",
+"title": "Gérasa"
+},
+"hin": {
+"content_id": "hin-t57-v1",
+"language": "hin",
+"title": "गिरासेनियों"
+},
+"ind": {
+"content_id": "ind-t57-v1",
+"language": "ind",
+"title": "Gerasa"
+},
+"nep": {
+"content_id": "nep-t57-v2",
+"language": "nep",
+"title": "गेरासेनीहरू"
+},
+"por": {
+"content_id": "por-t57-v1",
+"language": "por",
+"title": "Gerasenos"
+},
+"swh": {
+"content_id": "swh-t57-v2",
+"language": "swh",
+"title": "Wagerasi"
+},
+"tpi": {
+"content_id": "tpi-t57-v2.1",
+"language": "tpi",
+"title": "gerasenes"
+},
+"zhs": {
+"content_id": "zhs-t57-v1",
+"language": "zhs",
+"title": "格拉森人"
+}
+}
+},
+"spa-t92-v1": {
+"content_id": "spa-t92-v1",
+"reference_id": 0,
+"index_reference": "messiah",
+"localizations": {
+"arb": {
+"content_id": "arb-t92-v1",
+"language": "arb",
+"title": "المسيَّا"
+},
+"eng": {
+"content_id": "eng-t92-v1",
+"language": "eng",
+"title": "Messiah"
+},
+"fra": {
+"content_id": "fra-t92-v1",
+"language": "fra",
+"title": "Messie"
+},
+"hin": {
+"content_id": "hin-t92-v1",
+"language": "hin",
+"title": "मसीहा"
+},
+"ind": {
+"content_id": "ind-t92-v1",
+"language": "ind",
+"title": "Mesias"
+},
+"nep": {
+"content_id": "nep-t92-v1",
+"language": "nep",
+"title": "मसीह"
+},
+"por": {
+"content_id": "por-t92-v1",
+"language": "por",
+"title": "Messias"
+},
+"swh": {
+"content_id": "swh-t92-v1",
+"language": "swh",
+"title": "Masihi"
+},
+"tpi": {
+"content_id": "tpi-t92-v1",
+"language": "tpi",
+"title": "messiah"
+},
+"zhs": {
+"content_id": "zhs-t92-v1",
+"language": "zhs",
+"title": "弥赛亚"
+}
+}
+},
+"spa-t112-v1": {
+"content_id": "spa-t112-v1",
+"reference_id": 0,
+"index_reference": "robe",
+"localizations": {
+"arb": {
+"content_id": "arb-t112-v1",
+"language": "arb",
+"title": "ثوب (رداء)"
+},
+"eng": {
+"content_id": "eng-t112-v1",
+"language": "eng",
+"title": "robe"
+},
+"fra": {
+"content_id": "fra-t112-v1",
+"language": "fra",
+"title": "robe"
+},
+"hin": {
+"content_id": "hin-t112-v1",
+"language": "hin",
+"title": "वस्त्र"
+},
+"ind": {
+"content_id": "ind-t112-v1",
+"language": "ind",
+"title": "jubah"
+},
+"nep": {
+"content_id": "nep-t112-v1",
+"language": "nep",
+"title": "लुगा"
+},
+"por": {
+"content_id": "por-t112-v1",
+"language": "por",
+"title": "manto"
+},
+"swh": {
+"content_id": "swh-t112-v1",
+"language": "swh",
+"title": "vazi"
+},
+"tpi": {
+"content_id": "tpi-t112-v1",
+"language": "tpi",
+"title": "robe"
+},
+"zhs": {
+"content_id": "zhs-t112-v1",
+"language": "zhs",
+"title": "外袍"
+}
+}
+},
+"spa-t118-v1": {
+"content_id": "spa-t118-v1",
+"reference_id": 0,
+"index_reference": "satan",
+"localizations": {
+"arb": {
+"content_id": "arb-t118-v1",
+"language": "arb",
+"title": "الشيطان"
+},
+"eng": {
+"content_id": "eng-t118-v1",
+"language": "eng",
+"title": "Satan"
+},
+"fra": {
+"content_id": "fra-t118-v1.0.1",
+"language": "fra",
+"title": "Satan"
+},
+"hin": {
+"content_id": "hin-t118-v1",
+"language": "hin",
+"title": "शैतान"
+},
+"ind": {
+"content_id": "ind-t118-v1",
+"language": "ind",
+"title": "Iblis"
+},
+"nep": {
+"content_id": "nep-t118-v1",
+"language": "nep",
+"title": "शैतान"
+},
+"por": {
+"content_id": "por-t118-v1",
+"language": "por",
+"title": "Satanás"
+},
+"rus": {
+"content_id": "rus-t118-v1",
+"language": "rus",
+"title": "Сатана"
+},
+"swh": {
+"content_id": "swh-t118-v1",
+"language": "swh",
+"title": "Shetani"
+},
+"tpi": {
+"content_id": "tpi-t118-v1",
+"language": "tpi",
+"title": "satan"
+},
+"zhs": {
+"content_id": "zhs-t118-v1",
+"language": "zhs",
+"title": "撒但"
+}
+}
+},
+"spa-t126-v2": {
+"content_id": "spa-t126-v2",
+"reference_id": 0,
+"index_reference": "slave",
+"localizations": {
+"arb": {
+"content_id": "arb-t126-v2",
+"language": "arb",
+"title": "عبد"
+},
+"eng": {
+"content_id": "eng-t126-v3",
+"language": "eng",
+"title": "slave"
+},
+"fra": {
+"content_id": "fra-t126-v2",
+"language": "fra",
+"title": "esclave"
+},
+"hin": {
+"content_id": "hin-t126-v2",
+"language": "hin",
+"title": "दास"
+},
+"ind": {
+"content_id": "ind-t126-v2",
+"language": "ind",
+"title": "budak"
+},
+"nep": {
+"content_id": "nep-t126-v2",
+"language": "nep",
+"title": "दास"
+},
+"por": {
+"content_id": "por-t126-v2",
+"language": "por",
+"title": "escravo"
+},
+"swh": {
+"content_id": "swh-t126-v2",
+"language": "swh",
+"title": "mtumwa"
+},
+"tpi": {
+"content_id": "tpi-t126-v2",
+"language": "tpi",
+"title": "slave"
+},
+"zhs": {
+"content_id": "zhs-t126-v2",
+"language": "zhs",
+"title": "奴隶"
+}
+}
+},
+"spa-t137-v1": {
+"content_id": "spa-t137-v1",
+"reference_id": 0,
+"index_reference": "teachersofthelaw",
+"localizations": {
+"arb": {
+"content_id": "arb-t137-v1",
+"language": "arb",
+"title": "معلّمو الناموس (الشريعة)"
+},
+"eng": {
+"content_id": "eng-t137-v1",
+"language": "eng",
+"title": "teachers of the Law"
+},
+"fra": {
+"content_id": "fra-t137-v1",
+"language": "fra",
+"title": "docteurs de la loi"
+},
+"hin": {
+"content_id": "hin-t137-v1",
+"language": "hin",
+"title": "व्यवस्था के शिक्षक"
+},
+"ind": {
+"content_id": "ind-t137-v1",
+"language": "ind",
+"title": "Para pengajar hukum Taurat"
+},
+"nep": {
+"content_id": "nep-t137-v1",
+"language": "nep",
+"title": "व्यवस्थाको शिक्षकहरू"
+},
+"por": {
+"content_id": "por-t137-v1",
+"language": "por",
+"title": "mestres da Lei"
+},
+"rus": {
+"content_id": "rus-t137-v1",
+"language": "rus",
+"title": "Учителя Закона"
+},
+"swh": {
+"content_id": "swh-t137-v1",
+"language": "swh",
+"title": "walimu wa sheria"
+},
+"tpi": {
+"content_id": "tpi-t137-v1",
+"language": "tpi",
+"title": "teachers-of-the-law"
+},
+"zhs": {
+"content_id": "zhs-t137-v1",
+"language": "zhs",
+"title": "律法教师、教法师"
+}
+}
+},
+"spa-t145-v1": {
+"content_id": "spa-t145-v1",
+"reference_id": 0,
+"index_reference": "wilderness",
+"localizations": {
+"arb": {
+"content_id": "arb-t145-v1",
+"language": "arb",
+"title": "البرية (قفر)"
+},
+"eng": {
+"content_id": "eng-t145-v1",
+"language": "eng",
+"title": "wilderness"
+},
+"fra": {
+"content_id": "fra-t145-v1",
+"language": "fra",
+"title": "désert"
+},
+"hin": {
+"content_id": "hin-t145-v1",
+"language": "hin",
+"title": "जंगल"
+},
+"ind": {
+"content_id": "ind-t145-v1",
+"language": "ind",
+"title": "padang gurun"
+},
+"nep": {
+"content_id": "nep-t145-v1",
+"language": "nep",
+"title": "मरुभूमि"
+},
+"por": {
+"content_id": "por-t145-v1",
+"language": "por",
+"title": "região desabitada"
+},
+"swh": {
+"content_id": "swh-t145-v1",
+"language": "swh",
+"title": "jangwa"
+},
+"tpi": {
+"content_id": "tpi-t145-v1",
+"language": "tpi",
+"title": "wilderness"
+},
+"zhs": {
+"content_id": "zhs-t145-v1",
+"language": "zhs",
+"title": "旷野"
+}
+}
+},
+"spa-t164-v1": {
+"content_id": "spa-t164-v1",
+"reference_id": 0,
+"index_reference": "festivalofunleavenedbread",
+"localizations": {
+"arb": {
+"content_id": "arb-t164-v1",
+"language": "arb",
+"title": "عيد الفطير (الخبز غير المُختمر)"
+},
+"eng": {
+"content_id": "eng-t164-v1",
+"language": "eng",
+"title": "Festival of Unleavened Bread"
+},
+"fra": {
+"content_id": "fra-t164-v1",
+"language": "fra",
+"title": "fête des Pains sans levain"
+},
+"hin": {
+"content_id": "hin-t164-v1",
+"language": "hin",
+"title": "अख़मीरी रोटी का त्योहार"
+},
+"ind": {
+"content_id": "ind-t164-v1",
+"language": "ind",
+"title": "Perayaan Roti Tidak Beragi"
+},
+"nep": {
+"content_id": "nep-t164-v1",
+"language": "nep",
+"title": "अखमिरी रोटीको चाड"
+},
+"por": {
+"content_id": "por-t164-v1",
+"language": "por",
+"title": "Festa dos Pães Asmos"
+},
+"swh": {
+"content_id": "swh-t164-v1",
+"language": "swh",
+"title": "Tamasha la Mikate isiyotiwa chachu"
+},
+"tpi": {
+"content_id": "tpi-t164-v1",
+"language": "tpi",
+"title": "festival-of-unleavened-bread"
+},
+"zhs": {
+"content_id": "zhs-t164-v1",
+"language": "zhs",
+"title": "无酵节"
+}
+}
+},
+"spa-t193-v1": {
+"content_id": "spa-t193-v1",
+"reference_id": 0,
+"index_reference": "sojourner",
+"localizations": {
+"arb": {
+"content_id": "arb-t193-v1",
+"language": "arb",
+"title": "النزيل"
+},
+"eng": {
+"content_id": "eng-t193-v2",
+"language": "eng",
+"title": "sojourner"
+},
+"fra": {
+"content_id": "fra-t193-v1",
+"language": "fra",
+"title": "voyager"
+},
+"ind": {
+"content_id": "ind-t193-v1",
+"language": "ind",
+"title": "orang asing"
+},
+"nep": {
+"content_id": "nep-t193-v1",
+"language": "nep",
+"title": "प्रवासी"
+},
+"por": {
+"content_id": "por-t193-v1",
+"language": "por",
+"title": "peregrino"
+},
+"swh": {
+"content_id": "swh-t193-v1",
+"language": "swh",
+"title": "mgeni"
+},
+"tpi": {
+"content_id": "tpi-t193-v1",
+"language": "tpi",
+"title": "sojourner"
+},
+"zht": {
+"content_id": "zht-t193-v1",
+"language": "zht",
+"title": "寄居者"
+}
+}
+},
+"spa-t199-v1": {
+"content_id": "spa-t199-v1",
+"reference_id": 0,
+"index_reference": "glorify",
+"localizations": {
+"arb": {
+"content_id": "arb-t199-v1",
+"language": "arb",
+"title": "تمجيد"
+},
+"eng": {
+"content_id": "eng-t199-v1",
+"language": "eng",
+"title": "glorify"
+},
+"fra": {
+"content_id": "fra-t199-v1",
+"language": "fra",
+"title": "glorifier"
+},
+"hin": {
+"content_id": "hin-t199-v1",
+"language": "hin",
+"title": "महिमा करना"
+},
+"ind": {
+"content_id": "ind-t199-v1",
+"language": "ind",
+"title": "memuliakan"
+},
+"nep": {
+"content_id": "nep-t199-v1",
+"language": "nep",
+"title": "महिमा दिनु"
+},
+"por": {
+"content_id": "por-t199-v1",
+"language": "por",
+"title": "glorificar"
+},
+"swh": {
+"content_id": "swh-t199-v1",
+"language": "swh",
+"title": "kumtukuza"
+},
+"tpi": {
+"content_id": "tpi-t199-v1",
+"language": "tpi",
+"title": "glorify"
+},
+"zhs": {
+"content_id": "zhs-t199-v1",
+"language": "zhs",
+"title": "荣耀"
 }
 }
 }

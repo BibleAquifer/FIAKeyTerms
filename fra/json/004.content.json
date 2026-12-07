@@ -84,6 +84,30 @@
 "end_ref_usfm": "2KI 18:12"
 },
 {
+"start_ref": "12019029",
+"start_ref_usfm": "2KI 19:29",
+"end_ref": "12019037",
+"end_ref_usfm": "2KI 19:37"
+},
+{
+"start_ref": "12020001",
+"start_ref_usfm": "2KI 20:1",
+"end_ref": "12020011",
+"end_ref_usfm": "2KI 20:11"
+},
+{
+"start_ref": "12021001",
+"start_ref_usfm": "2KI 21:1",
+"end_ref": "12021009",
+"end_ref_usfm": "2KI 21:9"
+},
+{
+"start_ref": "12022001",
+"start_ref_usfm": "2KI 22:1",
+"end_ref": "12022007",
+"end_ref_usfm": "2KI 22:7"
+},
+{
 "start_ref": "13003001",
 "start_ref_usfm": "1CH 3:1",
 "end_ref": "13003009",
@@ -241,7 +265,7 @@
 {
 "id": "person:David",
 "type": "person",
-"confidence": 0.5665,
+"confidence": 0.5613,
 "match_method": "scored",
 "preferred_label": "David"
 }
@@ -331,6 +355,30 @@
 "start_ref_usfm": "2KI 18:1",
 "end_ref": "12018012",
 "end_ref_usfm": "2KI 18:12"
+},
+{
+"start_ref": "12019029",
+"start_ref_usfm": "2KI 19:29",
+"end_ref": "12019037",
+"end_ref_usfm": "2KI 19:37"
+},
+{
+"start_ref": "12020001",
+"start_ref_usfm": "2KI 20:1",
+"end_ref": "12020011",
+"end_ref_usfm": "2KI 20:11"
+},
+{
+"start_ref": "12021001",
+"start_ref_usfm": "2KI 21:1",
+"end_ref": "12021009",
+"end_ref_usfm": "2KI 21:9"
+},
+{
+"start_ref": "12022001",
+"start_ref_usfm": "2KI 22:1",
+"end_ref": "12022007",
+"end_ref_usfm": "2KI 22:7"
 },
 {
 "start_ref": "13003001",
@@ -1757,6 +1805,12 @@
 "end_ref_usfm": "2KI 10:36"
 },
 {
+"start_ref": "12015008",
+"start_ref_usfm": "2KI 15:8",
+"end_ref": "12015016",
+"end_ref_usfm": "2KI 15:16"
+},
+{
 "start_ref": "12017007",
 "start_ref_usfm": "2KI 17:7",
 "end_ref": "12017023",
@@ -1767,6 +1821,12 @@
 "start_ref_usfm": "2KI 17:24",
 "end_ref": "12017041",
 "end_ref_usfm": "2KI 17:41"
+},
+{
+"start_ref": "12020012",
+"start_ref_usfm": "2KI 20:12",
+"end_ref": "12020021",
+"end_ref_usfm": "2KI 20:21"
 },
 {
 "start_ref": "13001001",
@@ -1977,18 +2037,6 @@
 "start_ref_usfm": "1CH 24:1",
 "end_ref": "13024019",
 "end_ref_usfm": "1CH 24:19"
-},
-{
-"start_ref": "13024020",
-"start_ref_usfm": "1CH 24:20",
-"end_ref": "13024031",
-"end_ref_usfm": "1CH 24:31"
-},
-{
-"start_ref": "13026001",
-"start_ref_usfm": "1CH 26:1",
-"end_ref": "13026019",
-"end_ref_usfm": "1CH 26:19"
 }
 ],
 "resource": [],
@@ -2675,6 +2723,12 @@
 "end_ref_usfm": "2KI 3:9"
 },
 {
+"start_ref": "12024018",
+"start_ref_usfm": "2KI 24:18",
+"end_ref": "12025007",
+"end_ref_usfm": "2KI 25:7"
+},
+{
 "start_ref": "13005001",
 "start_ref_usfm": "1CH 5:1",
 "end_ref": "13005010",
@@ -2757,12 +2811,6 @@
 "start_ref_usfm": "MAT 3:1",
 "end_ref": "40003017",
 "end_ref_usfm": "MAT 3:17"
-},
-{
-"start_ref": "40011007",
-"start_ref_usfm": "MAT 11:7",
-"end_ref": "40011019",
-"end_ref_usfm": "MAT 11:19"
 }
 ],
 "resource": [
@@ -2778,7 +2826,7 @@
 {
 "id": "place:Arabah",
 "type": "place",
-"confidence": 0.6019,
+"confidence": 0.6022,
 "match_method": "scored",
 "preferred_label": "Arabah"
 }
@@ -3308,6 +3356,12 @@
 "end_ref_usfm": "2KI 3:9"
 },
 {
+"start_ref": "12024018",
+"start_ref_usfm": "2KI 24:18",
+"end_ref": "12025007",
+"end_ref_usfm": "2KI 25:7"
+},
+{
 "start_ref": "13005001",
 "start_ref_usfm": "1CH 5:1",
 "end_ref": "13005010",
@@ -3390,12 +3444,6 @@
 "start_ref_usfm": "MAT 3:1",
 "end_ref": "40003017",
 "end_ref_usfm": "MAT 3:17"
-},
-{
-"start_ref": "40011007",
-"start_ref_usfm": "MAT 11:7",
-"end_ref": "40011019",
-"end_ref_usfm": "MAT 11:19"
 }
 ],
 "resource": [
@@ -5292,10 +5340,40 @@
 "end_ref_usfm": "1KI 20:34"
 },
 {
+"start_ref": "12017007",
+"start_ref_usfm": "2KI 17:7",
+"end_ref": "12017023",
+"end_ref_usfm": "2KI 17:23"
+},
+{
 "start_ref": "12017024",
 "start_ref_usfm": "2KI 17:24",
 "end_ref": "12017041",
 "end_ref_usfm": "2KI 17:41"
+},
+{
+"start_ref": "12019029",
+"start_ref_usfm": "2KI 19:29",
+"end_ref": "12019037",
+"end_ref_usfm": "2KI 19:37"
+},
+{
+"start_ref": "12022008",
+"start_ref_usfm": "2KI 22:8",
+"end_ref": "12022020",
+"end_ref_usfm": "2KI 22:20"
+},
+{
+"start_ref": "12023008",
+"start_ref_usfm": "2KI 23:8",
+"end_ref": "12023014",
+"end_ref_usfm": "2KI 23:14"
+},
+{
+"start_ref": "12023021",
+"start_ref_usfm": "2KI 23:21",
+"end_ref": "12023030",
+"end_ref_usfm": "2KI 23:30"
 },
 {
 "start_ref": "13005018",
@@ -5500,24 +5578,6 @@
 "start_ref_usfm": "2CO 4:1",
 "end_ref": "47004006",
 "end_ref_usfm": "2CO 4:6"
-},
-{
-"start_ref": "48004008",
-"start_ref_usfm": "GAL 4:8",
-"end_ref": "48004020",
-"end_ref_usfm": "GAL 4:20"
-},
-{
-"start_ref": "50003017",
-"start_ref_usfm": "PHP 3:17",
-"end_ref": "50004001",
-"end_ref_usfm": "PHP 4:1"
-},
-{
-"start_ref": "53002001",
-"start_ref_usfm": "2TH 2:1",
-"end_ref": "53002012",
-"end_ref_usfm": "2TH 2:12"
 }
 ],
 "resource": [],
@@ -6868,6 +6928,12 @@
 "start_ref_usfm": "2KI 17:7",
 "end_ref": "12017023",
 "end_ref_usfm": "2KI 17:23"
+},
+{
+"start_ref": "12021001",
+"start_ref_usfm": "2KI 21:1",
+"end_ref": "12021009",
+"end_ref_usfm": "2KI 21:9"
 },
 {
 "start_ref": "14033001",

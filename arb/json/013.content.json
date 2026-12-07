@@ -94,7 +94,7 @@
 {
 "id": "keyterm:Passover",
 "type": "keyterm",
-"confidence": 0.6637,
+"confidence": 0.665,
 "match_method": "scored",
 "preferred_label": "فِصْح"
 }
@@ -205,14 +205,14 @@
 {
 "id": "person:Pharaoh.6",
 "type": "person",
-"confidence": 0.5893,
+"confidence": 0.5887,
 "match_method": "scored",
 "preferred_label": "فِرْعَوْن"
 },
 {
 "id": "person:Pharaoh.4",
 "type": "person",
-"confidence": 0.5676,
+"confidence": 0.5672,
 "match_method": "scored",
 "preferred_label": "فِرْعَوْن"
 }
@@ -332,18 +332,18 @@
 ],
 "acai": [
 {
-"id": "group:Phoenicia",
-"type": "group",
-"confidence": 0.6571,
-"match_method": "scored",
-"preferred_label": "السوريون الفينيقيون"
-},
-{
 "id": "place:Phoenicia",
 "type": "place",
 "confidence": 0.6571,
 "match_method": "scored",
 "preferred_label": "فِينِيقِيَة"
+},
+{
+"id": "group:Phoenicia",
+"type": "group",
+"confidence": 0.6571,
+"match_method": "scored",
+"preferred_label": "السوريون الفينيقيون"
 }
 ]
 }

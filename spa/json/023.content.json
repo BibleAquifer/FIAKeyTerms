@@ -10,7 +10,74 @@
 "review_level": "None",
 "content": "<p>Las personas a veces usaban <b>Sión</b> como otro nombre para la ciudad de <data class=\"resource-ref\" data-content-id=\"spa-t76-v1\" data-resource-code=\"FIAKeyTerms\">Jerusalén</data>. Sión era el nombre de una de las montañas en la ciudad de Jerusalén, donde el pueblo llamado los jebuseos vivía antes de que el <data class=\"resource-ref\" data-content-id=\"spa-t33-v1\" data-resource-code=\"FIAKeyTerms\">rey David</data> conquistara la ciudad. Cuando el rey David conquistó la ciudad, las personas la llamaban &quot;la ciudad de David&quot;, o &quot;Sión&quot;. Más tarde, las personas usaban Sión como un nombre para toda la ciudad de Jerusalén. Muchos escritores en la Biblia usan el nombre Sión especialmente cuando están hablando de Jerusalén como un lugar <data class=\"resource-ref\" data-content-id=\"spa-t67-v1\" data-resource-code=\"FIAKeyTerms\">santo</data> donde <data class=\"resource-ref\" data-content-id=\"spa-t189-v1\" data-resource-code=\"FIAKeyTerms\">Dios</data> vive con su pueblo.</p>",
 "associations": {
-"passage": [],
+"passage": [
+{
+"start_ref": "11008001",
+"start_ref_usfm": "1KI 8:1",
+"end_ref": "11008011",
+"end_ref_usfm": "1KI 8:11"
+},
+{
+"start_ref": "12019020",
+"start_ref_usfm": "2KI 19:20",
+"end_ref": "12019028",
+"end_ref_usfm": "2KI 19:28"
+},
+{
+"start_ref": "12019029",
+"start_ref_usfm": "2KI 19:29",
+"end_ref": "12019037",
+"end_ref_usfm": "2KI 19:37"
+},
+{
+"start_ref": "13011001",
+"start_ref_usfm": "1CH 11:1",
+"end_ref": "13011009",
+"end_ref_usfm": "1CH 11:9"
+},
+{
+"start_ref": "14005002",
+"start_ref_usfm": "2CH 5:2",
+"end_ref": "14005014",
+"end_ref_usfm": "2CH 5:14"
+},
+{
+"start_ref": "19003001",
+"start_ref_usfm": "PSA 3:1",
+"end_ref": "19003008",
+"end_ref_usfm": "PSA 3:8"
+},
+{
+"start_ref": "23004002",
+"start_ref_usfm": "ISA 4:2",
+"end_ref": "23004006",
+"end_ref_usfm": "ISA 4:6"
+},
+{
+"start_ref": "23028014",
+"start_ref_usfm": "ISA 28:14",
+"end_ref": "23028022",
+"end_ref_usfm": "ISA 28:22"
+},
+{
+"start_ref": "23041021",
+"start_ref_usfm": "ISA 41:21",
+"end_ref": "23041029",
+"end_ref_usfm": "ISA 41:29"
+},
+{
+"start_ref": "23052001",
+"start_ref_usfm": "ISA 52:1",
+"end_ref": "23052012",
+"end_ref_usfm": "ISA 52:12"
+},
+{
+"start_ref": "40021001",
+"start_ref_usfm": "MAT 21:1",
+"end_ref": "40021011",
+"end_ref_usfm": "MAT 21:11"
+}
+],
 "resource": [
 {
 "reference_id": 0,
@@ -45,7 +112,7 @@
 {
 "id": "place:Jerusalem",
 "type": "place",
-"confidence": 0.6828,
+"confidence": 0.6762,
 "match_method": "scored",
 "preferred_label": "Jerusalén"
 }

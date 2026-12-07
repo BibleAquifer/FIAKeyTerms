@@ -522,6 +522,12 @@
 "end_ref_usfm": "2KI 3:9"
 },
 {
+"start_ref": "12024018",
+"start_ref_usfm": "2KI 24:18",
+"end_ref": "12025007",
+"end_ref_usfm": "2KI 25:7"
+},
+{
 "start_ref": "13005001",
 "start_ref_usfm": "1CH 5:1",
 "end_ref": "13005010",
@@ -604,12 +610,6 @@
 "start_ref_usfm": "MAT 3:1",
 "end_ref": "40003017",
 "end_ref_usfm": "MAT 3:17"
-},
-{
-"start_ref": "40011007",
-"start_ref_usfm": "MAT 11:7",
-"end_ref": "40011019",
-"end_ref_usfm": "MAT 11:19"
 }
 ],
 "resource": [
@@ -625,7 +625,7 @@
 {
 "id": "place:Arabah",
 "type": "place",
-"confidence": 0.6019,
+"confidence": 0.6022,
 "match_method": "scored",
 "preferred_label": "Araba"
 }
@@ -1167,6 +1167,12 @@
 "end_ref_usfm": "JOS 5:15"
 },
 {
+"start_ref": "12023021",
+"start_ref_usfm": "2KI 23:21",
+"end_ref": "12023030",
+"end_ref_usfm": "2KI 23:30"
+},
+{
 "start_ref": "14030001",
 "start_ref_usfm": "2CH 30:1",
 "end_ref": "14030012",
@@ -1394,7 +1400,7 @@
 {
 "id": "keyterm:Passover",
 "type": "keyterm",
-"confidence": 0.6637,
+"confidence": 0.665,
 "match_method": "scored",
 "preferred_label": "Paskah"
 }
@@ -1818,6 +1824,12 @@
 "start_ref_usfm": "2KI 10:1",
 "end_ref": "12010017",
 "end_ref_usfm": "2KI 10:17"
+},
+{
+"start_ref": "12023001",
+"start_ref_usfm": "2KI 23:1",
+"end_ref": "12023007",
+"end_ref_usfm": "2KI 23:7"
 },
 {
 "start_ref": "13011001",
@@ -2375,6 +2387,12 @@
 "end_ref_usfm": "2KI 5:27"
 },
 {
+"start_ref": "12023031",
+"start_ref_usfm": "2KI 23:31",
+"end_ref": "12024007",
+"end_ref_usfm": "2KI 24:7"
+},
+{
 "start_ref": "14006012",
 "start_ref_usfm": "2CH 6:12",
 "end_ref": "14006021",
@@ -2878,6 +2896,12 @@
 "start_ref_usfm": "2KI 19:1",
 "end_ref": "12019007",
 "end_ref_usfm": "2KI 19:7"
+},
+{
+"start_ref": "12019020",
+"start_ref_usfm": "2KI 19:20",
+"end_ref": "12019028",
+"end_ref_usfm": "2KI 19:28"
 },
 {
 "start_ref": "16009016",
@@ -5050,6 +5074,12 @@
 "end_ref_usfm": "2KI 18:12"
 },
 {
+"start_ref": "12023001",
+"start_ref_usfm": "2KI 23:1",
+"end_ref": "12023007",
+"end_ref_usfm": "2KI 23:7"
+},
+{
 "start_ref": "13028001",
 "start_ref_usfm": "1CH 28:1",
 "end_ref": "13028008",
@@ -5259,7 +5289,7 @@
 {
 "id": "keyterm:Commandment",
 "type": "keyterm",
-"confidence": 0.5696,
+"confidence": 0.5695,
 "match_method": "scored",
 "preferred_label": "perintah"
 }
@@ -5693,6 +5723,18 @@
 "end_ref_usfm": "2KI 18:12"
 },
 {
+"start_ref": "12023001",
+"start_ref_usfm": "2KI 23:1",
+"end_ref": "12023007",
+"end_ref_usfm": "2KI 23:7"
+},
+{
+"start_ref": "12023021",
+"start_ref_usfm": "2KI 23:21",
+"end_ref": "12023030",
+"end_ref_usfm": "2KI 23:30"
+},
+{
 "start_ref": "13011001",
 "start_ref_usfm": "1CH 11:1",
 "end_ref": "13011009",
@@ -5865,18 +5907,6 @@
 "start_ref_usfm": "LUK 22:7",
 "end_ref": "42022023",
 "end_ref_usfm": "LUK 22:23"
-},
-{
-"start_ref": "44007001",
-"start_ref_usfm": "ACT 7:1",
-"end_ref": "44007008",
-"end_ref_usfm": "ACT 7:8"
-},
-{
-"start_ref": "46011017",
-"start_ref_usfm": "1CO 11:17",
-"end_ref": "46011026",
-"end_ref_usfm": "1CO 11:26"
 }
 ],
 "resource": [
@@ -5983,7 +6013,7 @@
 {
 "id": "keyterm:Covenant",
 "type": "keyterm",
-"confidence": 0.5895,
+"confidence": 0.5899,
 "match_method": "scored",
 "preferred_label": "perjanjian"
 }
@@ -6369,6 +6399,42 @@
 "end_ref_usfm": "2KI 14:7"
 },
 {
+"start_ref": "12015001",
+"start_ref_usfm": "2KI 15:1",
+"end_ref": "12015007",
+"end_ref_usfm": "2KI 15:7"
+},
+{
+"start_ref": "12015032",
+"start_ref_usfm": "2KI 15:32",
+"end_ref": "12015038",
+"end_ref_usfm": "2KI 15:38"
+},
+{
+"start_ref": "12016001",
+"start_ref_usfm": "2KI 16:1",
+"end_ref": "12016009",
+"end_ref_usfm": "2KI 16:9"
+},
+{
+"start_ref": "12017007",
+"start_ref_usfm": "2KI 17:7",
+"end_ref": "12017023",
+"end_ref_usfm": "2KI 17:23"
+},
+{
+"start_ref": "12018001",
+"start_ref_usfm": "2KI 18:1",
+"end_ref": "12018012",
+"end_ref_usfm": "2KI 18:12"
+},
+{
+"start_ref": "12023008",
+"start_ref_usfm": "2KI 23:8",
+"end_ref": "12023014",
+"end_ref_usfm": "2KI 23:14"
+},
+{
 "start_ref": "13006049",
 "start_ref_usfm": "1CH 6:49",
 "end_ref": "13006053",
@@ -6555,7 +6621,7 @@
 {
 "id": "keyterm:Offering",
 "type": "keyterm",
-"confidence": 0.6512,
+"confidence": 0.645,
 "match_method": "scored",
 "preferred_label": "persembahan"
 }

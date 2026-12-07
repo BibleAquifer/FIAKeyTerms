@@ -613,6 +613,12 @@
 "end_ref_usfm": "2KI 3:9"
 },
 {
+"start_ref": "12024018",
+"start_ref_usfm": "2KI 24:18",
+"end_ref": "12025007",
+"end_ref_usfm": "2KI 25:7"
+},
+{
 "start_ref": "13005001",
 "start_ref_usfm": "1CH 5:1",
 "end_ref": "13005010",
@@ -695,12 +701,6 @@
 "start_ref_usfm": "MAT 3:1",
 "end_ref": "40003017",
 "end_ref_usfm": "MAT 3:17"
-},
-{
-"start_ref": "40011007",
-"start_ref_usfm": "MAT 11:7",
-"end_ref": "40011019",
-"end_ref_usfm": "MAT 11:19"
 }
 ],
 "resource": [],
@@ -708,7 +708,7 @@
 {
 "id": "place:Arabah",
 "type": "place",
-"confidence": 0.6019,
+"confidence": 0.6022,
 "match_method": "scored",
 "preferred_label": "亚拉巴"
 }

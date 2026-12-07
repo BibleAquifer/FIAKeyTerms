@@ -1075,7 +1075,7 @@
 {
 "id": "keyterm:Slaughtering",
 "type": "keyterm",
-"confidence": 0.5747,
+"confidence": 0.575,
 "match_method": "scored",
 "preferred_label": "kilim abus bilong ofa"
 }
@@ -1917,7 +1917,7 @@
 {
 "id": "group:Samaritan",
 "type": "group",
-"confidence": 0.6097,
+"confidence": 0.6083,
 "match_method": "scored",
 "preferred_label": "Ol Samaria"
 },
@@ -9211,18 +9211,18 @@
 ],
 "acai": [
 {
-"id": "group:Phoenicia",
-"type": "group",
-"confidence": 0.6571,
-"match_method": "scored",
-"preferred_label": "Fonisia bilong Siria"
-},
-{
 "id": "place:Phoenicia",
 "type": "place",
 "confidence": 0.6571,
 "match_method": "scored",
 "preferred_label": "Fonisia"
+},
+{
+"id": "group:Phoenicia",
+"type": "group",
+"confidence": 0.6571,
+"match_method": "scored",
+"preferred_label": "Fonisia bilong Siria"
 }
 ]
 }
