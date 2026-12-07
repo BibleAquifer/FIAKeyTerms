@@ -134,18 +134,18 @@
 ],
 "acai": [
 {
-"id": "group:Phoenicia",
-"type": "group",
-"confidence": 0.6571,
-"match_method": "scored",
-"preferred_label": "सुरूफिनीकी"
-},
-{
 "id": "place:Phoenicia",
 "type": "place",
 "confidence": 0.6571,
 "match_method": "scored",
 "preferred_label": "फीनीके"
+},
+{
+"id": "group:Phoenicia",
+"type": "group",
+"confidence": 0.6571,
+"match_method": "scored",
+"preferred_label": "सुरूफिनीकी"
 }
 ]
 }

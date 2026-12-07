@@ -1236,6 +1236,12 @@
 "end_ref_usfm": "2KI 3:9"
 },
 {
+"start_ref": "12024018",
+"start_ref_usfm": "2KI 24:18",
+"end_ref": "12025007",
+"end_ref_usfm": "2KI 25:7"
+},
+{
 "start_ref": "13005001",
 "start_ref_usfm": "1CH 5:1",
 "end_ref": "13005010",
@@ -1318,12 +1324,6 @@
 "start_ref_usfm": "MAT 3:1",
 "end_ref": "40003017",
 "end_ref_usfm": "MAT 3:17"
-},
-{
-"start_ref": "40011007",
-"start_ref_usfm": "MAT 11:7",
-"end_ref": "40011019",
-"end_ref_usfm": "MAT 11:19"
 }
 ],
 "resource": [
@@ -1339,7 +1339,7 @@
 {
 "id": "place:Arabah",
 "type": "place",
-"confidence": 0.6019,
+"confidence": 0.6022,
 "match_method": "scored",
 "preferred_label": "Arabah"
 }
@@ -1869,6 +1869,12 @@
 "end_ref_usfm": "2KI 3:9"
 },
 {
+"start_ref": "12024018",
+"start_ref_usfm": "2KI 24:18",
+"end_ref": "12025007",
+"end_ref_usfm": "2KI 25:7"
+},
+{
 "start_ref": "13005001",
 "start_ref_usfm": "1CH 5:1",
 "end_ref": "13005010",
@@ -1951,12 +1957,6 @@
 "start_ref_usfm": "MAT 3:1",
 "end_ref": "40003017",
 "end_ref_usfm": "MAT 3:17"
-},
-{
-"start_ref": "40011007",
-"start_ref_usfm": "MAT 11:7",
-"end_ref": "40011019",
-"end_ref_usfm": "MAT 11:19"
 }
 ],
 "resource": [
@@ -4122,6 +4122,12 @@
 "end_ref_usfm": "2KI 9:37"
 },
 {
+"start_ref": "12010001",
+"start_ref_usfm": "2KI 10:1",
+"end_ref": "12010017",
+"end_ref_usfm": "2KI 10:17"
+},
+{
 "start_ref": "12014023",
 "start_ref_usfm": "2KI 14:23",
 "end_ref": "12014029",
@@ -4132,6 +4138,36 @@
 "start_ref_usfm": "2KI 15:8",
 "end_ref": "12015016",
 "end_ref_usfm": "2KI 15:16"
+},
+{
+"start_ref": "12019020",
+"start_ref_usfm": "2KI 19:20",
+"end_ref": "12019028",
+"end_ref_usfm": "2KI 19:28"
+},
+{
+"start_ref": "12020001",
+"start_ref_usfm": "2KI 20:1",
+"end_ref": "12020011",
+"end_ref_usfm": "2KI 20:11"
+},
+{
+"start_ref": "12020012",
+"start_ref_usfm": "2KI 20:12",
+"end_ref": "12020021",
+"end_ref_usfm": "2KI 20:21"
+},
+{
+"start_ref": "12023015",
+"start_ref_usfm": "2KI 23:15",
+"end_ref": "12023020",
+"end_ref_usfm": "2KI 23:20"
+},
+{
+"start_ref": "12023031",
+"start_ref_usfm": "2KI 23:31",
+"end_ref": "12024007",
+"end_ref_usfm": "2KI 24:7"
 },
 {
 "start_ref": "13010001",
@@ -4420,42 +4456,6 @@
 "start_ref_usfm": "2TH 3:1",
 "end_ref": "53003005",
 "end_ref_usfm": "2TH 3:5"
-},
-{
-"start_ref": "54004001",
-"start_ref_usfm": "1TI 4:1",
-"end_ref": "54004005",
-"end_ref_usfm": "1TI 4:5"
-},
-{
-"start_ref": "55002008",
-"start_ref_usfm": "2TI 2:8",
-"end_ref": "55002013",
-"end_ref_usfm": "2TI 2:13"
-},
-{
-"start_ref": "55002014",
-"start_ref_usfm": "2TI 2:14",
-"end_ref": "55002019",
-"end_ref_usfm": "2TI 2:19"
-},
-{
-"start_ref": "55004001",
-"start_ref_usfm": "2TI 4:1",
-"end_ref": "55004008",
-"end_ref_usfm": "2TI 4:8"
-},
-{
-"start_ref": "56001001",
-"start_ref_usfm": "TIT 1:1",
-"end_ref": "56001004",
-"end_ref_usfm": "TIT 1:4"
-},
-{
-"start_ref": "56001005",
-"start_ref_usfm": "TIT 1:5",
-"end_ref": "56001009",
-"end_ref_usfm": "TIT 1:9"
 }
 ],
 "resource": [
@@ -4755,6 +4755,12 @@
 "end_ref_usfm": "2KI 9:37"
 },
 {
+"start_ref": "12010001",
+"start_ref_usfm": "2KI 10:1",
+"end_ref": "12010017",
+"end_ref_usfm": "2KI 10:17"
+},
+{
 "start_ref": "12014023",
 "start_ref_usfm": "2KI 14:23",
 "end_ref": "12014029",
@@ -4765,6 +4771,36 @@
 "start_ref_usfm": "2KI 15:8",
 "end_ref": "12015016",
 "end_ref_usfm": "2KI 15:16"
+},
+{
+"start_ref": "12019020",
+"start_ref_usfm": "2KI 19:20",
+"end_ref": "12019028",
+"end_ref_usfm": "2KI 19:28"
+},
+{
+"start_ref": "12020001",
+"start_ref_usfm": "2KI 20:1",
+"end_ref": "12020011",
+"end_ref_usfm": "2KI 20:11"
+},
+{
+"start_ref": "12020012",
+"start_ref_usfm": "2KI 20:12",
+"end_ref": "12020021",
+"end_ref_usfm": "2KI 20:21"
+},
+{
+"start_ref": "12023015",
+"start_ref_usfm": "2KI 23:15",
+"end_ref": "12023020",
+"end_ref_usfm": "2KI 23:20"
+},
+{
+"start_ref": "12023031",
+"start_ref_usfm": "2KI 23:31",
+"end_ref": "12024007",
+"end_ref_usfm": "2KI 24:7"
 },
 {
 "start_ref": "13010001",
@@ -5053,42 +5089,6 @@
 "start_ref_usfm": "2TH 3:1",
 "end_ref": "53003005",
 "end_ref_usfm": "2TH 3:5"
-},
-{
-"start_ref": "54004001",
-"start_ref_usfm": "1TI 4:1",
-"end_ref": "54004005",
-"end_ref_usfm": "1TI 4:5"
-},
-{
-"start_ref": "55002008",
-"start_ref_usfm": "2TI 2:8",
-"end_ref": "55002013",
-"end_ref_usfm": "2TI 2:13"
-},
-{
-"start_ref": "55002014",
-"start_ref_usfm": "2TI 2:14",
-"end_ref": "55002019",
-"end_ref_usfm": "2TI 2:19"
-},
-{
-"start_ref": "55004001",
-"start_ref_usfm": "2TI 4:1",
-"end_ref": "55004008",
-"end_ref_usfm": "2TI 4:8"
-},
-{
-"start_ref": "56001001",
-"start_ref_usfm": "TIT 1:1",
-"end_ref": "56001004",
-"end_ref_usfm": "TIT 1:4"
-},
-{
-"start_ref": "56001005",
-"start_ref_usfm": "TIT 1:5",
-"end_ref": "56001009",
-"end_ref_usfm": "TIT 1:9"
 }
 ],
 "resource": [
@@ -5541,6 +5541,12 @@
 "end_ref_usfm": "2KI 10:36"
 },
 {
+"start_ref": "12017007",
+"start_ref_usfm": "2KI 17:7",
+"end_ref": "12017023",
+"end_ref_usfm": "2KI 17:23"
+},
+{
 "start_ref": "12017024",
 "start_ref_usfm": "2KI 17:24",
 "end_ref": "12017041",
@@ -5551,6 +5557,24 @@
 "start_ref_usfm": "2KI 18:19",
 "end_ref": "12018025",
 "end_ref_usfm": "2KI 18:25"
+},
+{
+"start_ref": "12019029",
+"start_ref_usfm": "2KI 19:29",
+"end_ref": "12019037",
+"end_ref_usfm": "2KI 19:37"
+},
+{
+"start_ref": "12021001",
+"start_ref_usfm": "2KI 21:1",
+"end_ref": "12021009",
+"end_ref_usfm": "2KI 21:9"
+},
+{
+"start_ref": "12021019",
+"start_ref_usfm": "2KI 21:19",
+"end_ref": "12021026",
+"end_ref_usfm": "2KI 21:26"
 },
 {
 "start_ref": "13016023",
@@ -5689,30 +5713,6 @@
 "start_ref_usfm": "MAT 28:1",
 "end_ref": "40028015",
 "end_ref_usfm": "MAT 28:15"
-},
-{
-"start_ref": "40028016",
-"start_ref_usfm": "MAT 28:16",
-"end_ref": "40028020",
-"end_ref_usfm": "MAT 28:20"
-},
-{
-"start_ref": "41001021",
-"start_ref_usfm": "MRK 1:21",
-"end_ref": "41001028",
-"end_ref_usfm": "MRK 1:28"
-},
-{
-"start_ref": "41001029",
-"start_ref_usfm": "MRK 1:29",
-"end_ref": "41001034",
-"end_ref_usfm": "MRK 1:34"
-},
-{
-"start_ref": "42004001",
-"start_ref_usfm": "LUK 4:1",
-"end_ref": "42004013",
-"end_ref_usfm": "LUK 4:13"
 }
 ],
 "resource": [
@@ -6174,6 +6174,12 @@
 "end_ref_usfm": "2KI 10:36"
 },
 {
+"start_ref": "12017007",
+"start_ref_usfm": "2KI 17:7",
+"end_ref": "12017023",
+"end_ref_usfm": "2KI 17:23"
+},
+{
 "start_ref": "12017024",
 "start_ref_usfm": "2KI 17:24",
 "end_ref": "12017041",
@@ -6184,6 +6190,24 @@
 "start_ref_usfm": "2KI 18:19",
 "end_ref": "12018025",
 "end_ref_usfm": "2KI 18:25"
+},
+{
+"start_ref": "12019029",
+"start_ref_usfm": "2KI 19:29",
+"end_ref": "12019037",
+"end_ref_usfm": "2KI 19:37"
+},
+{
+"start_ref": "12021001",
+"start_ref_usfm": "2KI 21:1",
+"end_ref": "12021009",
+"end_ref_usfm": "2KI 21:9"
+},
+{
+"start_ref": "12021019",
+"start_ref_usfm": "2KI 21:19",
+"end_ref": "12021026",
+"end_ref_usfm": "2KI 21:26"
 },
 {
 "start_ref": "13016023",
@@ -6322,30 +6346,6 @@
 "start_ref_usfm": "MAT 28:1",
 "end_ref": "40028015",
 "end_ref_usfm": "MAT 28:15"
-},
-{
-"start_ref": "40028016",
-"start_ref_usfm": "MAT 28:16",
-"end_ref": "40028020",
-"end_ref_usfm": "MAT 28:20"
-},
-{
-"start_ref": "41001021",
-"start_ref_usfm": "MRK 1:21",
-"end_ref": "41001028",
-"end_ref_usfm": "MRK 1:28"
-},
-{
-"start_ref": "41001029",
-"start_ref_usfm": "MRK 1:29",
-"end_ref": "41001034",
-"end_ref_usfm": "MRK 1:34"
-},
-{
-"start_ref": "42004001",
-"start_ref_usfm": "LUK 4:1",
-"end_ref": "42004013",
-"end_ref_usfm": "LUK 4:13"
 }
 ],
 "resource": [
@@ -6424,6 +6424,12 @@
 "start_ref_usfm": "2KI 3:20",
 "end_ref": "12003025",
 "end_ref_usfm": "2KI 3:25"
+},
+{
+"start_ref": "12022008",
+"start_ref_usfm": "2KI 22:8",
+"end_ref": "12022020",
+"end_ref_usfm": "2KI 22:20"
 },
 {
 "start_ref": "13027016",
@@ -6629,6 +6635,12 @@
 "start_ref_usfm": "2KI 3:20",
 "end_ref": "12003025",
 "end_ref_usfm": "2KI 3:25"
+},
+{
+"start_ref": "12022008",
+"start_ref_usfm": "2KI 22:8",
+"end_ref": "12022020",
+"end_ref_usfm": "2KI 22:20"
 },
 {
 "start_ref": "13027016",

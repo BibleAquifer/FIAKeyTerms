@@ -330,6 +330,18 @@
 "end_ref_usfm": "2KI 8:6"
 },
 {
+"start_ref": "12008016",
+"start_ref_usfm": "2KI 8:16",
+"end_ref": "12008024",
+"end_ref_usfm": "2KI 8:24"
+},
+{
+"start_ref": "12008025",
+"start_ref_usfm": "2KI 8:25",
+"end_ref": "12008029",
+"end_ref_usfm": "2KI 8:29"
+},
+{
 "start_ref": "12010001",
 "start_ref_usfm": "2KI 10:1",
 "end_ref": "12010017",
@@ -340,6 +352,18 @@
 "start_ref_usfm": "2KI 10:28",
 "end_ref": "12010036",
 "end_ref_usfm": "2KI 10:36"
+},
+{
+"start_ref": "12020001",
+"start_ref_usfm": "2KI 20:1",
+"end_ref": "12020011",
+"end_ref_usfm": "2KI 20:11"
+},
+{
+"start_ref": "12021010",
+"start_ref_usfm": "2KI 21:10",
+"end_ref": "12021018",
+"end_ref_usfm": "2KI 21:18"
 },
 {
 "start_ref": "13005011",
@@ -586,30 +610,6 @@
 "start_ref_usfm": "EST 1:10",
 "end_ref": "17001022",
 "end_ref_usfm": "EST 1:22"
-},
-{
-"start_ref": "17004012",
-"start_ref_usfm": "EST 4:12",
-"end_ref": "17004017",
-"end_ref_usfm": "EST 4:17"
-},
-{
-"start_ref": "40010016",
-"start_ref_usfm": "MAT 10:16",
-"end_ref": "40010025",
-"end_ref_usfm": "MAT 10:25"
-},
-{
-"start_ref": "40010034",
-"start_ref_usfm": "MAT 10:34",
-"end_ref": "40010042",
-"end_ref_usfm": "MAT 10:42"
-},
-{
-"start_ref": "40024045",
-"start_ref_usfm": "MAT 24:45",
-"end_ref": "40024051",
-"end_ref_usfm": "MAT 24:51"
 }
 ],
 "resource": [],
@@ -935,6 +935,12 @@
 "end_ref_usfm": "2KI 18:25"
 },
 {
+"start_ref": "12023021",
+"start_ref_usfm": "2KI 23:21",
+"end_ref": "12023030",
+"end_ref_usfm": "2KI 23:30"
+},
+{
 "start_ref": "13004011",
 "start_ref_usfm": "1CH 4:11",
 "end_ref": "13004020",
@@ -978,14 +984,14 @@
 {
 "id": "person:Pharaoh.6",
 "type": "person",
-"confidence": 0.5893,
+"confidence": 0.5887,
 "match_method": "scored",
 "preferred_label": "Faraó"
 },
 {
 "id": "person:Pharaoh.4",
 "type": "person",
-"confidence": 0.5676,
+"confidence": 0.5672,
 "match_method": "scored",
 "preferred_label": "Faraó"
 }
@@ -2022,18 +2028,18 @@
 "resource": [],
 "acai": [
 {
-"id": "group:Phoenicia",
-"type": "group",
-"confidence": 0.6571,
-"match_method": "scored",
-"preferred_label": "siro-fenícios"
-},
-{
 "id": "place:Phoenicia",
 "type": "place",
 "confidence": 0.6571,
 "match_method": "scored",
 "preferred_label": "Fenícia"
+},
+{
+"id": "group:Phoenicia",
+"type": "group",
+"confidence": 0.6571,
+"match_method": "scored",
+"preferred_label": "siro-fenícios"
 }
 ]
 }
@@ -2707,6 +2713,12 @@
 "end_ref_usfm": "1KI 22:53"
 },
 {
+"start_ref": "12010001",
+"start_ref_usfm": "2KI 10:1",
+"end_ref": "12010017",
+"end_ref_usfm": "2KI 10:17"
+},
+{
 "start_ref": "12011001",
 "start_ref_usfm": "2KI 11:1",
 "end_ref": "12011012",
@@ -3059,12 +3071,6 @@
 "start_ref_usfm": "NEH 3:6",
 "end_ref": "16003015",
 "end_ref_usfm": "NEH 3:15"
-},
-{
-"start_ref": "16003016",
-"start_ref_usfm": "NEH 3:16",
-"end_ref": "16003027",
-"end_ref_usfm": "NEH 3:27"
 }
 ],
 "resource": [],

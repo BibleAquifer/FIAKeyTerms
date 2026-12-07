@@ -426,6 +426,18 @@
 "end_ref_usfm": "2KI 18:12"
 },
 {
+"start_ref": "12023001",
+"start_ref_usfm": "2KI 23:1",
+"end_ref": "12023007",
+"end_ref_usfm": "2KI 23:7"
+},
+{
+"start_ref": "12023021",
+"start_ref_usfm": "2KI 23:21",
+"end_ref": "12023030",
+"end_ref_usfm": "2KI 23:30"
+},
+{
 "start_ref": "13011001",
 "start_ref_usfm": "1CH 11:1",
 "end_ref": "13011009",
@@ -598,18 +610,6 @@
 "start_ref_usfm": "LUK 22:7",
 "end_ref": "42022023",
 "end_ref_usfm": "LUK 22:23"
-},
-{
-"start_ref": "44007001",
-"start_ref_usfm": "ACT 7:1",
-"end_ref": "44007008",
-"end_ref_usfm": "ACT 7:8"
-},
-{
-"start_ref": "46011017",
-"start_ref_usfm": "1CO 11:17",
-"end_ref": "46011026",
-"end_ref_usfm": "1CO 11:26"
 }
 ],
 "resource": [],
@@ -617,7 +617,7 @@
 {
 "id": "keyterm:Covenant",
 "type": "keyterm",
-"confidence": 0.5895,
+"confidence": 0.5899,
 "match_method": "scored",
 "preferred_label": "约"
 }

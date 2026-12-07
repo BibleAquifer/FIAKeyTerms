@@ -761,6 +761,12 @@
 "end_ref_usfm": "2KI 10:36"
 },
 {
+"start_ref": "12013001",
+"start_ref_usfm": "2KI 13:1",
+"end_ref": "12013013",
+"end_ref_usfm": "2KI 13:13"
+},
+{
 "start_ref": "12014023",
 "start_ref_usfm": "2KI 14:23",
 "end_ref": "12014029",
@@ -795,6 +801,24 @@
 "start_ref_usfm": "2KI 17:24",
 "end_ref": "12017041",
 "end_ref_usfm": "2KI 17:41"
+},
+{
+"start_ref": "12018001",
+"start_ref_usfm": "2KI 18:1",
+"end_ref": "12018012",
+"end_ref_usfm": "2KI 18:12"
+},
+{
+"start_ref": "12021010",
+"start_ref_usfm": "2KI 21:10",
+"end_ref": "12021018",
+"end_ref_usfm": "2KI 21:18"
+},
+{
+"start_ref": "12023015",
+"start_ref_usfm": "2KI 23:15",
+"end_ref": "12023020",
+"end_ref_usfm": "2KI 23:20"
 },
 {
 "start_ref": "14022001",
@@ -933,7 +957,7 @@
 {
 "id": "group:Samaritan",
 "type": "group",
-"confidence": 0.6097,
+"confidence": 0.6083,
 "match_method": "scored",
 "preferred_label": "orang Samaria"
 },
@@ -2084,6 +2108,18 @@
 "end_ref_usfm": "1KI 8:11"
 },
 {
+"start_ref": "12019020",
+"start_ref_usfm": "2KI 19:20",
+"end_ref": "12019028",
+"end_ref_usfm": "2KI 19:28"
+},
+{
+"start_ref": "12019029",
+"start_ref_usfm": "2KI 19:29",
+"end_ref": "12019037",
+"end_ref_usfm": "2KI 19:37"
+},
+{
 "start_ref": "13011001",
 "start_ref_usfm": "1CH 11:1",
 "end_ref": "13011009",
@@ -2166,7 +2202,7 @@
 {
 "id": "place:Jerusalem",
 "type": "place",
-"confidence": 0.6828,
+"confidence": 0.6762,
 "match_method": "scored",
 "preferred_label": "Yerusalem"
 }
@@ -2203,18 +2239,18 @@
 ],
 "acai": [
 {
-"id": "group:Phoenicia",
-"type": "group",
-"confidence": 0.6571,
-"match_method": "scored",
-"preferred_label": "orang Siro-Fenisia"
-},
-{
 "id": "place:Phoenicia",
 "type": "place",
 "confidence": 0.6571,
 "match_method": "scored",
 "preferred_label": "Fenisia"
+},
+{
+"id": "group:Phoenicia",
+"type": "group",
+"confidence": 0.6571,
+"match_method": "scored",
+"preferred_label": "orang Siro-Fenisia"
 }
 ]
 }
@@ -2644,6 +2680,12 @@
 "start_ref_usfm": "2KI 11:1",
 "end_ref": "12011012",
 "end_ref_usfm": "2KI 11:12"
+},
+{
+"start_ref": "12025022",
+"start_ref_usfm": "2KI 25:22",
+"end_ref": "12025026",
+"end_ref_usfm": "2KI 25:26"
 },
 {
 "start_ref": "13016014",
@@ -3976,6 +4018,12 @@
 "end_ref_usfm": "2KI 19:19"
 },
 {
+"start_ref": "12021001",
+"start_ref_usfm": "2KI 21:1",
+"end_ref": "12021009",
+"end_ref_usfm": "2KI 21:9"
+},
+{
 "start_ref": "13016023",
 "start_ref_usfm": "1CH 16:23",
 "end_ref": "13016033",
@@ -4310,12 +4358,6 @@
 "start_ref_usfm": "MAT 16:1",
 "end_ref": "40016012",
 "end_ref_usfm": "MAT 16:12"
-},
-{
-"start_ref": "40016013",
-"start_ref_usfm": "MAT 16:13",
-"end_ref": "40016020",
-"end_ref_usfm": "MAT 16:20"
 }
 ],
 "resource": [

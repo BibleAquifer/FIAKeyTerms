@@ -282,6 +282,12 @@
 "end_ref_usfm": "NEH 1:11"
 },
 {
+"start_ref": "23044018",
+"start_ref_usfm": "ISA 44:18",
+"end_ref": "23044022",
+"end_ref_usfm": "ISA 44:22"
+},
+{
 "start_ref": "23052001",
 "start_ref_usfm": "ISA 52:1",
 "end_ref": "23052012",
@@ -875,6 +881,12 @@
 "end_ref_usfm": "2KI 3:9"
 },
 {
+"start_ref": "12024018",
+"start_ref_usfm": "2KI 24:18",
+"end_ref": "12025007",
+"end_ref_usfm": "2KI 25:7"
+},
+{
 "start_ref": "13005001",
 "start_ref_usfm": "1CH 5:1",
 "end_ref": "13005010",
@@ -957,12 +969,6 @@
 "start_ref_usfm": "MAT 3:1",
 "end_ref": "40003017",
 "end_ref_usfm": "MAT 3:17"
-},
-{
-"start_ref": "40011007",
-"start_ref_usfm": "MAT 11:7",
-"end_ref": "40011019",
-"end_ref_usfm": "MAT 11:19"
 }
 ],
 "resource": [],
@@ -970,7 +976,7 @@
 {
 "id": "place:Arabah",
 "type": "place",
-"confidence": 0.6019,
+"confidence": 0.6022,
 "match_method": "scored",
 "preferred_label": "Arabá"
 }
@@ -1793,6 +1799,18 @@
 "end_ref_usfm": "2KI 19:19"
 },
 {
+"start_ref": "12019029",
+"start_ref_usfm": "2KI 19:29",
+"end_ref": "12019037",
+"end_ref_usfm": "2KI 19:37"
+},
+{
+"start_ref": "12020012",
+"start_ref_usfm": "2KI 20:12",
+"end_ref": "12020021",
+"end_ref_usfm": "2KI 20:21"
+},
+{
 "start_ref": "13011010",
 "start_ref_usfm": "1CH 11:10",
 "end_ref": "13011019",
@@ -2193,18 +2211,6 @@
 "start_ref_usfm": "LUK 21:5",
 "end_ref": "42021011",
 "end_ref_usfm": "LUK 21:11"
-},
-{
-"start_ref": "42022024",
-"start_ref_usfm": "LUK 22:24",
-"end_ref": "42022038",
-"end_ref_usfm": "LUK 22:38"
-},
-{
-"start_ref": "42023026",
-"start_ref_usfm": "LUK 23:26",
-"end_ref": "42023043",
-"end_ref_usfm": "LUK 23:43"
 }
 ],
 "resource": [],

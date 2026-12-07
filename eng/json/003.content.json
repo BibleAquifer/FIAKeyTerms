@@ -4810,6 +4810,12 @@
 "end_ref_usfm": "2SA 11:13"
 },
 {
+"start_ref": "12005001",
+"start_ref_usfm": "2KI 5:1",
+"end_ref": "12005014",
+"end_ref_usfm": "2KI 5:14"
+},
+{
 "start_ref": "14013001",
 "start_ref_usfm": "2CH 13:1",
 "end_ref": "14013012",
@@ -5391,6 +5397,12 @@
 "start_ref_usfm": "2SA 11:1",
 "end_ref": "10011013",
 "end_ref_usfm": "2SA 11:13"
+},
+{
+"start_ref": "12005001",
+"start_ref_usfm": "2KI 5:1",
+"end_ref": "12005014",
+"end_ref_usfm": "2KI 5:14"
 },
 {
 "start_ref": "14013001",
@@ -6447,6 +6459,12 @@
 "end_ref_usfm": "2KI 18:12"
 },
 {
+"start_ref": "12023001",
+"start_ref_usfm": "2KI 23:1",
+"end_ref": "12023007",
+"end_ref_usfm": "2KI 23:7"
+},
+{
 "start_ref": "13028001",
 "start_ref_usfm": "1CH 28:1",
 "end_ref": "13028008",
@@ -6664,7 +6682,7 @@
 {
 "id": "keyterm:Commandment",
 "type": "keyterm",
-"confidence": 0.5696,
+"confidence": 0.5695,
 "match_method": "scored",
 "preferred_label": "Commandment"
 }
@@ -6994,6 +7012,12 @@
 "start_ref_usfm": "2KI 18:1",
 "end_ref": "12018012",
 "end_ref_usfm": "2KI 18:12"
+},
+{
+"start_ref": "12023001",
+"start_ref_usfm": "2KI 23:1",
+"end_ref": "12023007",
+"end_ref_usfm": "2KI 23:7"
 },
 {
 "start_ref": "13028001",
@@ -9142,6 +9166,18 @@
 "end_ref_usfm": "2KI 18:12"
 },
 {
+"start_ref": "12023001",
+"start_ref_usfm": "2KI 23:1",
+"end_ref": "12023007",
+"end_ref_usfm": "2KI 23:7"
+},
+{
+"start_ref": "12023021",
+"start_ref_usfm": "2KI 23:21",
+"end_ref": "12023030",
+"end_ref_usfm": "2KI 23:30"
+},
+{
 "start_ref": "13011001",
 "start_ref_usfm": "1CH 11:1",
 "end_ref": "13011009",
@@ -9314,18 +9350,6 @@
 "start_ref_usfm": "LUK 22:7",
 "end_ref": "42022023",
 "end_ref_usfm": "LUK 22:23"
-},
-{
-"start_ref": "44007001",
-"start_ref_usfm": "ACT 7:1",
-"end_ref": "44007008",
-"end_ref_usfm": "ACT 7:8"
-},
-{
-"start_ref": "46011017",
-"start_ref_usfm": "1CO 11:17",
-"end_ref": "46011026",
-"end_ref_usfm": "1CO 11:26"
 }
 ],
 "resource": [
@@ -9341,7 +9365,7 @@
 {
 "id": "keyterm:Covenant",
 "type": "keyterm",
-"confidence": 0.5895,
+"confidence": 0.5899,
 "match_method": "scored",
 "preferred_label": "Covenant"
 }
@@ -9775,6 +9799,18 @@
 "end_ref_usfm": "2KI 18:12"
 },
 {
+"start_ref": "12023001",
+"start_ref_usfm": "2KI 23:1",
+"end_ref": "12023007",
+"end_ref_usfm": "2KI 23:7"
+},
+{
+"start_ref": "12023021",
+"start_ref_usfm": "2KI 23:21",
+"end_ref": "12023030",
+"end_ref_usfm": "2KI 23:30"
+},
+{
 "start_ref": "13011001",
 "start_ref_usfm": "1CH 11:1",
 "end_ref": "13011009",
@@ -9947,18 +9983,6 @@
 "start_ref_usfm": "LUK 22:7",
 "end_ref": "42022023",
 "end_ref_usfm": "LUK 22:23"
-},
-{
-"start_ref": "44007001",
-"start_ref_usfm": "ACT 7:1",
-"end_ref": "44007008",
-"end_ref_usfm": "ACT 7:8"
-},
-{
-"start_ref": "46011017",
-"start_ref_usfm": "1CO 11:17",
-"end_ref": "46011026",
-"end_ref_usfm": "1CO 11:26"
 }
 ],
 "resource": [
@@ -10134,7 +10158,7 @@
 "index_reference": "cross",
 "language": "eng",
 "review_level": "None",
-"content": "<h3>Audio Content</h3>\n<p><a href='https://s3.amazonaws.com/cbbt-er.public/terms/audio/eng/t30/v1/vbr4.mp3'>mp3 file</a> (820 KB)</p>",
+"content": "<h3>Audio Content</h3>\n<p><a href='https://s3.amazonaws.com/cbbt-er.public/terms/audio/eng/t30/v1/vbr4.mp3'>mp3 file</a> (826 KB)</p>",
 "associations": {
 "passage": [
 {
@@ -10799,6 +10823,12 @@
 "end_ref_usfm": "2KI 14:16"
 },
 {
+"start_ref": "12025008",
+"start_ref_usfm": "2KI 25:8",
+"end_ref": "12025021",
+"end_ref_usfm": "2KI 25:21"
+},
+{
 "start_ref": "13011020",
 "start_ref_usfm": "1CH 11:20",
 "end_ref": "13011025",
@@ -11032,6 +11062,12 @@
 "start_ref_usfm": "2KI 14:8",
 "end_ref": "12014016",
 "end_ref_usfm": "2KI 14:16"
+},
+{
+"start_ref": "12025008",
+"start_ref_usfm": "2KI 25:8",
+"end_ref": "12025021",
+"end_ref_usfm": "2KI 25:21"
 },
 {
 "start_ref": "13011020",
@@ -11368,6 +11404,12 @@
 "start_ref_usfm": "2KI 2:13",
 "end_ref": "12002025",
 "end_ref_usfm": "2KI 2:25"
+},
+{
+"start_ref": "12022008",
+"start_ref_usfm": "2KI 22:8",
+"end_ref": "12022020",
+"end_ref_usfm": "2KI 22:20"
 },
 {
 "start_ref": "14034022",
@@ -11753,6 +11795,12 @@
 "start_ref_usfm": "2KI 2:13",
 "end_ref": "12002025",
 "end_ref_usfm": "2KI 2:25"
+},
+{
+"start_ref": "12022008",
+"start_ref_usfm": "2KI 22:8",
+"end_ref": "12022020",
+"end_ref_usfm": "2KI 22:20"
 },
 {
 "start_ref": "14034022",

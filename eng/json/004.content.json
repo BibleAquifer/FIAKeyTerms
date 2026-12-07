@@ -145,6 +145,30 @@
 "end_ref_usfm": "2KI 18:12"
 },
 {
+"start_ref": "12019029",
+"start_ref_usfm": "2KI 19:29",
+"end_ref": "12019037",
+"end_ref_usfm": "2KI 19:37"
+},
+{
+"start_ref": "12020001",
+"start_ref_usfm": "2KI 20:1",
+"end_ref": "12020011",
+"end_ref_usfm": "2KI 20:11"
+},
+{
+"start_ref": "12021001",
+"start_ref_usfm": "2KI 21:1",
+"end_ref": "12021009",
+"end_ref_usfm": "2KI 21:9"
+},
+{
+"start_ref": "12022001",
+"start_ref_usfm": "2KI 22:1",
+"end_ref": "12022007",
+"end_ref_usfm": "2KI 22:7"
+},
+{
 "start_ref": "13003001",
 "start_ref_usfm": "1CH 3:1",
 "end_ref": "13003009",
@@ -302,7 +326,7 @@
 {
 "id": "person:David",
 "type": "person",
-"confidence": 0.5665,
+"confidence": 0.5613,
 "match_method": "scored",
 "preferred_label": "David"
 }
@@ -392,6 +416,30 @@
 "start_ref_usfm": "2KI 18:1",
 "end_ref": "12018012",
 "end_ref_usfm": "2KI 18:12"
+},
+{
+"start_ref": "12019029",
+"start_ref_usfm": "2KI 19:29",
+"end_ref": "12019037",
+"end_ref_usfm": "2KI 19:37"
+},
+{
+"start_ref": "12020001",
+"start_ref_usfm": "2KI 20:1",
+"end_ref": "12020011",
+"end_ref_usfm": "2KI 20:11"
+},
+{
+"start_ref": "12021001",
+"start_ref_usfm": "2KI 21:1",
+"end_ref": "12021009",
+"end_ref_usfm": "2KI 21:9"
+},
+{
+"start_ref": "12022001",
+"start_ref_usfm": "2KI 22:1",
+"end_ref": "12022007",
+"end_ref_usfm": "2KI 22:7"
 },
 {
 "start_ref": "13003001",
@@ -1921,6 +1969,12 @@
 "end_ref_usfm": "2KI 10:36"
 },
 {
+"start_ref": "12015008",
+"start_ref_usfm": "2KI 15:8",
+"end_ref": "12015016",
+"end_ref_usfm": "2KI 15:16"
+},
+{
 "start_ref": "12017007",
 "start_ref_usfm": "2KI 17:7",
 "end_ref": "12017023",
@@ -1931,6 +1985,12 @@
 "start_ref_usfm": "2KI 17:24",
 "end_ref": "12017041",
 "end_ref_usfm": "2KI 17:41"
+},
+{
+"start_ref": "12020012",
+"start_ref_usfm": "2KI 20:12",
+"end_ref": "12020021",
+"end_ref_usfm": "2KI 20:21"
 },
 {
 "start_ref": "13001001",
@@ -2141,18 +2201,6 @@
 "start_ref_usfm": "1CH 24:1",
 "end_ref": "13024019",
 "end_ref_usfm": "1CH 24:19"
-},
-{
-"start_ref": "13024020",
-"start_ref_usfm": "1CH 24:20",
-"end_ref": "13024031",
-"end_ref_usfm": "1CH 24:31"
-},
-{
-"start_ref": "13026001",
-"start_ref_usfm": "1CH 26:1",
-"end_ref": "13026019",
-"end_ref_usfm": "1CH 26:19"
 }
 ],
 "resource": [
@@ -2546,6 +2594,12 @@
 "end_ref_usfm": "2KI 10:36"
 },
 {
+"start_ref": "12015008",
+"start_ref_usfm": "2KI 15:8",
+"end_ref": "12015016",
+"end_ref_usfm": "2KI 15:16"
+},
+{
 "start_ref": "12017007",
 "start_ref_usfm": "2KI 17:7",
 "end_ref": "12017023",
@@ -2556,6 +2610,12 @@
 "start_ref_usfm": "2KI 17:24",
 "end_ref": "12017041",
 "end_ref_usfm": "2KI 17:41"
+},
+{
+"start_ref": "12020012",
+"start_ref_usfm": "2KI 20:12",
+"end_ref": "12020021",
+"end_ref_usfm": "2KI 20:21"
 },
 {
 "start_ref": "13001001",
@@ -2766,18 +2826,6 @@
 "start_ref_usfm": "1CH 24:1",
 "end_ref": "13024019",
 "end_ref_usfm": "1CH 24:19"
-},
-{
-"start_ref": "13024020",
-"start_ref_usfm": "1CH 24:20",
-"end_ref": "13024031",
-"end_ref_usfm": "1CH 24:31"
-},
-{
-"start_ref": "13026001",
-"start_ref_usfm": "1CH 26:1",
-"end_ref": "13026019",
-"end_ref_usfm": "1CH 26:19"
 }
 ],
 "resource": [
@@ -4547,6 +4595,12 @@
 "end_ref_usfm": "2KI 17:23"
 },
 {
+"start_ref": "12021001",
+"start_ref_usfm": "2KI 21:1",
+"end_ref": "12021009",
+"end_ref_usfm": "2KI 21:9"
+},
+{
 "start_ref": "14033001",
 "start_ref_usfm": "2CH 33:1",
 "end_ref": "14033009",
@@ -4684,6 +4738,12 @@
 "start_ref_usfm": "2KI 17:7",
 "end_ref": "12017023",
 "end_ref_usfm": "2KI 17:23"
+},
+{
+"start_ref": "12021001",
+"start_ref_usfm": "2KI 21:1",
+"end_ref": "12021009",
+"end_ref_usfm": "2KI 21:9"
 },
 {
 "start_ref": "14033001",
@@ -5323,7 +5383,7 @@
 "index_reference": "donkey",
 "language": "eng",
 "review_level": "None",
-"content": "<h3>Audio Content</h3>\n<p><a href='https://s3.amazonaws.com/cbbt-er.public/terms/audio/eng/t41/v1/vbr4.mp3'>mp3 file</a> (300 KB)</p>",
+"content": "<h3>Audio Content</h3>\n<p><a href='https://s3.amazonaws.com/cbbt-er.public/terms/audio/eng/t41/v1/vbr4.mp3'>mp3 file</a> (305 KB)</p>",
 "associations": {
 "passage": [
 {
