@@ -204,16 +204,34 @@
 "end_ref_usfm": "DEU 10:22"
 },
 {
+"start_ref": "05014011",
+"start_ref_usfm": "DEU 14:11",
+"end_ref": "05014021",
+"end_ref_usfm": "DEU 14:21"
+},
+{
 "start_ref": "05014022",
 "start_ref_usfm": "DEU 14:22",
 "end_ref": "05014029",
 "end_ref_usfm": "DEU 14:29"
 },
 {
+"start_ref": "05015001",
+"start_ref_usfm": "DEU 15:1",
+"end_ref": "05015011",
+"end_ref_usfm": "DEU 15:11"
+},
+{
 "start_ref": "05016009",
 "start_ref_usfm": "DEU 16:9",
 "end_ref": "05016017",
 "end_ref_usfm": "DEU 16:17"
+},
+{
+"start_ref": "05017014",
+"start_ref_usfm": "DEU 17:14",
+"end_ref": "05017020",
+"end_ref_usfm": "DEU 17:20"
 },
 {
 "start_ref": "05028038",
@@ -1515,6 +1533,18 @@
 "end_ref_usfm": "DEU 16:17"
 },
 {
+"start_ref": "05017008",
+"start_ref_usfm": "DEU 17:8",
+"end_ref": "05017013",
+"end_ref_usfm": "DEU 17:13"
+},
+{
+"start_ref": "05017014",
+"start_ref_usfm": "DEU 17:14",
+"end_ref": "05017020",
+"end_ref_usfm": "DEU 17:20"
+},
+{
 "start_ref": "05018001",
 "start_ref_usfm": "DEU 18:1",
 "end_ref": "05018008",
@@ -1969,18 +1999,6 @@
 "start_ref_usfm": "NEH 6:15",
 "end_ref": "16007004",
 "end_ref_usfm": "NEH 7:4"
-},
-{
-"start_ref": "16007039",
-"start_ref_usfm": "NEH 7:39",
-"end_ref": "16007060",
-"end_ref_usfm": "NEH 7:60"
-},
-{
-"start_ref": "16007066",
-"start_ref_usfm": "NEH 7:66",
-"end_ref": "16007073",
-"end_ref_usfm": "NEH 7:73"
 }
 ],
 "resource": [
@@ -2052,14 +2070,14 @@
 {
 "id": "person:Levi.3",
 "type": "person",
-"confidence": 0.6761,
+"confidence": 0.6772,
 "match_method": "scored",
 "preferred_label": "Lewi"
 },
 {
 "id": "group:Levi",
 "type": "group",
-"confidence": 0.6397,
+"confidence": 0.6409,
 "match_method": "scored",
 "preferred_label": "suku Lewi"
 }

@@ -1069,6 +1069,12 @@
 "end_ref_usfm": "NUM 32:42"
 },
 {
+"start_ref": "05001001",
+"start_ref_usfm": "DEU 1:1",
+"end_ref": "05001008",
+"end_ref_usfm": "DEU 1:8"
+},
+{
 "start_ref": "05001034",
 "start_ref_usfm": "DEU 1:34",
 "end_ref": "05001046",
@@ -1087,16 +1093,52 @@
 "end_ref_usfm": "DEU 2:25"
 },
 {
+"start_ref": "05002026",
+"start_ref_usfm": "DEU 2:26",
+"end_ref": "05002037",
+"end_ref_usfm": "DEU 2:37"
+},
+{
+"start_ref": "05003012",
+"start_ref_usfm": "DEU 3:12",
+"end_ref": "05003017",
+"end_ref_usfm": "DEU 3:17"
+},
+{
+"start_ref": "05004032",
+"start_ref_usfm": "DEU 4:32",
+"end_ref": "05004040",
+"end_ref_usfm": "DEU 4:40"
+},
+{
 "start_ref": "05005028",
 "start_ref_usfm": "DEU 5:28",
 "end_ref": "05005033",
 "end_ref_usfm": "DEU 5:33"
 },
 {
+"start_ref": "05006001",
+"start_ref_usfm": "DEU 6:1",
+"end_ref": "05006009",
+"end_ref_usfm": "DEU 6:9"
+},
+{
 "start_ref": "05009001",
 "start_ref_usfm": "DEU 9:1",
 "end_ref": "05009006",
 "end_ref_usfm": "DEU 9:6"
+},
+{
+"start_ref": "05011001",
+"start_ref_usfm": "DEU 11:1",
+"end_ref": "05011012",
+"end_ref_usfm": "DEU 11:12"
+},
+{
+"start_ref": "05017014",
+"start_ref_usfm": "DEU 17:14",
+"end_ref": "05017020",
+"end_ref_usfm": "DEU 17:20"
 },
 {
 "start_ref": "05028038",
@@ -1421,48 +1463,6 @@
 "start_ref_usfm": "1CH 12:16",
 "end_ref": "13012018",
 "end_ref_usfm": "1CH 12:18"
-},
-{
-"start_ref": "13015001",
-"start_ref_usfm": "1CH 15:1",
-"end_ref": "13015024",
-"end_ref_usfm": "1CH 15:24"
-},
-{
-"start_ref": "13016008",
-"start_ref_usfm": "1CH 16:8",
-"end_ref": "13016013",
-"end_ref_usfm": "1CH 16:13"
-},
-{
-"start_ref": "13017001",
-"start_ref_usfm": "1CH 17:1",
-"end_ref": "13017015",
-"end_ref_usfm": "1CH 17:15"
-},
-{
-"start_ref": "13020004",
-"start_ref_usfm": "1CH 20:4",
-"end_ref": "13020008",
-"end_ref_usfm": "1CH 20:8"
-},
-{
-"start_ref": "13023012",
-"start_ref_usfm": "1CH 23:12",
-"end_ref": "13023020",
-"end_ref_usfm": "1CH 23:20"
-},
-{
-"start_ref": "13023021",
-"start_ref_usfm": "1CH 23:21",
-"end_ref": "13023032",
-"end_ref_usfm": "1CH 23:32"
-},
-{
-"start_ref": "13024001",
-"start_ref_usfm": "1CH 24:1",
-"end_ref": "13024019",
-"end_ref_usfm": "1CH 24:19"
 }
 ],
 "resource": [],
@@ -3671,6 +3671,12 @@
 "start_ref_usfm": "NUM 12:1",
 "end_ref": "04012016",
 "end_ref_usfm": "NUM 12:16"
+},
+{
+"start_ref": "05012029",
+"start_ref_usfm": "DEU 12:29",
+"end_ref": "05013005",
+"end_ref_usfm": "DEU 13:5"
 },
 {
 "start_ref": "09028015",

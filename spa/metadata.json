@@ -29,7 +29,7 @@
 },
 "adaptation_notice": "<p><b>Familiarization, Internalization, Articulation (FIA) Key Terms</b> © 2025 Word Collective Released under CC BY-SA 4.0 license. <cite>Familiarization, Internalization, Articulation (FIA) Key Terms</cite> has been adapted in the following languages Tok Pisin, عربي, Français, हिंदी, Bahasa Indonesia, Português, Русский, Español, Kiswahili, 简体中文 from <cite>Familiarization, Internalization, Articulation (FIA)</cite> © 2025 Word Collective. Released under CC BY-SA 4.0 license by Mission Mutual</p>",
 "resource_code": "FIAKeyTerms",
-"date_created": "2026-12-07",
+"date_created": "2026-12-18",
 "language": "spa",
 "localizations": [
 "arb",
@@ -54,7 +54,7 @@
 "version": "1.0.0",
 "category": "source",
 "defaultLocale": "en",
-"dateCreated": "2026-12-07T10:22:20.676056"
+"dateCreated": "2026-12-18T10:14:16.768342"
 },
 "idAuthorities": {
 "aquifer": {
@@ -68,7 +68,7 @@
 "primary": {
 "aquifer": {
 "FIAKeyTerms": {
-"timestamp": "2026-12-07T10:22:20.676056"
+"timestamp": "2026-12-18T10:14:16.768342"
 }
 }
 },
@@ -100,7 +100,7 @@
 "ingredients": {
 "json/001.content.json": {
 "mimeType": "text/json",
-"size": 86792,
+"size": 86900,
 "scope": {
 "a": [
 "abba",
@@ -122,7 +122,7 @@
 },
 "json/002.content.json": {
 "mimeType": "text/json",
-"size": 90320,
+"size": 90883,
 "scope": {
 "b": [
 "baptism",
@@ -145,7 +145,7 @@
 },
 "json/003.content.json": {
 "mimeType": "text/json",
-"size": 158012,
+"size": 159999,
 "scope": {
 "c": [
 "caesar",
@@ -178,7 +178,7 @@
 },
 "json/004.content.json": {
 "mimeType": "text/json",
-"size": 86284,
+"size": 86386,
 "scope": {
 "d": [
 "david",
@@ -201,7 +201,7 @@
 },
 "json/005.content.json": {
 "mimeType": "text/json",
-"size": 53227,
+"size": 53232,
 "scope": {
 "e": [
 "elder",
@@ -219,7 +219,7 @@
 },
 "json/006.content.json": {
 "mimeType": "text/json",
-"size": 76077,
+"size": 76851,
 "scope": {
 "f": [
 "fasting",
@@ -238,7 +238,7 @@
 },
 "json/007.content.json": {
 "mimeType": "text/json",
-"size": 98066,
+"size": 98063,
 "scope": {
 "g": [
 "gabriel",
@@ -259,7 +259,7 @@
 },
 "json/008.content.json": {
 "mimeType": "text/json",
-"size": 134713,
+"size": 134819,
 "scope": {
 "h": [
 "hades",
@@ -285,7 +285,7 @@
 },
 "json/009.content.json": {
 "mimeType": "text/json",
-"size": 54822,
+"size": 55150,
 "scope": {
 "i": [
 "i-am",
@@ -301,7 +301,7 @@
 },
 "json/010.content.json": {
 "mimeType": "text/json",
-"size": 83115,
+"size": 84877,
 "scope": {
 "j": [
 "james",
@@ -319,7 +319,7 @@
 },
 "json/011.content.json": {
 "mimeType": "text/json",
-"size": 41847,
+"size": 41848,
 "scope": {
 "k": [
 "king",
@@ -330,7 +330,7 @@
 },
 "json/012.content.json": {
 "mimeType": "text/json",
-"size": 39438,
+"size": 39435,
 "scope": {
 "l": [
 "law",
@@ -343,7 +343,7 @@
 },
 "json/013.content.json": {
 "mimeType": "text/json",
-"size": 59178,
+"size": 59618,
 "scope": {
 "m": [
 "maestro",
@@ -361,7 +361,7 @@
 },
 "json/014.content.json": {
 "mimeType": "text/json",
-"size": 15800,
+"size": 15797,
 "scope": {
 "n": [
 "nation",
@@ -371,7 +371,7 @@
 },
 "json/015.content.json": {
 "mimeType": "text/json",
-"size": 25947,
+"size": 27047,
 "scope": {
 "o": [
 "oath",
@@ -382,7 +382,7 @@
 },
 "json/016.content.json": {
 "mimeType": "text/json",
-"size": 174641,
+"size": 174872,
 "scope": {
 "p": [
 "parable",
@@ -409,7 +409,7 @@
 },
 "json/017.content.json": {
 "mimeType": "text/json",
-"size": 35536,
+"size": 35649,
 "scope": {
 "r": [
 "rabbi",
@@ -424,7 +424,7 @@
 },
 "json/018.content.json": {
 "mimeType": "text/json",
-"size": 242418,
+"size": 243408,
 "scope": {
 "s": [
 "sabbath",
@@ -467,7 +467,7 @@
 },
 "json/019.content.json": {
 "mimeType": "text/json",
-"size": 85670,
+"size": 86223,
 "scope": {
 "t": [
 "tabernacle",
@@ -486,7 +486,7 @@
 },
 "json/020.content.json": {
 "mimeType": "text/json",
-"size": 17022,
+"size": 17242,
 "scope": {
 "v": [
 "vineyard",
@@ -497,7 +497,7 @@
 },
 "json/021.content.json": {
 "mimeType": "text/json",
-"size": 56448,
+"size": 57003,
 "scope": {
 "w": [
 "watchtower",
@@ -532,63 +532,63 @@
 },
 "md/008.content.md": {
 "mimeType": "text/markdown",
-"size": 46149
+"size": 46254
 },
 "md/009.content.md": {
 "mimeType": "text/markdown",
-"size": 18713
+"size": 18783
 },
 "md/003.content.md": {
 "mimeType": "text/markdown",
-"size": 53783
+"size": 54220
 },
 "md/004.content.md": {
 "mimeType": "text/markdown",
-"size": 26342
+"size": 26370
 },
 "md/011.content.md": {
 "mimeType": "text/markdown",
-"size": 12214
+"size": 12270
 },
 "md/016.content.md": {
 "mimeType": "text/markdown",
-"size": 63384
+"size": 63464
 },
 "md/020.content.md": {
 "mimeType": "text/markdown",
-"size": 5942
+"size": 5985
 },
 "md/017.content.md": {
 "mimeType": "text/markdown",
-"size": 13275
+"size": 13313
 },
 "md/010.content.md": {
 "mimeType": "text/markdown",
-"size": 28179
+"size": 28533
 },
 "md/005.content.md": {
 "mimeType": "text/markdown",
-"size": 18953
+"size": 18993
 },
 "md/002.content.md": {
 "mimeType": "text/markdown",
-"size": 30871
+"size": 30994
 },
 "md/021.content.md": {
 "mimeType": "text/markdown",
-"size": 16854
+"size": 16982
 },
 "md/012.content.md": {
 "mimeType": "text/markdown",
-"size": 13401
+"size": 13425
 },
 "md/015.content.md": {
 "mimeType": "text/markdown",
-"size": 6690
+"size": 6907
 },
 "md/007.content.md": {
 "mimeType": "text/markdown",
-"size": 29431
+"size": 29489
 },
 "md/023.content.md": {
 "mimeType": "text/markdown",
@@ -596,19 +596,19 @@
 },
 "md/006.content.md": {
 "mimeType": "text/markdown",
-"size": 26706
+"size": 26860
 },
 "md/001.content.md": {
 "mimeType": "text/markdown",
-"size": 28590
+"size": 28618
 },
 "md/014.content.md": {
 "mimeType": "text/markdown",
-"size": 4123
+"size": 4182
 },
 "md/013.content.md": {
 "mimeType": "text/markdown",
-"size": 21565
+"size": 21653
 },
 "md/022.content.md": {
 "mimeType": "text/markdown",
@@ -616,11 +616,11 @@
 },
 "md/019.content.md": {
 "mimeType": "text/markdown",
-"size": 34984
+"size": 35098
 },
 "md/018.content.md": {
 "mimeType": "text/markdown",
-"size": 80326
+"size": 80557
 },
 "docx/001.content.docx": {
 "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",

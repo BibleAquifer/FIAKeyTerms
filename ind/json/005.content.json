@@ -693,6 +693,18 @@
 "end_ref_usfm": "EXO 18:12"
 },
 {
+"start_ref": "05006020",
+"start_ref_usfm": "DEU 6:20",
+"end_ref": "05006025",
+"end_ref_usfm": "DEU 6:25"
+},
+{
+"start_ref": "05007017",
+"start_ref_usfm": "DEU 7:17",
+"end_ref": "05007026",
+"end_ref_usfm": "DEU 7:26"
+},
+{
 "start_ref": "05029001",
 "start_ref_usfm": "DEU 29:1",
 "end_ref": "05029008",
@@ -808,14 +820,14 @@
 {
 "id": "person:Pharaoh.6",
 "type": "person",
-"confidence": 0.5887,
+"confidence": 0.5891,
 "match_method": "scored",
 "preferred_label": "Firaun"
 },
 {
 "id": "person:Pharaoh.4",
 "type": "person",
-"confidence": 0.5672,
+"confidence": 0.5666,
 "match_method": "scored",
 "preferred_label": "Firaun"
 }
@@ -900,6 +912,12 @@
 "start_ref_usfm": "DEU 12:15",
 "end_ref": "05012028",
 "end_ref_usfm": "DEU 12:28"
+},
+{
+"start_ref": "05017014",
+"start_ref_usfm": "DEU 17:14",
+"end_ref": "05017020",
+"end_ref_usfm": "DEU 17:20"
 },
 {
 "start_ref": "05018015",
@@ -1464,12 +1482,6 @@
 "start_ref_usfm": "1TH 1:1",
 "end_ref": "52001010",
 "end_ref_usfm": "1TH 1:10"
-},
-{
-"start_ref": "53003001",
-"start_ref_usfm": "2TH 3:1",
-"end_ref": "53003005",
-"end_ref_usfm": "2TH 3:5"
 }
 ],
 "resource": [

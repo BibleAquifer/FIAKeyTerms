@@ -733,6 +733,12 @@
 "end_ref_usfm": "DEU 16:8"
 },
 {
+"start_ref": "05016018",
+"start_ref_usfm": "DEU 16:18",
+"end_ref": "05017007",
+"end_ref_usfm": "DEU 17:7"
+},
+{
 "start_ref": "05018001",
 "start_ref_usfm": "DEU 18:1",
 "end_ref": "05018008",
@@ -1007,12 +1013,6 @@
 "start_ref_usfm": "2CH 7:11",
 "end_ref": "14007022",
 "end_ref_usfm": "2CH 7:22"
-},
-{
-"start_ref": "14011013",
-"start_ref_usfm": "2CH 11:13",
-"end_ref": "14011017",
-"end_ref_usfm": "2CH 11:17"
 }
 ],
 "resource": [
@@ -1147,7 +1147,7 @@
 {
 "id": "keyterm:Slaughtering",
 "type": "keyterm",
-"confidence": 0.575,
+"confidence": 0.5748,
 "match_method": "scored",
 "preferred_label": "sacrificio de comunión"
 }
@@ -4066,6 +4066,18 @@
 "end_ref_usfm": "NUM 36:13"
 },
 {
+"start_ref": "05003023",
+"start_ref_usfm": "DEU 3:23",
+"end_ref": "05003029",
+"end_ref_usfm": "DEU 3:29"
+},
+{
+"start_ref": "05009018",
+"start_ref_usfm": "DEU 9:18",
+"end_ref": "05009029",
+"end_ref_usfm": "DEU 9:29"
+},
+{
 "start_ref": "05010012",
 "start_ref_usfm": "DEU 10:12",
 "end_ref": "05010022",
@@ -4508,18 +4520,6 @@
 "start_ref_usfm": "MAT 2:13",
 "end_ref": "40002023",
 "end_ref_usfm": "MAT 2:23"
-},
-{
-"start_ref": "40007013",
-"start_ref_usfm": "MAT 7:13",
-"end_ref": "40007029",
-"end_ref_usfm": "MAT 7:29"
-},
-{
-"start_ref": "40008001",
-"start_ref_usfm": "MAT 8:1",
-"end_ref": "40008017",
-"end_ref_usfm": "MAT 8:17"
 }
 ],
 "resource": [
@@ -4741,6 +4741,18 @@
 "end_ref_usfm": "NUM 36:13"
 },
 {
+"start_ref": "05003023",
+"start_ref_usfm": "DEU 3:23",
+"end_ref": "05003029",
+"end_ref_usfm": "DEU 3:29"
+},
+{
+"start_ref": "05009018",
+"start_ref_usfm": "DEU 9:18",
+"end_ref": "05009029",
+"end_ref_usfm": "DEU 9:29"
+},
+{
 "start_ref": "05010012",
 "start_ref_usfm": "DEU 10:12",
 "end_ref": "05010022",
@@ -5183,18 +5195,6 @@
 "start_ref_usfm": "MAT 2:13",
 "end_ref": "40002023",
 "end_ref_usfm": "MAT 2:23"
-},
-{
-"start_ref": "40007013",
-"start_ref_usfm": "MAT 7:13",
-"end_ref": "40007029",
-"end_ref_usfm": "MAT 7:29"
-},
-{
-"start_ref": "40008001",
-"start_ref_usfm": "MAT 8:1",
-"end_ref": "40008017",
-"end_ref_usfm": "MAT 8:17"
 }
 ],
 "resource": [
@@ -6930,6 +6930,30 @@
 "end_ref_usfm": "NUM 14:25"
 },
 {
+"start_ref": "05004032",
+"start_ref_usfm": "DEU 4:32",
+"end_ref": "05004040",
+"end_ref_usfm": "DEU 4:40"
+},
+{
+"start_ref": "05006020",
+"start_ref_usfm": "DEU 6:20",
+"end_ref": "05006025",
+"end_ref_usfm": "DEU 6:25"
+},
+{
+"start_ref": "05007017",
+"start_ref_usfm": "DEU 7:17",
+"end_ref": "05007026",
+"end_ref_usfm": "DEU 7:26"
+},
+{
+"start_ref": "05011001",
+"start_ref_usfm": "DEU 11:1",
+"end_ref": "05011012",
+"end_ref_usfm": "DEU 11:12"
+},
+{
 "start_ref": "05012029",
 "start_ref_usfm": "DEU 12:29",
 "end_ref": "05013005",
@@ -7496,6 +7520,12 @@
 "end_ref_usfm": "LEV 9:7"
 },
 {
+"start_ref": "05006020",
+"start_ref_usfm": "DEU 6:20",
+"end_ref": "05006025",
+"end_ref_usfm": "DEU 6:25"
+},
+{
 "start_ref": "05008001",
 "start_ref_usfm": "DEU 8:1",
 "end_ref": "05008010",
@@ -7920,12 +7950,6 @@
 "start_ref_usfm": "NEH 3:1",
 "end_ref": "16003005",
 "end_ref_usfm": "NEH 3:5"
-},
-{
-"start_ref": "16003006",
-"start_ref_usfm": "NEH 3:6",
-"end_ref": "16003015",
-"end_ref_usfm": "NEH 3:15"
 }
 ],
 "resource": [],
@@ -8874,10 +8898,34 @@
 "end_ref_usfm": "LEV 26:20"
 },
 {
+"start_ref": "05004009",
+"start_ref_usfm": "DEU 4:9",
+"end_ref": "05004014",
+"end_ref_usfm": "DEU 4:14"
+},
+{
+"start_ref": "05004025",
+"start_ref_usfm": "DEU 4:25",
+"end_ref": "05004031",
+"end_ref_usfm": "DEU 4:31"
+},
+{
+"start_ref": "05006001",
+"start_ref_usfm": "DEU 6:1",
+"end_ref": "05006009",
+"end_ref_usfm": "DEU 6:9"
+},
+{
 "start_ref": "05010012",
 "start_ref_usfm": "DEU 10:12",
 "end_ref": "05010022",
 "end_ref_usfm": "DEU 10:22"
+},
+{
+"start_ref": "05011013",
+"start_ref_usfm": "DEU 11:13",
+"end_ref": "05011021",
+"end_ref_usfm": "DEU 11:21"
 },
 {
 "start_ref": "05012029",
@@ -9536,6 +9584,12 @@
 "associations": {
 "passage": [
 {
+"start_ref": "05006001",
+"start_ref_usfm": "DEU 6:1",
+"end_ref": "05006009",
+"end_ref_usfm": "DEU 6:9"
+},
+{
 "start_ref": "05008011",
 "start_ref_usfm": "DEU 8:11",
 "end_ref": "05008020",
@@ -10061,18 +10115,18 @@
 ],
 "acai": [
 {
-"id": "place:Phoenicia",
-"type": "place",
-"confidence": 0.6571,
-"match_method": "scored",
-"preferred_label": "Fenicia"
-},
-{
 "id": "group:Phoenicia",
 "type": "group",
 "confidence": 0.6571,
 "match_method": "scored",
 "preferred_label": "sirofenicios"
+},
+{
+"id": "place:Phoenicia",
+"type": "place",
+"confidence": 0.6571,
+"match_method": "scored",
+"preferred_label": "Fenicia"
 }
 ]
 }

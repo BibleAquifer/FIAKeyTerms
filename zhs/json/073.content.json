@@ -947,6 +947,12 @@
 "end_ref_usfm": "DEU 16:8"
 },
 {
+"start_ref": "05016018",
+"start_ref_usfm": "DEU 16:18",
+"end_ref": "05017007",
+"end_ref_usfm": "DEU 17:7"
+},
+{
 "start_ref": "05018001",
 "start_ref_usfm": "DEU 18:1",
 "end_ref": "05018008",
@@ -1221,12 +1227,6 @@
 "start_ref_usfm": "2CH 7:11",
 "end_ref": "14007022",
 "end_ref_usfm": "2CH 7:22"
-},
-{
-"start_ref": "14011013",
-"start_ref_usfm": "2CH 11:13",
-"end_ref": "14011017",
-"end_ref_usfm": "2CH 11:17"
 }
 ],
 "resource": [],
@@ -1234,7 +1234,7 @@
 {
 "id": "keyterm:Slaughtering",
 "type": "keyterm",
-"confidence": 0.575,
+"confidence": 0.5748,
 "match_method": "scored",
 "preferred_label": "宰杀祭牲"
 }

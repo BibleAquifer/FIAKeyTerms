@@ -426,7 +426,7 @@
 {
 "id": "keyterm:Witness.2",
 "type": "keyterm",
-"confidence": 0.5677,
+"confidence": 0.5665,
 "match_method": "scored",
 "preferred_label": "गवाही"
 }
@@ -656,18 +656,18 @@
 ],
 "acai": [
 {
-"id": "place:Phoenicia",
-"type": "place",
-"confidence": 0.6571,
-"match_method": "scored",
-"preferred_label": "फोनिसिया"
-},
-{
 "id": "group:Phoenicia",
 "type": "group",
 "confidence": 0.6571,
 "match_method": "scored",
 "preferred_label": "सिरोफोनिकेलीहरू"
+},
+{
+"id": "place:Phoenicia",
+"type": "place",
+"confidence": 0.6571,
+"match_method": "scored",
+"preferred_label": "फोनिसिया"
 }
 ]
 }

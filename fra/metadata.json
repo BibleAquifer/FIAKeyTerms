@@ -29,7 +29,7 @@
 },
 "adaptation_notice": "<p><b>Familiarization, Internalization, Articulation (FIA) Key Terms</b> © 2025 Word Collective Released under CC BY-SA 4.0 license. <cite>Familiarization, Internalization, Articulation (FIA) Key Terms</cite> has been adapted in the following languages Tok Pisin, عربي, Français, हिंदी, Bahasa Indonesia, Português, Русский, Español, Kiswahili, 简体中文 from <cite>Familiarization, Internalization, Articulation (FIA)</cite> © 2025 Word Collective. Released under CC BY-SA 4.0 license by Mission Mutual</p>",
 "resource_code": "FIAKeyTerms",
-"date_created": "2026-12-07",
+"date_created": "2026-12-18",
 "language": "fra",
 "localizations": [
 "arb",
@@ -54,7 +54,7 @@
 "version": "1.0.0",
 "category": "source",
 "defaultLocale": "en",
-"dateCreated": "2026-12-07T10:22:20.308624"
+"dateCreated": "2026-12-18T10:14:16.400698"
 },
 "idAuthorities": {
 "aquifer": {
@@ -68,7 +68,7 @@
 "primary": {
 "aquifer": {
 "FIAKeyTerms": {
-"timestamp": "2026-12-07T10:22:20.308624"
+"timestamp": "2026-12-18T10:14:16.400698"
 }
 }
 },
@@ -100,7 +100,7 @@
 "ingredients": {
 "json/001.content.json": {
 "mimeType": "text/json",
-"size": 182668,
+"size": 183644,
 "scope": {
 "a": [
 "abba",
@@ -133,7 +133,7 @@
 },
 "json/002.content.json": {
 "mimeType": "text/json",
-"size": 77585,
+"size": 77597,
 "scope": {
 "b": [
 "baptême",
@@ -156,7 +156,7 @@
 },
 "json/003.content.json": {
 "mimeType": "text/json",
-"size": 212519,
+"size": 214830,
 "scope": {
 "c": [
 "cabane ou abri",
@@ -205,7 +205,7 @@
 },
 "json/004.content.json": {
 "mimeType": "text/json",
-"size": 165529,
+"size": 165511,
 "scope": {
 "d": [
 "David",
@@ -240,7 +240,7 @@
 },
 "json/005.content.json": {
 "mimeType": "text/json",
-"size": 125540,
+"size": 126539,
 "scope": {
 "e": [
 "Écritures",
@@ -274,7 +274,7 @@
 },
 "json/006.content.json": {
 "mimeType": "text/json",
-"size": 114501,
+"size": 114719,
 "scope": {
 "f": [
 "fardeau",
@@ -330,7 +330,7 @@
 },
 "json/008.content.json": {
 "mimeType": "text/json",
-"size": 60204,
+"size": 60316,
 "scope": {
 "h": [
 "hadès",
@@ -353,7 +353,7 @@
 },
 "json/009.content.json": {
 "mimeType": "text/json",
-"size": 50576,
+"size": 50904,
 "scope": {
 "i": [
 "idole",
@@ -369,7 +369,7 @@
 },
 "json/010.content.json": {
 "mimeType": "text/json",
-"size": 147884,
+"size": 150965,
 "scope": {
 "j": [
 "Jacques",
@@ -398,7 +398,7 @@
 },
 "json/011.content.json": {
 "mimeType": "text/json",
-"size": 81567,
+"size": 81558,
 "scope": {
 "l": [
 "la dîme",
@@ -420,7 +420,7 @@
 },
 "json/012.content.json": {
 "mimeType": "text/json",
-"size": 198393,
+"size": 199499,
 "scope": {
 "m": [
 "magicien",
@@ -456,7 +456,7 @@
 },
 "json/013.content.json": {
 "mimeType": "text/json",
-"size": 29300,
+"size": 29294,
 "scope": {
 "n": [
 "nation",
@@ -468,7 +468,7 @@
 },
 "json/014.content.json": {
 "mimeType": "text/json",
-"size": 50336,
+"size": 50556,
 "scope": {
 "o": [
 "offrande",
@@ -482,7 +482,7 @@
 },
 "json/015.content.json": {
 "mimeType": "text/json",
-"size": 263029,
+"size": 263487,
 "scope": {
 "p": [
 "paix",
@@ -525,7 +525,7 @@
 },
 "json/016.content.json": {
 "mimeType": "text/json",
-"size": 120319,
+"size": 120544,
 "scope": {
 "r": [
 "Rabbi",
@@ -551,7 +551,7 @@
 },
 "json/017.content.json": {
 "mimeType": "text/json",
-"size": 372802,
+"size": 376894,
 "scope": {
 "s": [
 "sabbat",
@@ -607,7 +607,7 @@
 },
 "json/018.content.json": {
 "mimeType": "text/json",
-"size": 85990,
+"size": 86543,
 "scope": {
 "t": [
 "tabernacle",
@@ -626,7 +626,7 @@
 },
 "json/019.content.json": {
 "mimeType": "text/json",
-"size": 41490,
+"size": 42264,
 "scope": {
 "v": [
 "vie éternelle",
@@ -651,27 +651,27 @@
 },
 "md/008.content.md": {
 "mimeType": "text/markdown",
-"size": 20137
+"size": 20160
 },
 "md/009.content.md": {
 "mimeType": "text/markdown",
-"size": 17076
+"size": 17147
 },
 "md/003.content.md": {
 "mimeType": "text/markdown",
-"size": 65567
+"size": 66109
 },
 "md/004.content.md": {
 "mimeType": "text/markdown",
-"size": 43534
+"size": 43617
 },
 "md/011.content.md": {
 "mimeType": "text/markdown",
-"size": 25697
+"size": 25750
 },
 "md/016.content.md": {
 "mimeType": "text/markdown",
-"size": 33573
+"size": 33749
 },
 "md/020.content.md": {
 "mimeType": "text/markdown",
@@ -679,27 +679,27 @@
 },
 "md/017.content.md": {
 "mimeType": "text/markdown",
-"size": 104106
+"size": 104997
 },
 "md/010.content.md": {
 "mimeType": "text/markdown",
-"size": 44679
+"size": 45328
 },
 "md/005.content.md": {
 "mimeType": "text/markdown",
-"size": 44501
+"size": 44703
 },
 "md/002.content.md": {
 "mimeType": "text/markdown",
-"size": 25452
+"size": 25460
 },
 "md/012.content.md": {
 "mimeType": "text/markdown",
-"size": 52563
+"size": 52841
 },
 "md/015.content.md": {
 "mimeType": "text/markdown",
-"size": 83804
+"size": 83896
 },
 "md/007.content.md": {
 "mimeType": "text/markdown",
@@ -707,27 +707,27 @@
 },
 "md/006.content.md": {
 "mimeType": "text/markdown",
-"size": 37275
+"size": 37323
 },
 "md/001.content.md": {
 "mimeType": "text/markdown",
-"size": 53216
+"size": 53513
 },
 "md/014.content.md": {
 "mimeType": "text/markdown",
-"size": 13201
+"size": 13243
 },
 "md/013.content.md": {
 "mimeType": "text/markdown",
-"size": 6725
+"size": 6845
 },
 "md/019.content.md": {
 "mimeType": "text/markdown",
-"size": 12803
+"size": 12957
 },
 "md/018.content.md": {
 "mimeType": "text/markdown",
-"size": 31672
+"size": 31786
 },
 "docx/001.content.docx": {
 "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",

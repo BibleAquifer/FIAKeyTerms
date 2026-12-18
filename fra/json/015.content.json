@@ -2576,6 +2576,12 @@
 "end_ref_usfm": "DEU 12:28"
 },
 {
+"start_ref": "05017014",
+"start_ref_usfm": "DEU 17:14",
+"end_ref": "05017020",
+"end_ref_usfm": "DEU 17:20"
+},
+{
 "start_ref": "05018015",
 "start_ref_usfm": "DEU 18:15",
 "end_ref": "05018022",
@@ -3138,12 +3144,6 @@
 "start_ref_usfm": "1TH 1:1",
 "end_ref": "52001010",
 "end_ref_usfm": "1TH 1:10"
-},
-{
-"start_ref": "53003001",
-"start_ref_usfm": "2TH 3:1",
-"end_ref": "53003005",
-"end_ref_usfm": "2TH 3:5"
 }
 ],
 "resource": [
@@ -3209,6 +3209,12 @@
 "end_ref_usfm": "DEU 12:28"
 },
 {
+"start_ref": "05017014",
+"start_ref_usfm": "DEU 17:14",
+"end_ref": "05017020",
+"end_ref_usfm": "DEU 17:20"
+},
+{
 "start_ref": "05018015",
 "start_ref_usfm": "DEU 18:15",
 "end_ref": "05018022",
@@ -3771,12 +3777,6 @@
 "start_ref_usfm": "1TH 1:1",
 "end_ref": "52001010",
 "end_ref_usfm": "1TH 1:10"
-},
-{
-"start_ref": "53003001",
-"start_ref_usfm": "2TH 3:1",
-"end_ref": "53003005",
-"end_ref_usfm": "2TH 3:5"
 }
 ],
 "resource": [
@@ -4175,6 +4175,12 @@
 "end_ref_usfm": "DEU 9:29"
 },
 {
+"start_ref": "05015001",
+"start_ref_usfm": "DEU 15:1",
+"end_ref": "05015011",
+"end_ref_usfm": "DEU 15:11"
+},
+{
 "start_ref": "05022022",
 "start_ref_usfm": "DEU 22:22",
 "end_ref": "05022030",
@@ -4395,12 +4401,6 @@
 "start_ref_usfm": "1KI 22:41",
 "end_ref": "11022053",
 "end_ref_usfm": "1KI 22:53"
-},
-{
-"start_ref": "12003001",
-"start_ref_usfm": "2KI 3:1",
-"end_ref": "12003009",
-"end_ref_usfm": "2KI 3:9"
 }
 ],
 "resource": [
@@ -4800,6 +4800,12 @@
 "end_ref_usfm": "DEU 9:29"
 },
 {
+"start_ref": "05015001",
+"start_ref_usfm": "DEU 15:1",
+"end_ref": "05015011",
+"end_ref_usfm": "DEU 15:11"
+},
+{
 "start_ref": "05022022",
 "start_ref_usfm": "DEU 22:22",
 "end_ref": "05022030",
@@ -5020,12 +5026,6 @@
 "start_ref_usfm": "1KI 22:41",
 "end_ref": "11022053",
 "end_ref_usfm": "1KI 22:53"
-},
-{
-"start_ref": "12003001",
-"start_ref_usfm": "2KI 3:1",
-"end_ref": "12003009",
-"end_ref_usfm": "2KI 3:9"
 }
 ],
 "resource": [
@@ -5590,6 +5590,18 @@
 "end_ref_usfm": "EXO 18:12"
 },
 {
+"start_ref": "05006020",
+"start_ref_usfm": "DEU 6:20",
+"end_ref": "05006025",
+"end_ref_usfm": "DEU 6:25"
+},
+{
+"start_ref": "05007017",
+"start_ref_usfm": "DEU 7:17",
+"end_ref": "05007026",
+"end_ref_usfm": "DEU 7:26"
+},
+{
 "start_ref": "05029001",
 "start_ref_usfm": "DEU 29:1",
 "end_ref": "05029008",
@@ -5705,14 +5717,14 @@
 {
 "id": "person:Pharaoh.6",
 "type": "person",
-"confidence": 0.5887,
+"confidence": 0.5891,
 "match_method": "scored",
 "preferred_label": "Pharaon"
 },
 {
 "id": "person:Pharaoh.4",
 "type": "person",
-"confidence": 0.5672,
+"confidence": 0.5666,
 "match_method": "scored",
 "preferred_label": "Pharaon"
 }
@@ -6967,6 +6979,12 @@
 "end_ref_usfm": "GEN 25:34"
 },
 {
+"start_ref": "05004001",
+"start_ref_usfm": "DEU 4:1",
+"end_ref": "05004008",
+"end_ref_usfm": "DEU 4:8"
+},
+{
 "start_ref": "05009018",
 "start_ref_usfm": "DEU 9:18",
 "end_ref": "05009029",
@@ -7535,12 +7553,6 @@
 "start_ref_usfm": "2TH 1:5",
 "end_ref": "53001012",
 "end_ref_usfm": "2TH 1:12"
-},
-{
-"start_ref": "53003001",
-"start_ref_usfm": "2TH 3:1",
-"end_ref": "53003005",
-"end_ref_usfm": "2TH 3:5"
 }
 ],
 "resource": [
@@ -7600,6 +7612,12 @@
 "end_ref_usfm": "GEN 25:34"
 },
 {
+"start_ref": "05004001",
+"start_ref_usfm": "DEU 4:1",
+"end_ref": "05004008",
+"end_ref_usfm": "DEU 4:8"
+},
+{
 "start_ref": "05009018",
 "start_ref_usfm": "DEU 9:18",
 "end_ref": "05009029",
@@ -8168,12 +8186,6 @@
 "start_ref_usfm": "2TH 1:5",
 "end_ref": "53001012",
 "end_ref_usfm": "2TH 1:12"
-},
-{
-"start_ref": "53003001",
-"start_ref_usfm": "2TH 3:1",
-"end_ref": "53003005",
-"end_ref_usfm": "2TH 3:5"
 }
 ],
 "resource": [
@@ -10532,6 +10544,12 @@
 "end_ref_usfm": "DEU 14:21"
 },
 {
+"start_ref": "05015019",
+"start_ref_usfm": "DEU 15:19",
+"end_ref": "05015023",
+"end_ref_usfm": "DEU 15:23"
+},
+{
 "start_ref": "06022013",
 "start_ref_usfm": "JOS 22:13",
 "end_ref": "06022020",
@@ -11119,6 +11137,12 @@
 "start_ref_usfm": "DEU 14:11",
 "end_ref": "05014021",
 "end_ref_usfm": "DEU 14:21"
+},
+{
+"start_ref": "05015019",
+"start_ref_usfm": "DEU 15:19",
+"end_ref": "05015023",
+"end_ref_usfm": "DEU 15:23"
 },
 {
 "start_ref": "06022013",

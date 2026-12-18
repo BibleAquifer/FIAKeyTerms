@@ -228,6 +228,24 @@
 "end_ref_usfm": "NUM 25:18"
 },
 {
+"start_ref": "05004009",
+"start_ref_usfm": "DEU 4:9",
+"end_ref": "05004014",
+"end_ref_usfm": "DEU 4:14"
+},
+{
+"start_ref": "05004015",
+"start_ref_usfm": "DEU 4:15",
+"end_ref": "05004024",
+"end_ref_usfm": "DEU 4:24"
+},
+{
+"start_ref": "05004025",
+"start_ref_usfm": "DEU 4:25",
+"end_ref": "05004031",
+"end_ref_usfm": "DEU 4:31"
+},
+{
 "start_ref": "05005001",
 "start_ref_usfm": "DEU 5:1",
 "end_ref": "05005005",
@@ -240,6 +258,12 @@
 "end_ref_usfm": "DEU 7:11"
 },
 {
+"start_ref": "05007012",
+"start_ref_usfm": "DEU 7:12",
+"end_ref": "05007016",
+"end_ref_usfm": "DEU 7:16"
+},
+{
 "start_ref": "05008011",
 "start_ref_usfm": "DEU 8:11",
 "end_ref": "05008020",
@@ -250,6 +274,12 @@
 "start_ref_usfm": "DEU 9:7",
 "end_ref": "05009017",
 "end_ref_usfm": "DEU 9:17"
+},
+{
+"start_ref": "05016018",
+"start_ref_usfm": "DEU 16:18",
+"end_ref": "05017007",
+"end_ref_usfm": "DEU 17:7"
 },
 {
 "start_ref": "05029001",
@@ -580,36 +610,6 @@
 "start_ref_usfm": "DAN 11:21",
 "end_ref": "27011028",
 "end_ref_usfm": "DAN 11:28"
-},
-{
-"start_ref": "27011029",
-"start_ref_usfm": "DAN 11:29",
-"end_ref": "27011035",
-"end_ref_usfm": "DAN 11:35"
-},
-{
-"start_ref": "40026026",
-"start_ref_usfm": "MAT 26:26",
-"end_ref": "40026035",
-"end_ref_usfm": "MAT 26:35"
-},
-{
-"start_ref": "41014012",
-"start_ref_usfm": "MRK 14:12",
-"end_ref": "41014026",
-"end_ref_usfm": "MRK 14:26"
-},
-{
-"start_ref": "42001057",
-"start_ref_usfm": "LUK 1:57",
-"end_ref": "42001080",
-"end_ref_usfm": "LUK 1:80"
-},
-{
-"start_ref": "42022007",
-"start_ref_usfm": "LUK 22:7",
-"end_ref": "42022023",
-"end_ref_usfm": "LUK 22:23"
 }
 ],
 "resource": [],
@@ -617,7 +617,7 @@
 {
 "id": "keyterm:Covenant",
 "type": "keyterm",
-"confidence": 0.5899,
+"confidence": 0.5908,
 "match_method": "scored",
 "preferred_label": "约"
 }
@@ -667,16 +667,88 @@
 "end_ref_usfm": "NUM 36:13"
 },
 {
+"start_ref": "05001001",
+"start_ref_usfm": "DEU 1:1",
+"end_ref": "05001008",
+"end_ref_usfm": "DEU 1:8"
+},
+{
 "start_ref": "05002026",
 "start_ref_usfm": "DEU 2:26",
 "end_ref": "05002037",
 "end_ref_usfm": "DEU 2:37"
 },
 {
+"start_ref": "05003001",
+"start_ref_usfm": "DEU 3:1",
+"end_ref": "05003011",
+"end_ref_usfm": "DEU 3:11"
+},
+{
+"start_ref": "05003012",
+"start_ref_usfm": "DEU 3:12",
+"end_ref": "05003017",
+"end_ref_usfm": "DEU 3:17"
+},
+{
+"start_ref": "05003018",
+"start_ref_usfm": "DEU 3:18",
+"end_ref": "05003022",
+"end_ref_usfm": "DEU 3:22"
+},
+{
+"start_ref": "05003023",
+"start_ref_usfm": "DEU 3:23",
+"end_ref": "05003029",
+"end_ref_usfm": "DEU 3:29"
+},
+{
+"start_ref": "05004009",
+"start_ref_usfm": "DEU 4:9",
+"end_ref": "05004014",
+"end_ref_usfm": "DEU 4:14"
+},
+{
+"start_ref": "05004015",
+"start_ref_usfm": "DEU 4:15",
+"end_ref": "05004024",
+"end_ref_usfm": "DEU 4:24"
+},
+{
+"start_ref": "05004025",
+"start_ref_usfm": "DEU 4:25",
+"end_ref": "05004031",
+"end_ref_usfm": "DEU 4:31"
+},
+{
+"start_ref": "05004041",
+"start_ref_usfm": "DEU 4:41",
+"end_ref": "05004049",
+"end_ref_usfm": "DEU 4:49"
+},
+{
+"start_ref": "05006001",
+"start_ref_usfm": "DEU 6:1",
+"end_ref": "05006009",
+"end_ref_usfm": "DEU 6:9"
+},
+{
 "start_ref": "05009001",
 "start_ref_usfm": "DEU 9:1",
 "end_ref": "05009006",
 "end_ref_usfm": "DEU 9:6"
+},
+{
+"start_ref": "05011001",
+"start_ref_usfm": "DEU 11:1",
+"end_ref": "05011012",
+"end_ref_usfm": "DEU 11:12"
+},
+{
+"start_ref": "05011022",
+"start_ref_usfm": "DEU 11:22",
+"end_ref": "05011032",
+"end_ref_usfm": "DEU 11:32"
 },
 {
 "start_ref": "05012001",
@@ -978,7 +1050,7 @@
 {
 "id": "place:Jordan",
 "type": "place",
-"confidence": 0.659,
+"confidence": 0.6596,
 "match_method": "scored",
 "preferred_label": "约旦河"
 }

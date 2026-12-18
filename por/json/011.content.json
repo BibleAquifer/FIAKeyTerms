@@ -427,6 +427,24 @@
 "end_ref_usfm": "NUM 35:29"
 },
 {
+"start_ref": "05001001",
+"start_ref_usfm": "DEU 1:1",
+"end_ref": "05001008",
+"end_ref_usfm": "DEU 1:8"
+},
+{
+"start_ref": "05004041",
+"start_ref_usfm": "DEU 4:41",
+"end_ref": "05004049",
+"end_ref_usfm": "DEU 4:49"
+},
+{
+"start_ref": "05017014",
+"start_ref_usfm": "DEU 17:14",
+"end_ref": "05017020",
+"end_ref_usfm": "DEU 17:20"
+},
+{
 "start_ref": "05030001",
 "start_ref_usfm": "DEU 30:1",
 "end_ref": "05030010",
@@ -827,24 +845,6 @@
 "start_ref_usfm": "LUK 14:1",
 "end_ref": "42014014",
 "end_ref_usfm": "LUK 14:14"
-},
-{
-"start_ref": "42016016",
-"start_ref_usfm": "LUK 16:16",
-"end_ref": "42016018",
-"end_ref_usfm": "LUK 16:18"
-},
-{
-"start_ref": "42016019",
-"start_ref_usfm": "LUK 16:19",
-"end_ref": "42016031",
-"end_ref_usfm": "LUK 16:31"
-},
-{
-"start_ref": "42024036",
-"start_ref_usfm": "LUK 24:36",
-"end_ref": "42024053",
-"end_ref_usfm": "LUK 24:53"
 }
 ],
 "resource": [],
@@ -1173,6 +1173,18 @@
 "start_ref_usfm": "DEU 16:9",
 "end_ref": "05016017",
 "end_ref_usfm": "DEU 16:17"
+},
+{
+"start_ref": "05017008",
+"start_ref_usfm": "DEU 17:8",
+"end_ref": "05017013",
+"end_ref_usfm": "DEU 17:13"
+},
+{
+"start_ref": "05017014",
+"start_ref_usfm": "DEU 17:14",
+"end_ref": "05017020",
+"end_ref_usfm": "DEU 17:20"
 },
 {
 "start_ref": "05018001",
@@ -1629,18 +1641,6 @@
 "start_ref_usfm": "NEH 6:15",
 "end_ref": "16007004",
 "end_ref_usfm": "NEH 7:4"
-},
-{
-"start_ref": "16007039",
-"start_ref_usfm": "NEH 7:39",
-"end_ref": "16007060",
-"end_ref_usfm": "NEH 7:60"
-},
-{
-"start_ref": "16007066",
-"start_ref_usfm": "NEH 7:66",
-"end_ref": "16007073",
-"end_ref_usfm": "NEH 7:73"
 }
 ],
 "resource": [
@@ -1712,14 +1712,14 @@
 {
 "id": "person:Levi.3",
 "type": "person",
-"confidence": 0.6761,
+"confidence": 0.6772,
 "match_method": "scored",
 "preferred_label": "Levi"
 },
 {
 "id": "group:Levi",
 "type": "group",
-"confidence": 0.6397,
+"confidence": 0.6409,
 "match_method": "scored",
 "preferred_label": "tribo de Levi"
 }

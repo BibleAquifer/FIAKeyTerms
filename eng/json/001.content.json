@@ -169,6 +169,12 @@
 "end_ref_usfm": "LEV 26:46"
 },
 {
+"start_ref": "05001001",
+"start_ref_usfm": "DEU 1:1",
+"end_ref": "05001008",
+"end_ref_usfm": "DEU 1:8"
+},
+{
 "start_ref": "05029009",
 "start_ref_usfm": "DEU 29:9",
 "end_ref": "05029015",
@@ -284,7 +290,7 @@
 {
 "id": "person:Abraham",
 "type": "person",
-"confidence": 0.6529,
+"confidence": 0.6528,
 "match_method": "scored",
 "preferred_label": "Abraham"
 }
@@ -386,6 +392,12 @@
 "start_ref_usfm": "LEV 26:10",
 "end_ref": "03026046",
 "end_ref_usfm": "LEV 26:46"
+},
+{
+"start_ref": "05001001",
+"start_ref_usfm": "DEU 1:1",
+"end_ref": "05001008",
+"end_ref_usfm": "DEU 1:8"
 },
 {
 "start_ref": "05029009",
@@ -1467,6 +1479,12 @@
 "end_ref_usfm": "DEU 12:28"
 },
 {
+"start_ref": "05016018",
+"start_ref_usfm": "DEU 16:18",
+"end_ref": "05017007",
+"end_ref_usfm": "DEU 17:7"
+},
+{
 "start_ref": "06008030",
 "start_ref_usfm": "JOS 8:30",
 "end_ref": "06008035",
@@ -1633,12 +1651,6 @@
 "start_ref_usfm": "1KI 18:30",
 "end_ref": "11018040",
 "end_ref_usfm": "1KI 18:40"
-},
-{
-"start_ref": "11019009",
-"start_ref_usfm": "1KI 19:9",
-"end_ref": "11019021",
-"end_ref_usfm": "1KI 19:21"
 }
 ],
 "resource": [
@@ -2100,6 +2112,12 @@
 "end_ref_usfm": "DEU 12:28"
 },
 {
+"start_ref": "05016018",
+"start_ref_usfm": "DEU 16:18",
+"end_ref": "05017007",
+"end_ref_usfm": "DEU 17:7"
+},
+{
 "start_ref": "06008030",
 "start_ref_usfm": "JOS 8:30",
 "end_ref": "06008035",
@@ -2266,12 +2284,6 @@
 "start_ref_usfm": "1KI 18:30",
 "end_ref": "11018040",
 "end_ref_usfm": "1KI 18:40"
-},
-{
-"start_ref": "11019009",
-"start_ref_usfm": "1KI 19:9",
-"end_ref": "11019021",
-"end_ref_usfm": "1KI 19:21"
 }
 ],
 "resource": [

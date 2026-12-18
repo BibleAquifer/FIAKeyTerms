@@ -390,7 +390,7 @@
 {
 "id": "place:Arabah",
 "type": "place",
-"confidence": 0.6022,
+"confidence": 0.6032,
 "match_method": "scored",
 "preferred_label": "Arabá"
 }
@@ -446,6 +446,18 @@
 "end_ref_usfm": "NUM 6:21"
 },
 {
+"start_ref": "05007012",
+"start_ref_usfm": "DEU 7:12",
+"end_ref": "05007016",
+"end_ref_usfm": "DEU 7:16"
+},
+{
+"start_ref": "05011013",
+"start_ref_usfm": "DEU 11:13",
+"end_ref": "05011021",
+"end_ref_usfm": "DEU 11:21"
+},
+{
 "start_ref": "05012015",
 "start_ref_usfm": "DEU 12:15",
 "end_ref": "05012028",
@@ -456,6 +468,12 @@
 "start_ref_usfm": "DEU 14:22",
 "end_ref": "05014029",
 "end_ref_usfm": "DEU 14:29"
+},
+{
+"start_ref": "05015012",
+"start_ref_usfm": "DEU 15:12",
+"end_ref": "05015018",
+"end_ref_usfm": "DEU 15:18"
 },
 {
 "start_ref": "05018001",
@@ -924,6 +942,18 @@
 "end_ref_usfm": "DEU 1:18"
 },
 {
+"start_ref": "05004001",
+"start_ref_usfm": "DEU 4:1",
+"end_ref": "05004008",
+"end_ref_usfm": "DEU 4:8"
+},
+{
+"start_ref": "05016018",
+"start_ref_usfm": "DEU 16:18",
+"end_ref": "05017007",
+"end_ref_usfm": "DEU 17:7"
+},
+{
 "start_ref": "05031030",
 "start_ref_usfm": "DEU 31:30",
 "end_ref": "05032006",
@@ -1373,6 +1403,12 @@
 "start_ref_usfm": "DEU 12:15",
 "end_ref": "05012028",
 "end_ref_usfm": "DEU 12:28"
+},
+{
+"start_ref": "05017014",
+"start_ref_usfm": "DEU 17:14",
+"end_ref": "05017020",
+"end_ref_usfm": "DEU 17:20"
 },
 {
 "start_ref": "05018015",
@@ -1937,12 +1973,6 @@
 "start_ref_usfm": "1TH 1:1",
 "end_ref": "52001010",
 "end_ref_usfm": "1TH 1:10"
-},
-{
-"start_ref": "53003001",
-"start_ref_usfm": "2TH 3:1",
-"end_ref": "53003005",
-"end_ref_usfm": "2TH 3:5"
 }
 ],
 "resource": [
@@ -2274,6 +2304,12 @@
 "end_ref_usfm": "NUM 25:9"
 },
 {
+"start_ref": "05004015",
+"start_ref_usfm": "DEU 4:15",
+"end_ref": "05004024",
+"end_ref_usfm": "DEU 4:24"
+},
+{
 "start_ref": "05005006",
 "start_ref_usfm": "DEU 5:6",
 "end_ref": "05005011",
@@ -2302,6 +2338,12 @@
 "start_ref_usfm": "DEU 13:12",
 "end_ref": "05013018",
 "end_ref_usfm": "DEU 13:18"
+},
+{
+"start_ref": "05016018",
+"start_ref_usfm": "DEU 16:18",
+"end_ref": "05017007",
+"end_ref_usfm": "DEU 17:7"
 },
 {
 "start_ref": "05028025",
@@ -2578,18 +2620,6 @@
 "start_ref_usfm": "MAT 2:1",
 "end_ref": "40002012",
 "end_ref_usfm": "MAT 2:12"
-},
-{
-"start_ref": "40014022",
-"start_ref_usfm": "MAT 14:22",
-"end_ref": "40014036",
-"end_ref_usfm": "MAT 14:36"
-},
-{
-"start_ref": "40028001",
-"start_ref_usfm": "MAT 28:1",
-"end_ref": "40028015",
-"end_ref_usfm": "MAT 28:15"
 }
 ],
 "resource": [

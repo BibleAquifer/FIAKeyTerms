@@ -964,6 +964,18 @@
 "end_ref_usfm": "NUM 34:29"
 },
 {
+"start_ref": "05001001",
+"start_ref_usfm": "DEU 1:1",
+"end_ref": "05001008",
+"end_ref_usfm": "DEU 1:8"
+},
+{
+"start_ref": "05011022",
+"start_ref_usfm": "DEU 11:22",
+"end_ref": "05011032",
+"end_ref_usfm": "DEU 11:32"
+},
+{
 "start_ref": "06005010",
 "start_ref_usfm": "JOS 5:10",
 "end_ref": "06005015",
@@ -1147,14 +1159,14 @@
 {
 "id": "place:Canaan",
 "type": "place",
-"confidence": 0.6506,
+"confidence": 0.6502,
 "match_method": "scored",
 "preferred_label": "Kanaan"
 },
 {
 "id": "group:Canaan",
 "type": "group",
-"confidence": 0.6271,
+"confidence": 0.6277,
 "match_method": "scored",
 "preferred_label": "orang Kanaan"
 }
@@ -1351,6 +1363,12 @@
 "start_ref_usfm": "DEU 10:12",
 "end_ref": "05010022",
 "end_ref_usfm": "DEU 10:22"
+},
+{
+"start_ref": "05016018",
+"start_ref_usfm": "DEU 16:18",
+"end_ref": "05017007",
+"end_ref_usfm": "DEU 17:7"
 },
 {
 "start_ref": "05031030",
@@ -1738,10 +1756,28 @@
 "end_ref_usfm": "NUM 23:12"
 },
 {
+"start_ref": "05004001",
+"start_ref_usfm": "DEU 4:1",
+"end_ref": "05004008",
+"end_ref_usfm": "DEU 4:8"
+},
+{
+"start_ref": "05006020",
+"start_ref_usfm": "DEU 6:20",
+"end_ref": "05006025",
+"end_ref_usfm": "DEU 6:25"
+},
+{
 "start_ref": "05009001",
 "start_ref_usfm": "DEU 9:1",
 "end_ref": "05009006",
 "end_ref_usfm": "DEU 9:6"
+},
+{
+"start_ref": "05016018",
+"start_ref_usfm": "DEU 16:18",
+"end_ref": "05017007",
+"end_ref_usfm": "DEU 17:7"
 },
 {
 "start_ref": "07005001",
@@ -2264,24 +2300,6 @@
 "start_ref_usfm": "JAS 1:19",
 "end_ref": "59001027",
 "end_ref_usfm": "JAS 1:27"
-},
-{
-"start_ref": "59002014",
-"start_ref_usfm": "JAS 2:14",
-"end_ref": "59002026",
-"end_ref_usfm": "JAS 2:26"
-},
-{
-"start_ref": "59003013",
-"start_ref_usfm": "JAS 3:13",
-"end_ref": "59003018",
-"end_ref_usfm": "JAS 3:18"
-},
-{
-"start_ref": "59005001",
-"start_ref_usfm": "JAS 5:1",
-"end_ref": "59005006",
-"end_ref_usfm": "JAS 5:6"
 }
 ],
 "resource": [],
@@ -2365,6 +2383,18 @@
 "start_ref_usfm": "NUM 22:22",
 "end_ref": "04022040",
 "end_ref_usfm": "NUM 22:40"
+},
+{
+"start_ref": "05006010",
+"start_ref_usfm": "DEU 6:10",
+"end_ref": "05006019",
+"end_ref_usfm": "DEU 6:19"
+},
+{
+"start_ref": "05020001",
+"start_ref_usfm": "DEU 20:1",
+"end_ref": "05020009",
+"end_ref_usfm": "DEU 20:9"
 },
 {
 "start_ref": "05028025",
@@ -2589,7 +2619,7 @@
 {
 "id": "flora:Vine",
 "type": "flora",
-"confidence": 0.6142,
+"confidence": 0.6131,
 "match_method": "scored",
 "preferred_label": "pokok anggur"
 }
@@ -3246,6 +3276,12 @@
 "end_ref_usfm": "DEU 1:46"
 },
 {
+"start_ref": "05004025",
+"start_ref_usfm": "DEU 4:25",
+"end_ref": "05004031",
+"end_ref_usfm": "DEU 4:31"
+},
+{
 "start_ref": "05009018",
 "start_ref_usfm": "DEU 9:18",
 "end_ref": "05009029",
@@ -3262,6 +3298,24 @@
 "start_ref_usfm": "DEU 13:6",
 "end_ref": "05013011",
 "end_ref_usfm": "DEU 13:11"
+},
+{
+"start_ref": "05016018",
+"start_ref_usfm": "DEU 16:18",
+"end_ref": "05017007",
+"end_ref_usfm": "DEU 17:7"
+},
+{
+"start_ref": "05017008",
+"start_ref_usfm": "DEU 17:8",
+"end_ref": "05017013",
+"end_ref_usfm": "DEU 17:13"
+},
+{
+"start_ref": "05019014",
+"start_ref_usfm": "DEU 19:14",
+"end_ref": "05019021",
+"end_ref_usfm": "DEU 19:21"
 },
 {
 "start_ref": "05021010",
@@ -3748,30 +3802,6 @@
 "start_ref_usfm": "JON 3:1",
 "end_ref": "32003010",
 "end_ref_usfm": "JON 3:10"
-},
-{
-"start_ref": "40006009",
-"start_ref_usfm": "MAT 6:9",
-"end_ref": "40006018",
-"end_ref_usfm": "MAT 6:18"
-},
-{
-"start_ref": "40007001",
-"start_ref_usfm": "MAT 7:1",
-"end_ref": "40007012",
-"end_ref_usfm": "MAT 7:12"
-},
-{
-"start_ref": "40012033",
-"start_ref_usfm": "MAT 12:33",
-"end_ref": "40012037",
-"end_ref_usfm": "MAT 12:37"
-},
-{
-"start_ref": "40024045",
-"start_ref_usfm": "MAT 24:45",
-"end_ref": "40024051",
-"end_ref_usfm": "MAT 24:51"
 }
 ],
 "resource": [
@@ -3798,6 +3828,12 @@
 "content": "<p><b>Kekuatan</b> merujuk pada kemampuan seseorang untuk melakukan sesuatu, atau kekuatan jasmani mereka. Kata-kata &quot;<b>hati</b>, <b>jiwa</b>, <b>pikiran</b>, dan <b>kekuatan</b>&quot; semua berfungsi bersama untuk menggambarkan seluruh kepribadian dan kemampuan seseorang.</p>",
 "associations": {
 "passage": [
+{
+"start_ref": "05006001",
+"start_ref_usfm": "DEU 6:1",
+"end_ref": "05006009",
+"end_ref_usfm": "DEU 6:9"
+},
 {
 "start_ref": "05008011",
 "start_ref_usfm": "DEU 8:11",
@@ -5638,6 +5674,30 @@
 "end_ref_usfm": "NUM 24:13"
 },
 {
+"start_ref": "05003001",
+"start_ref_usfm": "DEU 3:1",
+"end_ref": "05003011",
+"end_ref_usfm": "DEU 3:11"
+},
+{
+"start_ref": "05003012",
+"start_ref_usfm": "DEU 3:12",
+"end_ref": "05003017",
+"end_ref_usfm": "DEU 3:17"
+},
+{
+"start_ref": "05003018",
+"start_ref_usfm": "DEU 3:18",
+"end_ref": "05003022",
+"end_ref_usfm": "DEU 3:22"
+},
+{
+"start_ref": "05017014",
+"start_ref_usfm": "DEU 17:14",
+"end_ref": "05017020",
+"end_ref_usfm": "DEU 17:20"
+},
+{
 "start_ref": "05028025",
 "start_ref_usfm": "DEU 28:25",
 "end_ref": "05028037",
@@ -6206,30 +6266,6 @@
 "start_ref_usfm": "MAT 13:24",
 "end_ref": "40013035",
 "end_ref_usfm": "MAT 13:35"
-},
-{
-"start_ref": "41003020",
-"start_ref_usfm": "MRK 3:20",
-"end_ref": "41003035",
-"end_ref_usfm": "MRK 3:35"
-},
-{
-"start_ref": "41013001",
-"start_ref_usfm": "MRK 13:1",
-"end_ref": "41013008",
-"end_ref_usfm": "MRK 13:8"
-},
-{
-"start_ref": "42011014",
-"start_ref_usfm": "LUK 11:14",
-"end_ref": "42011032",
-"end_ref_usfm": "LUK 11:32"
-},
-{
-"start_ref": "42021005",
-"start_ref_usfm": "LUK 21:5",
-"end_ref": "42021011",
-"end_ref_usfm": "LUK 21:11"
 }
 ],
 "resource": [
@@ -7331,10 +7367,40 @@
 "end_ref_usfm": "NUM 18:7"
 },
 {
+"start_ref": "05004041",
+"start_ref_usfm": "DEU 4:41",
+"end_ref": "05004049",
+"end_ref_usfm": "DEU 4:49"
+},
+{
 "start_ref": "05005012",
 "start_ref_usfm": "DEU 5:12",
 "end_ref": "05005021",
 "end_ref_usfm": "DEU 5:21"
+},
+{
+"start_ref": "05006010",
+"start_ref_usfm": "DEU 6:10",
+"end_ref": "05006019",
+"end_ref_usfm": "DEU 6:19"
+},
+{
+"start_ref": "05006020",
+"start_ref_usfm": "DEU 6:20",
+"end_ref": "05006025",
+"end_ref_usfm": "DEU 6:25"
+},
+{
+"start_ref": "05016018",
+"start_ref_usfm": "DEU 16:18",
+"end_ref": "05017007",
+"end_ref_usfm": "DEU 17:7"
+},
+{
+"start_ref": "05019014",
+"start_ref_usfm": "DEU 19:14",
+"end_ref": "05019021",
+"end_ref_usfm": "DEU 19:21"
 },
 {
 "start_ref": "06004015",
@@ -7570,7 +7636,7 @@
 {
 "id": "keyterm:Witness.2",
 "type": "keyterm",
-"confidence": 0.5677,
+"confidence": 0.5665,
 "match_method": "scored",
 "preferred_label": "kesaksian"
 }
@@ -8201,6 +8267,12 @@
 "end_ref_usfm": "NUM 32:42"
 },
 {
+"start_ref": "05001001",
+"start_ref_usfm": "DEU 1:1",
+"end_ref": "05001008",
+"end_ref_usfm": "DEU 1:8"
+},
+{
 "start_ref": "05001034",
 "start_ref_usfm": "DEU 1:34",
 "end_ref": "05001046",
@@ -8219,16 +8291,52 @@
 "end_ref_usfm": "DEU 2:25"
 },
 {
+"start_ref": "05002026",
+"start_ref_usfm": "DEU 2:26",
+"end_ref": "05002037",
+"end_ref_usfm": "DEU 2:37"
+},
+{
+"start_ref": "05003012",
+"start_ref_usfm": "DEU 3:12",
+"end_ref": "05003017",
+"end_ref_usfm": "DEU 3:17"
+},
+{
+"start_ref": "05004032",
+"start_ref_usfm": "DEU 4:32",
+"end_ref": "05004040",
+"end_ref_usfm": "DEU 4:40"
+},
+{
 "start_ref": "05005028",
 "start_ref_usfm": "DEU 5:28",
 "end_ref": "05005033",
 "end_ref_usfm": "DEU 5:33"
 },
 {
+"start_ref": "05006001",
+"start_ref_usfm": "DEU 6:1",
+"end_ref": "05006009",
+"end_ref_usfm": "DEU 6:9"
+},
+{
 "start_ref": "05009001",
 "start_ref_usfm": "DEU 9:1",
 "end_ref": "05009006",
 "end_ref_usfm": "DEU 9:6"
+},
+{
+"start_ref": "05011001",
+"start_ref_usfm": "DEU 11:1",
+"end_ref": "05011012",
+"end_ref_usfm": "DEU 11:12"
+},
+{
+"start_ref": "05017014",
+"start_ref_usfm": "DEU 17:14",
+"end_ref": "05017020",
+"end_ref_usfm": "DEU 17:20"
 },
 {
 "start_ref": "05028038",
@@ -8553,48 +8661,6 @@
 "start_ref_usfm": "1CH 12:16",
 "end_ref": "13012018",
 "end_ref_usfm": "1CH 12:18"
-},
-{
-"start_ref": "13015001",
-"start_ref_usfm": "1CH 15:1",
-"end_ref": "13015024",
-"end_ref_usfm": "1CH 15:24"
-},
-{
-"start_ref": "13016008",
-"start_ref_usfm": "1CH 16:8",
-"end_ref": "13016013",
-"end_ref_usfm": "1CH 16:13"
-},
-{
-"start_ref": "13017001",
-"start_ref_usfm": "1CH 17:1",
-"end_ref": "13017015",
-"end_ref_usfm": "1CH 17:15"
-},
-{
-"start_ref": "13020004",
-"start_ref_usfm": "1CH 20:4",
-"end_ref": "13020008",
-"end_ref_usfm": "1CH 20:8"
-},
-{
-"start_ref": "13023012",
-"start_ref_usfm": "1CH 23:12",
-"end_ref": "13023020",
-"end_ref_usfm": "1CH 23:20"
-},
-{
-"start_ref": "13023021",
-"start_ref_usfm": "1CH 23:21",
-"end_ref": "13023032",
-"end_ref_usfm": "1CH 23:32"
-},
-{
-"start_ref": "13024001",
-"start_ref_usfm": "1CH 24:1",
-"end_ref": "13024019",
-"end_ref_usfm": "1CH 24:19"
 }
 ],
 "resource": [],
@@ -9328,6 +9394,12 @@
 "end_ref_usfm": "DEU 16:8"
 },
 {
+"start_ref": "05016018",
+"start_ref_usfm": "DEU 16:18",
+"end_ref": "05017007",
+"end_ref_usfm": "DEU 17:7"
+},
+{
 "start_ref": "05018001",
 "start_ref_usfm": "DEU 18:1",
 "end_ref": "05018008",
@@ -9602,12 +9674,6 @@
 "start_ref_usfm": "2CH 7:11",
 "end_ref": "14007022",
 "end_ref_usfm": "2CH 7:22"
-},
-{
-"start_ref": "14011013",
-"start_ref_usfm": "2CH 11:13",
-"end_ref": "14011017",
-"end_ref_usfm": "2CH 11:17"
 }
 ],
 "resource": [
@@ -9742,7 +9808,7 @@
 {
 "id": "keyterm:Slaughtering",
 "type": "keyterm",
-"confidence": 0.575,
+"confidence": 0.5748,
 "match_method": "scored",
 "preferred_label": "penyembelihan kurban"
 }
@@ -12313,6 +12379,12 @@
 "start_ref_usfm": "NUM 23:27",
 "end_ref": "04024013",
 "end_ref_usfm": "NUM 24:13"
+},
+{
+"start_ref": "05011022",
+"start_ref_usfm": "DEU 11:22",
+"end_ref": "05011032",
+"end_ref_usfm": "DEU 11:32"
 },
 {
 "start_ref": "05028015",

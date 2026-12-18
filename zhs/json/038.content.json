@@ -355,6 +355,12 @@
 "end_ref_usfm": "NUM 34:15"
 },
 {
+"start_ref": "05001001",
+"start_ref_usfm": "DEU 1:1",
+"end_ref": "05001008",
+"end_ref_usfm": "DEU 1:8"
+},
+{
 "start_ref": "05001019",
 "start_ref_usfm": "DEU 1:19",
 "end_ref": "05001033",
@@ -379,6 +385,12 @@
 "end_ref_usfm": "DEU 2:37"
 },
 {
+"start_ref": "05004041",
+"start_ref_usfm": "DEU 4:41",
+"end_ref": "05004049",
+"end_ref_usfm": "DEU 4:49"
+},
+{
 "start_ref": "05008001",
 "start_ref_usfm": "DEU 8:1",
 "end_ref": "05008010",
@@ -401,6 +413,12 @@
 "start_ref_usfm": "DEU 9:18",
 "end_ref": "05009029",
 "end_ref_usfm": "DEU 9:29"
+},
+{
+"start_ref": "05011001",
+"start_ref_usfm": "DEU 11:1",
+"end_ref": "05011012",
+"end_ref_usfm": "DEU 11:12"
 },
 {
 "start_ref": "05029001",
@@ -683,24 +701,6 @@
 "start_ref_usfm": "NEH 9:16",
 "end_ref": "16009025",
 "end_ref_usfm": "NEH 9:25"
-},
-{
-"start_ref": "23027007",
-"start_ref_usfm": "ISA 27:7",
-"end_ref": "23027013",
-"end_ref_usfm": "ISA 27:13"
-},
-{
-"start_ref": "23041017",
-"start_ref_usfm": "ISA 41:17",
-"end_ref": "23041020",
-"end_ref_usfm": "ISA 41:20"
-},
-{
-"start_ref": "40003001",
-"start_ref_usfm": "MAT 3:1",
-"end_ref": "40003017",
-"end_ref_usfm": "MAT 3:17"
 }
 ],
 "resource": [],
@@ -708,7 +708,7 @@
 {
 "id": "place:Arabah",
 "type": "place",
-"confidence": 0.6022,
+"confidence": 0.6032,
 "match_method": "scored",
 "preferred_label": "亚拉巴"
 }
