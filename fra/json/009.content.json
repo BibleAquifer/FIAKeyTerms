@@ -66,6 +66,18 @@
 "end_ref_usfm": "NUM 33:56"
 },
 {
+"start_ref": "05004015",
+"start_ref_usfm": "DEU 4:15",
+"end_ref": "05004024",
+"end_ref_usfm": "DEU 4:24"
+},
+{
+"start_ref": "05004025",
+"start_ref_usfm": "DEU 4:25",
+"end_ref": "05004031",
+"end_ref_usfm": "DEU 4:31"
+},
+{
 "start_ref": "05005006",
 "start_ref_usfm": "DEU 5:6",
 "end_ref": "05005011",
@@ -76,6 +88,12 @@
 "start_ref_usfm": "DEU 7:1",
 "end_ref": "05007011",
 "end_ref_usfm": "DEU 7:11"
+},
+{
+"start_ref": "05007017",
+"start_ref_usfm": "DEU 7:17",
+"end_ref": "05007026",
+"end_ref_usfm": "DEU 7:26"
 },
 {
 "start_ref": "05009007",
@@ -452,7 +470,7 @@
 {
 "id": "deity:Teraphim",
 "type": "deity",
-"confidence": 0.6063,
+"confidence": 0.6061,
 "match_method": "scored",
 "preferred_label": "théraphim"
 }
@@ -1152,6 +1170,12 @@
 "end_ref_usfm": "NUM 32:32"
 },
 {
+"start_ref": "05006001",
+"start_ref_usfm": "DEU 6:1",
+"end_ref": "05006009",
+"end_ref_usfm": "DEU 6:9"
+},
+{
 "start_ref": "05009001",
 "start_ref_usfm": "DEU 9:1",
 "end_ref": "05009006",
@@ -1330,12 +1354,6 @@
 "start_ref_usfm": "JDG 9:22",
 "end_ref": "07009029",
 "end_ref_usfm": "JDG 9:29"
-},
-{
-"start_ref": "07009050",
-"start_ref_usfm": "JDG 9:50",
-"end_ref": "07009057",
-"end_ref_usfm": "JDG 9:57"
 }
 ],
 "resource": [],
@@ -1343,7 +1361,7 @@
 {
 "id": "person:Israel",
 "type": "person",
-"confidence": 0.696,
+"confidence": 0.6963,
 "match_method": "scored",
 "preferred_label": "Israël"
 },

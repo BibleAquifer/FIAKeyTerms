@@ -709,10 +709,28 @@
 "end_ref_usfm": "LEV 25:46"
 },
 {
+"start_ref": "05004009",
+"start_ref_usfm": "DEU 4:9",
+"end_ref": "05004014",
+"end_ref_usfm": "DEU 4:14"
+},
+{
 "start_ref": "05005028",
 "start_ref_usfm": "DEU 5:28",
 "end_ref": "05005033",
 "end_ref_usfm": "DEU 5:33"
+},
+{
+"start_ref": "05006001",
+"start_ref_usfm": "DEU 6:1",
+"end_ref": "05006009",
+"end_ref_usfm": "DEU 6:9"
+},
+{
+"start_ref": "05006020",
+"start_ref_usfm": "DEU 6:20",
+"end_ref": "05006025",
+"end_ref_usfm": "DEU 6:25"
 },
 {
 "start_ref": "05008001",
@@ -743,6 +761,12 @@
 "start_ref_usfm": "DEU 14:22",
 "end_ref": "05014029",
 "end_ref_usfm": "DEU 14:29"
+},
+{
+"start_ref": "05017014",
+"start_ref_usfm": "DEU 17:14",
+"end_ref": "05017020",
+"end_ref_usfm": "DEU 17:20"
 },
 {
 "start_ref": "06004015",
@@ -1747,10 +1771,40 @@
 "end_ref_usfm": "NUM 18:7"
 },
 {
+"start_ref": "05004041",
+"start_ref_usfm": "DEU 4:41",
+"end_ref": "05004049",
+"end_ref_usfm": "DEU 4:49"
+},
+{
 "start_ref": "05005012",
 "start_ref_usfm": "DEU 5:12",
 "end_ref": "05005021",
 "end_ref_usfm": "DEU 5:21"
+},
+{
+"start_ref": "05006010",
+"start_ref_usfm": "DEU 6:10",
+"end_ref": "05006019",
+"end_ref_usfm": "DEU 6:19"
+},
+{
+"start_ref": "05006020",
+"start_ref_usfm": "DEU 6:20",
+"end_ref": "05006025",
+"end_ref_usfm": "DEU 6:25"
+},
+{
+"start_ref": "05016018",
+"start_ref_usfm": "DEU 16:18",
+"end_ref": "05017007",
+"end_ref_usfm": "DEU 17:7"
+},
+{
+"start_ref": "05019014",
+"start_ref_usfm": "DEU 19:14",
+"end_ref": "05019021",
+"end_ref_usfm": "DEU 19:21"
 },
 {
 "start_ref": "06004015",
@@ -1986,7 +2040,7 @@
 {
 "id": "keyterm:Witness.2",
 "type": "keyterm",
-"confidence": 0.5677,
+"confidence": 0.5665,
 "match_method": "scored",
 "preferred_label": "testemunho"
 }

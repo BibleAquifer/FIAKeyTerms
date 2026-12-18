@@ -78,6 +78,18 @@
 "end_ref_usfm": "NUM 22:40"
 },
 {
+"start_ref": "05006010",
+"start_ref_usfm": "DEU 6:10",
+"end_ref": "05006019",
+"end_ref_usfm": "DEU 6:19"
+},
+{
+"start_ref": "05020001",
+"start_ref_usfm": "DEU 20:1",
+"end_ref": "05020009",
+"end_ref_usfm": "DEU 20:9"
+},
+{
 "start_ref": "05028025",
 "start_ref_usfm": "DEU 28:25",
 "end_ref": "05028037",
@@ -265,7 +277,7 @@
 {
 "id": "flora:Vine",
 "type": "flora",
-"confidence": 0.6142,
+"confidence": 0.6131,
 "match_method": "scored",
 "preferred_label": "Vine"
 }
@@ -349,6 +361,18 @@
 "start_ref_usfm": "NUM 22:22",
 "end_ref": "04022040",
 "end_ref_usfm": "NUM 22:40"
+},
+{
+"start_ref": "05006010",
+"start_ref_usfm": "DEU 6:10",
+"end_ref": "05006019",
+"end_ref_usfm": "DEU 6:19"
+},
+{
+"start_ref": "05020001",
+"start_ref_usfm": "DEU 20:1",
+"end_ref": "05020009",
+"end_ref_usfm": "DEU 20:9"
 },
 {
 "start_ref": "05028025",

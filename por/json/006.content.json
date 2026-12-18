@@ -90,6 +90,18 @@
 "end_ref_usfm": "NUM 25:18"
 },
 {
+"start_ref": "05006020",
+"start_ref_usfm": "DEU 6:20",
+"end_ref": "05006025",
+"end_ref_usfm": "DEU 6:25"
+},
+{
+"start_ref": "05011001",
+"start_ref_usfm": "DEU 11:1",
+"end_ref": "05011012",
+"end_ref_usfm": "DEU 11:12"
+},
+{
 "start_ref": "05012001",
 "start_ref_usfm": "DEU 12:1",
 "end_ref": "05012014",
@@ -598,18 +610,6 @@
 "start_ref_usfm": "NEH 12:12",
 "end_ref": "16012021",
 "end_ref_usfm": "NEH 12:21"
-},
-{
-"start_ref": "16012022",
-"start_ref_usfm": "NEH 12:22",
-"end_ref": "16012026",
-"end_ref_usfm": "NEH 12:26"
-},
-{
-"start_ref": "17001010",
-"start_ref_usfm": "EST 1:10",
-"end_ref": "17001022",
-"end_ref_usfm": "EST 1:22"
 }
 ],
 "resource": [],
@@ -869,6 +869,18 @@
 "end_ref_usfm": "EXO 18:12"
 },
 {
+"start_ref": "05006020",
+"start_ref_usfm": "DEU 6:20",
+"end_ref": "05006025",
+"end_ref_usfm": "DEU 6:25"
+},
+{
+"start_ref": "05007017",
+"start_ref_usfm": "DEU 7:17",
+"end_ref": "05007026",
+"end_ref_usfm": "DEU 7:26"
+},
+{
 "start_ref": "05029001",
 "start_ref_usfm": "DEU 29:1",
 "end_ref": "05029008",
@@ -984,14 +996,14 @@
 {
 "id": "person:Pharaoh.6",
 "type": "person",
-"confidence": 0.5887,
+"confidence": 0.5891,
 "match_method": "scored",
 "preferred_label": "Faraó"
 },
 {
 "id": "person:Pharaoh.4",
 "type": "person",
-"confidence": 0.5672,
+"confidence": 0.5666,
 "match_method": "scored",
 "preferred_label": "Faraó"
 }
@@ -2028,18 +2040,18 @@
 "resource": [],
 "acai": [
 {
-"id": "place:Phoenicia",
-"type": "place",
-"confidence": 0.6571,
-"match_method": "scored",
-"preferred_label": "Fenícia"
-},
-{
 "id": "group:Phoenicia",
 "type": "group",
 "confidence": 0.6571,
 "match_method": "scored",
 "preferred_label": "siro-fenícios"
+},
+{
+"id": "place:Phoenicia",
+"type": "place",
+"confidence": 0.6571,
+"match_method": "scored",
+"preferred_label": "Fenícia"
 }
 ]
 }
@@ -2641,6 +2653,12 @@
 "end_ref_usfm": "LEV 9:7"
 },
 {
+"start_ref": "05006020",
+"start_ref_usfm": "DEU 6:20",
+"end_ref": "05006025",
+"end_ref_usfm": "DEU 6:25"
+},
+{
 "start_ref": "05008001",
 "start_ref_usfm": "DEU 8:1",
 "end_ref": "05008010",
@@ -3065,12 +3083,6 @@
 "start_ref_usfm": "NEH 3:1",
 "end_ref": "16003005",
 "end_ref_usfm": "NEH 3:5"
-},
-{
-"start_ref": "16003006",
-"start_ref_usfm": "NEH 3:6",
-"end_ref": "16003015",
-"end_ref_usfm": "NEH 3:15"
 }
 ],
 "resource": [],
@@ -3848,6 +3860,12 @@
 "content": "<p id=\"t5eutIA12s8uZbwhEE4u\"><b id=\"11b2oNcrm5HhOfbWecCH\">Força</b> se refere à capacidade de alguém de realizar algo, ou sua força física. As palavras “<a id=\"I83GgMhiZiXSFDP7SA7d\" href=\"#t150\">coração</a>, <a id=\"O4n0Ee2woIjzAhksWuf2\" href=\"#t131\">alma</a>, <a id=\"keon5Ojxvlk4BhnswOfO\" href=\"#t151\">mente</a> e <a id=\"Ia5X5uX5pJIbhj1J9CP3\" href=\"#t152\">força</a>” todas funcionam juntas para descrever toda a personalidade e habilidades de uma pessoa.</p>",
 "associations": {
 "passage": [
+{
+"start_ref": "05006001",
+"start_ref_usfm": "DEU 6:1",
+"end_ref": "05006009",
+"end_ref_usfm": "DEU 6:9"
+},
 {
 "start_ref": "05008011",
 "start_ref_usfm": "DEU 8:11",

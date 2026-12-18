@@ -1143,6 +1143,12 @@
 "end_ref_usfm": "DEU 16:8"
 },
 {
+"start_ref": "05016018",
+"start_ref_usfm": "DEU 16:18",
+"end_ref": "05017007",
+"end_ref_usfm": "DEU 17:7"
+},
+{
 "start_ref": "05018001",
 "start_ref_usfm": "DEU 18:1",
 "end_ref": "05018008",
@@ -1417,12 +1423,6 @@
 "start_ref_usfm": "2CH 7:11",
 "end_ref": "14007022",
 "end_ref_usfm": "2CH 7:22"
-},
-{
-"start_ref": "14011013",
-"start_ref_usfm": "2CH 11:13",
-"end_ref": "14011017",
-"end_ref_usfm": "2CH 11:17"
 }
 ],
 "resource": [
@@ -1438,7 +1438,7 @@
 {
 "id": "keyterm:Slaughtering",
 "type": "keyterm",
-"confidence": 0.575,
+"confidence": 0.5748,
 "match_method": "scored",
 "preferred_label": "Slaughtering"
 }
@@ -1776,6 +1776,12 @@
 "end_ref_usfm": "DEU 16:8"
 },
 {
+"start_ref": "05016018",
+"start_ref_usfm": "DEU 16:18",
+"end_ref": "05017007",
+"end_ref_usfm": "DEU 17:7"
+},
+{
 "start_ref": "05018001",
 "start_ref_usfm": "DEU 18:1",
 "end_ref": "05018008",
@@ -2050,12 +2056,6 @@
 "start_ref_usfm": "2CH 7:11",
 "end_ref": "14007022",
 "end_ref_usfm": "2CH 7:22"
-},
-{
-"start_ref": "14011013",
-"start_ref_usfm": "2CH 11:13",
-"end_ref": "14011017",
-"end_ref_usfm": "2CH 11:17"
 }
 ],
 "resource": [
@@ -7052,6 +7052,12 @@
 "associations": {
 "passage": [
 {
+"start_ref": "05017014",
+"start_ref_usfm": "DEU 17:14",
+"end_ref": "05017020",
+"end_ref_usfm": "DEU 17:20"
+},
+{
 "start_ref": "11011026",
 "start_ref_usfm": "1KI 11:26",
 "end_ref": "11011043",
@@ -7480,6 +7486,12 @@
 "content": "<h3>Audio Content</h3>\n<p><a href='https://s3.amazonaws.com/cbbt-er.public/terms/audio/eng/t315/v1/vbr4.mp3'>mp3 file</a> (1.8 MB)</p>",
 "associations": {
 "passage": [
+{
+"start_ref": "05017014",
+"start_ref_usfm": "DEU 17:14",
+"end_ref": "05017020",
+"end_ref_usfm": "DEU 17:20"
+},
 {
 "start_ref": "11011026",
 "start_ref_usfm": "1KI 11:26",
@@ -11313,6 +11325,30 @@
 "end_ref_usfm": "NUM 14:25"
 },
 {
+"start_ref": "05004032",
+"start_ref_usfm": "DEU 4:32",
+"end_ref": "05004040",
+"end_ref_usfm": "DEU 4:40"
+},
+{
+"start_ref": "05006020",
+"start_ref_usfm": "DEU 6:20",
+"end_ref": "05006025",
+"end_ref_usfm": "DEU 6:25"
+},
+{
+"start_ref": "05007017",
+"start_ref_usfm": "DEU 7:17",
+"end_ref": "05007026",
+"end_ref_usfm": "DEU 7:26"
+},
+{
+"start_ref": "05011001",
+"start_ref_usfm": "DEU 11:1",
+"end_ref": "05011012",
+"end_ref_usfm": "DEU 11:12"
+},
+{
 "start_ref": "05012029",
 "start_ref_usfm": "DEU 12:29",
 "end_ref": "05013005",
@@ -11708,6 +11744,30 @@
 "start_ref_usfm": "NUM 14:11",
 "end_ref": "04014025",
 "end_ref_usfm": "NUM 14:25"
+},
+{
+"start_ref": "05004032",
+"start_ref_usfm": "DEU 4:32",
+"end_ref": "05004040",
+"end_ref_usfm": "DEU 4:40"
+},
+{
+"start_ref": "05006020",
+"start_ref_usfm": "DEU 6:20",
+"end_ref": "05006025",
+"end_ref_usfm": "DEU 6:25"
+},
+{
+"start_ref": "05007017",
+"start_ref_usfm": "DEU 7:17",
+"end_ref": "05007026",
+"end_ref_usfm": "DEU 7:26"
+},
+{
+"start_ref": "05011001",
+"start_ref_usfm": "DEU 11:1",
+"end_ref": "05011012",
+"end_ref_usfm": "DEU 11:12"
 },
 {
 "start_ref": "05012029",
@@ -12412,6 +12472,12 @@
 "end_ref_usfm": "DEU 9:29"
 },
 {
+"start_ref": "05015001",
+"start_ref_usfm": "DEU 15:1",
+"end_ref": "05015011",
+"end_ref_usfm": "DEU 15:11"
+},
+{
 "start_ref": "05022022",
 "start_ref_usfm": "DEU 22:22",
 "end_ref": "05022030",
@@ -12632,12 +12698,6 @@
 "start_ref_usfm": "1KI 22:41",
 "end_ref": "11022053",
 "end_ref_usfm": "1KI 22:53"
-},
-{
-"start_ref": "12003001",
-"start_ref_usfm": "2KI 3:1",
-"end_ref": "12003009",
-"end_ref_usfm": "2KI 3:9"
 }
 ],
 "resource": [
@@ -13037,6 +13097,12 @@
 "end_ref_usfm": "DEU 9:29"
 },
 {
+"start_ref": "05015001",
+"start_ref_usfm": "DEU 15:1",
+"end_ref": "05015011",
+"end_ref_usfm": "DEU 15:11"
+},
+{
 "start_ref": "05022022",
 "start_ref_usfm": "DEU 22:22",
 "end_ref": "05022030",
@@ -13257,12 +13323,6 @@
 "start_ref_usfm": "1KI 22:41",
 "end_ref": "11022053",
 "end_ref_usfm": "1KI 22:53"
-},
-{
-"start_ref": "12003001",
-"start_ref_usfm": "2KI 3:1",
-"end_ref": "12003009",
-"end_ref_usfm": "2KI 3:9"
 }
 ],
 "resource": [
@@ -13433,6 +13493,18 @@
 "end_ref_usfm": "DEU 5:21"
 },
 {
+"start_ref": "05006010",
+"start_ref_usfm": "DEU 6:10",
+"end_ref": "05006019",
+"end_ref_usfm": "DEU 6:19"
+},
+{
+"start_ref": "05006020",
+"start_ref_usfm": "DEU 6:20",
+"end_ref": "05006025",
+"end_ref_usfm": "DEU 6:25"
+},
+{
 "start_ref": "05007001",
 "start_ref_usfm": "DEU 7:1",
 "end_ref": "05007011",
@@ -13467,6 +13539,12 @@
 "start_ref_usfm": "DEU 13:6",
 "end_ref": "05013011",
 "end_ref_usfm": "DEU 13:11"
+},
+{
+"start_ref": "05015012",
+"start_ref_usfm": "DEU 15:12",
+"end_ref": "05015018",
+"end_ref_usfm": "DEU 15:18"
 },
 {
 "start_ref": "05016009",
@@ -13890,6 +13968,18 @@
 "end_ref_usfm": "DEU 5:21"
 },
 {
+"start_ref": "05006010",
+"start_ref_usfm": "DEU 6:10",
+"end_ref": "05006019",
+"end_ref_usfm": "DEU 6:19"
+},
+{
+"start_ref": "05006020",
+"start_ref_usfm": "DEU 6:20",
+"end_ref": "05006025",
+"end_ref_usfm": "DEU 6:25"
+},
+{
 "start_ref": "05007001",
 "start_ref_usfm": "DEU 7:1",
 "end_ref": "05007011",
@@ -13924,6 +14014,12 @@
 "start_ref_usfm": "DEU 13:6",
 "end_ref": "05013011",
 "end_ref_usfm": "DEU 13:11"
+},
+{
+"start_ref": "05015012",
+"start_ref_usfm": "DEU 15:12",
+"end_ref": "05015018",
+"end_ref_usfm": "DEU 15:18"
 },
 {
 "start_ref": "05016009",
@@ -14503,6 +14599,12 @@
 "end_ref_usfm": "LEV 9:7"
 },
 {
+"start_ref": "05006020",
+"start_ref_usfm": "DEU 6:20",
+"end_ref": "05006025",
+"end_ref_usfm": "DEU 6:25"
+},
+{
 "start_ref": "05008001",
 "start_ref_usfm": "DEU 8:1",
 "end_ref": "05008010",
@@ -14927,12 +15029,6 @@
 "start_ref_usfm": "NEH 3:1",
 "end_ref": "16003005",
 "end_ref_usfm": "NEH 3:5"
-},
-{
-"start_ref": "16003006",
-"start_ref_usfm": "NEH 3:6",
-"end_ref": "16003015",
-"end_ref_usfm": "NEH 3:15"
 }
 ],
 "resource": [
@@ -15128,6 +15224,12 @@
 "end_ref_usfm": "LEV 9:7"
 },
 {
+"start_ref": "05006020",
+"start_ref_usfm": "DEU 6:20",
+"end_ref": "05006025",
+"end_ref_usfm": "DEU 6:25"
+},
+{
 "start_ref": "05008001",
 "start_ref_usfm": "DEU 8:1",
 "end_ref": "05008010",
@@ -15552,12 +15654,6 @@
 "start_ref_usfm": "NEH 3:1",
 "end_ref": "16003005",
 "end_ref_usfm": "NEH 3:5"
-},
-{
-"start_ref": "16003006",
-"start_ref_usfm": "NEH 3:6",
-"end_ref": "16003015",
-"end_ref_usfm": "NEH 3:15"
 }
 ],
 "resource": [
@@ -17153,10 +17249,34 @@
 "end_ref_usfm": "LEV 26:20"
 },
 {
+"start_ref": "05004009",
+"start_ref_usfm": "DEU 4:9",
+"end_ref": "05004014",
+"end_ref_usfm": "DEU 4:14"
+},
+{
+"start_ref": "05004025",
+"start_ref_usfm": "DEU 4:25",
+"end_ref": "05004031",
+"end_ref_usfm": "DEU 4:31"
+},
+{
+"start_ref": "05006001",
+"start_ref_usfm": "DEU 6:1",
+"end_ref": "05006009",
+"end_ref_usfm": "DEU 6:9"
+},
+{
 "start_ref": "05010012",
 "start_ref_usfm": "DEU 10:12",
 "end_ref": "05010022",
 "end_ref_usfm": "DEU 10:22"
+},
+{
+"start_ref": "05011013",
+"start_ref_usfm": "DEU 11:13",
+"end_ref": "05011021",
+"end_ref_usfm": "DEU 11:21"
 },
 {
 "start_ref": "05012029",
@@ -17400,10 +17520,34 @@
 "end_ref_usfm": "LEV 26:20"
 },
 {
+"start_ref": "05004009",
+"start_ref_usfm": "DEU 4:9",
+"end_ref": "05004014",
+"end_ref_usfm": "DEU 4:14"
+},
+{
+"start_ref": "05004025",
+"start_ref_usfm": "DEU 4:25",
+"end_ref": "05004031",
+"end_ref_usfm": "DEU 4:31"
+},
+{
+"start_ref": "05006001",
+"start_ref_usfm": "DEU 6:1",
+"end_ref": "05006009",
+"end_ref_usfm": "DEU 6:9"
+},
+{
 "start_ref": "05010012",
 "start_ref_usfm": "DEU 10:12",
 "end_ref": "05010022",
 "end_ref_usfm": "DEU 10:22"
+},
+{
+"start_ref": "05011013",
+"start_ref_usfm": "DEU 11:13",
+"end_ref": "05011021",
+"end_ref_usfm": "DEU 11:21"
 },
 {
 "start_ref": "05012029",
@@ -18895,6 +19039,30 @@
 "end_ref_usfm": "NUM 35:29"
 },
 {
+"start_ref": "05004001",
+"start_ref_usfm": "DEU 4:1",
+"end_ref": "05004008",
+"end_ref_usfm": "DEU 4:8"
+},
+{
+"start_ref": "05004009",
+"start_ref_usfm": "DEU 4:9",
+"end_ref": "05004014",
+"end_ref_usfm": "DEU 4:14"
+},
+{
+"start_ref": "05004032",
+"start_ref_usfm": "DEU 4:32",
+"end_ref": "05004040",
+"end_ref_usfm": "DEU 4:40"
+},
+{
+"start_ref": "05004041",
+"start_ref_usfm": "DEU 4:41",
+"end_ref": "05004049",
+"end_ref_usfm": "DEU 4:49"
+},
+{
 "start_ref": "05005001",
 "start_ref_usfm": "DEU 5:1",
 "end_ref": "05005005",
@@ -18905,6 +19073,24 @@
 "start_ref_usfm": "DEU 5:28",
 "end_ref": "05005033",
 "end_ref_usfm": "DEU 5:33"
+},
+{
+"start_ref": "05006001",
+"start_ref_usfm": "DEU 6:1",
+"end_ref": "05006009",
+"end_ref_usfm": "DEU 6:9"
+},
+{
+"start_ref": "05006010",
+"start_ref_usfm": "DEU 6:10",
+"end_ref": "05006019",
+"end_ref_usfm": "DEU 6:19"
+},
+{
+"start_ref": "05006020",
+"start_ref_usfm": "DEU 6:20",
+"end_ref": "05006025",
+"end_ref_usfm": "DEU 6:25"
 },
 {
 "start_ref": "05007001",
@@ -18925,6 +19111,18 @@
 "end_ref_usfm": "DEU 10:22"
 },
 {
+"start_ref": "05011001",
+"start_ref_usfm": "DEU 11:1",
+"end_ref": "05011012",
+"end_ref_usfm": "DEU 11:12"
+},
+{
+"start_ref": "05011022",
+"start_ref_usfm": "DEU 11:22",
+"end_ref": "05011032",
+"end_ref_usfm": "DEU 11:32"
+},
+{
 "start_ref": "05012001",
 "start_ref_usfm": "DEU 12:1",
 "end_ref": "05012014",
@@ -18935,6 +19133,12 @@
 "start_ref_usfm": "DEU 16:9",
 "end_ref": "05016017",
 "end_ref_usfm": "DEU 16:17"
+},
+{
+"start_ref": "05017014",
+"start_ref_usfm": "DEU 17:14",
+"end_ref": "05017020",
+"end_ref_usfm": "DEU 17:20"
 },
 {
 "start_ref": "05028015",
@@ -19118,7 +19322,7 @@
 {
 "id": "keyterm:Decree",
 "type": "keyterm",
-"confidence": 0.555,
+"confidence": 0.5592,
 "match_method": "scored",
 "preferred_label": "Decree"
 }
@@ -19354,6 +19558,30 @@
 "end_ref_usfm": "NUM 35:29"
 },
 {
+"start_ref": "05004001",
+"start_ref_usfm": "DEU 4:1",
+"end_ref": "05004008",
+"end_ref_usfm": "DEU 4:8"
+},
+{
+"start_ref": "05004009",
+"start_ref_usfm": "DEU 4:9",
+"end_ref": "05004014",
+"end_ref_usfm": "DEU 4:14"
+},
+{
+"start_ref": "05004032",
+"start_ref_usfm": "DEU 4:32",
+"end_ref": "05004040",
+"end_ref_usfm": "DEU 4:40"
+},
+{
+"start_ref": "05004041",
+"start_ref_usfm": "DEU 4:41",
+"end_ref": "05004049",
+"end_ref_usfm": "DEU 4:49"
+},
+{
 "start_ref": "05005001",
 "start_ref_usfm": "DEU 5:1",
 "end_ref": "05005005",
@@ -19364,6 +19592,24 @@
 "start_ref_usfm": "DEU 5:28",
 "end_ref": "05005033",
 "end_ref_usfm": "DEU 5:33"
+},
+{
+"start_ref": "05006001",
+"start_ref_usfm": "DEU 6:1",
+"end_ref": "05006009",
+"end_ref_usfm": "DEU 6:9"
+},
+{
+"start_ref": "05006010",
+"start_ref_usfm": "DEU 6:10",
+"end_ref": "05006019",
+"end_ref_usfm": "DEU 6:19"
+},
+{
+"start_ref": "05006020",
+"start_ref_usfm": "DEU 6:20",
+"end_ref": "05006025",
+"end_ref_usfm": "DEU 6:25"
 },
 {
 "start_ref": "05007001",
@@ -19384,6 +19630,18 @@
 "end_ref_usfm": "DEU 10:22"
 },
 {
+"start_ref": "05011001",
+"start_ref_usfm": "DEU 11:1",
+"end_ref": "05011012",
+"end_ref_usfm": "DEU 11:12"
+},
+{
+"start_ref": "05011022",
+"start_ref_usfm": "DEU 11:22",
+"end_ref": "05011032",
+"end_ref_usfm": "DEU 11:32"
+},
+{
 "start_ref": "05012001",
 "start_ref_usfm": "DEU 12:1",
 "end_ref": "05012014",
@@ -19394,6 +19652,12 @@
 "start_ref_usfm": "DEU 16:9",
 "end_ref": "05016017",
 "end_ref_usfm": "DEU 16:17"
+},
+{
+"start_ref": "05017014",
+"start_ref_usfm": "DEU 17:14",
+"end_ref": "05017020",
+"end_ref_usfm": "DEU 17:20"
 },
 {
 "start_ref": "05028015",
@@ -19628,6 +19892,12 @@
 "start_ref_usfm": "DEU 7:1",
 "end_ref": "05007011",
 "end_ref_usfm": "DEU 7:11"
+},
+{
+"start_ref": "05007012",
+"start_ref_usfm": "DEU 7:12",
+"end_ref": "05007016",
+"end_ref_usfm": "DEU 7:16"
 },
 {
 "start_ref": "07008022",
@@ -19905,6 +20175,12 @@
 "start_ref_usfm": "DEU 7:1",
 "end_ref": "05007011",
 "end_ref_usfm": "DEU 7:11"
+},
+{
+"start_ref": "05007012",
+"start_ref_usfm": "DEU 7:12",
+"end_ref": "05007016",
+"end_ref_usfm": "DEU 7:16"
 },
 {
 "start_ref": "07008022",
@@ -20270,6 +20546,12 @@
 "associations": {
 "passage": [
 {
+"start_ref": "05006001",
+"start_ref_usfm": "DEU 6:1",
+"end_ref": "05006009",
+"end_ref_usfm": "DEU 6:9"
+},
+{
 "start_ref": "05008011",
 "start_ref_usfm": "DEU 8:11",
 "end_ref": "05008020",
@@ -20314,6 +20596,12 @@
 "content": "<h3>Audio Content</h3>\n<p><a href='https://s3.amazonaws.com/cbbt-er.public/terms/audio/eng/t152/v2/vbr4.mp3'>mp3 file</a> (234 KB)</p>",
 "associations": {
 "passage": [
+{
+"start_ref": "05006001",
+"start_ref_usfm": "DEU 6:1",
+"end_ref": "05006009",
+"end_ref_usfm": "DEU 6:9"
+},
 {
 "start_ref": "05008011",
 "start_ref_usfm": "DEU 8:11",
@@ -21623,18 +21911,18 @@
 ],
 "acai": [
 {
-"id": "place:Phoenicia",
-"type": "place",
-"confidence": 0.6571,
-"match_method": "scored",
-"preferred_label": "Phoenicia"
-},
-{
 "id": "group:Phoenicia",
 "type": "group",
 "confidence": 0.6571,
 "match_method": "scored",
 "preferred_label": "Syrophoenicians"
+},
+{
+"id": "place:Phoenicia",
+"type": "place",
+"confidence": 0.6571,
+"match_method": "scored",
+"preferred_label": "Phoenicia"
 }
 ]
 }

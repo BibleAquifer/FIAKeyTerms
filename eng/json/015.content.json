@@ -138,16 +138,58 @@
 "end_ref_usfm": "NUM 30:16"
 },
 {
+"start_ref": "05001001",
+"start_ref_usfm": "DEU 1:1",
+"end_ref": "05001008",
+"end_ref_usfm": "DEU 1:8"
+},
+{
 "start_ref": "05001034",
 "start_ref_usfm": "DEU 1:34",
 "end_ref": "05001046",
 "end_ref_usfm": "DEU 1:46"
 },
 {
+"start_ref": "05002001",
+"start_ref_usfm": "DEU 2:1",
+"end_ref": "05002015",
+"end_ref_usfm": "DEU 2:15"
+},
+{
+"start_ref": "05004015",
+"start_ref_usfm": "DEU 4:15",
+"end_ref": "05004024",
+"end_ref_usfm": "DEU 4:24"
+},
+{
+"start_ref": "05004025",
+"start_ref_usfm": "DEU 4:25",
+"end_ref": "05004031",
+"end_ref_usfm": "DEU 4:31"
+},
+{
+"start_ref": "05006010",
+"start_ref_usfm": "DEU 6:10",
+"end_ref": "05006019",
+"end_ref_usfm": "DEU 6:19"
+},
+{
+"start_ref": "05006020",
+"start_ref_usfm": "DEU 6:20",
+"end_ref": "05006025",
+"end_ref_usfm": "DEU 6:25"
+},
+{
 "start_ref": "05007001",
 "start_ref_usfm": "DEU 7:1",
 "end_ref": "05007011",
 "end_ref_usfm": "DEU 7:11"
+},
+{
+"start_ref": "05007012",
+"start_ref_usfm": "DEU 7:12",
+"end_ref": "05007016",
+"end_ref_usfm": "DEU 7:16"
 },
 {
 "start_ref": "05008001",
@@ -174,10 +216,22 @@
 "end_ref_usfm": "DEU 10:22"
 },
 {
+"start_ref": "05011013",
+"start_ref_usfm": "DEU 11:13",
+"end_ref": "05011021",
+"end_ref_usfm": "DEU 11:21"
+},
+{
 "start_ref": "05013012",
 "start_ref_usfm": "DEU 13:12",
 "end_ref": "05013018",
 "end_ref_usfm": "DEU 13:18"
+},
+{
+"start_ref": "05019001",
+"start_ref_usfm": "DEU 19:1",
+"end_ref": "05019013",
+"end_ref_usfm": "DEU 19:13"
 },
 {
 "start_ref": "05028007",
@@ -711,16 +765,58 @@
 "end_ref_usfm": "NUM 30:16"
 },
 {
+"start_ref": "05001001",
+"start_ref_usfm": "DEU 1:1",
+"end_ref": "05001008",
+"end_ref_usfm": "DEU 1:8"
+},
+{
 "start_ref": "05001034",
 "start_ref_usfm": "DEU 1:34",
 "end_ref": "05001046",
 "end_ref_usfm": "DEU 1:46"
 },
 {
+"start_ref": "05002001",
+"start_ref_usfm": "DEU 2:1",
+"end_ref": "05002015",
+"end_ref_usfm": "DEU 2:15"
+},
+{
+"start_ref": "05004015",
+"start_ref_usfm": "DEU 4:15",
+"end_ref": "05004024",
+"end_ref_usfm": "DEU 4:24"
+},
+{
+"start_ref": "05004025",
+"start_ref_usfm": "DEU 4:25",
+"end_ref": "05004031",
+"end_ref_usfm": "DEU 4:31"
+},
+{
+"start_ref": "05006010",
+"start_ref_usfm": "DEU 6:10",
+"end_ref": "05006019",
+"end_ref_usfm": "DEU 6:19"
+},
+{
+"start_ref": "05006020",
+"start_ref_usfm": "DEU 6:20",
+"end_ref": "05006025",
+"end_ref_usfm": "DEU 6:25"
+},
+{
 "start_ref": "05007001",
 "start_ref_usfm": "DEU 7:1",
 "end_ref": "05007011",
 "end_ref_usfm": "DEU 7:11"
+},
+{
+"start_ref": "05007012",
+"start_ref_usfm": "DEU 7:12",
+"end_ref": "05007016",
+"end_ref_usfm": "DEU 7:16"
 },
 {
 "start_ref": "05008001",
@@ -747,10 +843,22 @@
 "end_ref_usfm": "DEU 10:22"
 },
 {
+"start_ref": "05011013",
+"start_ref_usfm": "DEU 11:13",
+"end_ref": "05011021",
+"end_ref_usfm": "DEU 11:21"
+},
+{
 "start_ref": "05013012",
 "start_ref_usfm": "DEU 13:12",
 "end_ref": "05013018",
 "end_ref_usfm": "DEU 13:18"
+},
+{
+"start_ref": "05019001",
+"start_ref_usfm": "DEU 19:1",
+"end_ref": "05019013",
+"end_ref_usfm": "DEU 19:13"
 },
 {
 "start_ref": "05028007",
@@ -1455,6 +1563,12 @@
 "end_ref_usfm": "DEU 12:28"
 },
 {
+"start_ref": "05018001",
+"start_ref_usfm": "DEU 18:1",
+"end_ref": "05018008",
+"end_ref_usfm": "DEU 18:8"
+},
+{
 "start_ref": "07006011",
 "start_ref_usfm": "JDG 6:11",
 "end_ref": "07006027",
@@ -1702,7 +1816,7 @@
 {
 "id": "keyterm:Offering",
 "type": "keyterm",
-"confidence": 0.645,
+"confidence": 0.6446,
 "match_method": "scored",
 "preferred_label": "Offering"
 }
@@ -2026,6 +2140,12 @@
 "start_ref_usfm": "DEU 12:15",
 "end_ref": "05012028",
 "end_ref_usfm": "DEU 12:28"
+},
+{
+"start_ref": "05018001",
+"start_ref_usfm": "DEU 18:1",
+"end_ref": "05018008",
+"end_ref_usfm": "DEU 18:8"
 },
 {
 "start_ref": "07006011",
@@ -5616,6 +5736,24 @@
 "end_ref_usfm": "NUM 36:13"
 },
 {
+"start_ref": "05004001",
+"start_ref_usfm": "DEU 4:1",
+"end_ref": "05004008",
+"end_ref_usfm": "DEU 4:8"
+},
+{
+"start_ref": "05004009",
+"start_ref_usfm": "DEU 4:9",
+"end_ref": "05004014",
+"end_ref_usfm": "DEU 4:14"
+},
+{
+"start_ref": "05004041",
+"start_ref_usfm": "DEU 4:41",
+"end_ref": "05004049",
+"end_ref_usfm": "DEU 4:49"
+},
+{
 "start_ref": "05005001",
 "start_ref_usfm": "DEU 5:1",
 "end_ref": "05005005",
@@ -5628,10 +5766,28 @@
 "end_ref_usfm": "DEU 5:33"
 },
 {
+"start_ref": "05006001",
+"start_ref_usfm": "DEU 6:1",
+"end_ref": "05006009",
+"end_ref_usfm": "DEU 6:9"
+},
+{
+"start_ref": "05006020",
+"start_ref_usfm": "DEU 6:20",
+"end_ref": "05006025",
+"end_ref_usfm": "DEU 6:25"
+},
+{
 "start_ref": "05007001",
 "start_ref_usfm": "DEU 7:1",
 "end_ref": "05007011",
 "end_ref_usfm": "DEU 7:11"
+},
+{
+"start_ref": "05007012",
+"start_ref_usfm": "DEU 7:12",
+"end_ref": "05007016",
+"end_ref_usfm": "DEU 7:16"
 },
 {
 "start_ref": "05008011",
@@ -5640,10 +5796,34 @@
 "end_ref_usfm": "DEU 8:20"
 },
 {
+"start_ref": "05011001",
+"start_ref_usfm": "DEU 11:1",
+"end_ref": "05011012",
+"end_ref_usfm": "DEU 11:12"
+},
+{
+"start_ref": "05011022",
+"start_ref_usfm": "DEU 11:22",
+"end_ref": "05011032",
+"end_ref_usfm": "DEU 11:32"
+},
+{
 "start_ref": "05012001",
 "start_ref_usfm": "DEU 12:1",
 "end_ref": "05012014",
 "end_ref_usfm": "DEU 12:14"
+},
+{
+"start_ref": "05016018",
+"start_ref_usfm": "DEU 16:18",
+"end_ref": "05017007",
+"end_ref_usfm": "DEU 17:7"
+},
+{
+"start_ref": "05017008",
+"start_ref_usfm": "DEU 17:8",
+"end_ref": "05017013",
+"end_ref_usfm": "DEU 17:13"
 },
 {
 "start_ref": "05030011",
@@ -5899,6 +6079,24 @@
 "end_ref_usfm": "NUM 36:13"
 },
 {
+"start_ref": "05004001",
+"start_ref_usfm": "DEU 4:1",
+"end_ref": "05004008",
+"end_ref_usfm": "DEU 4:8"
+},
+{
+"start_ref": "05004009",
+"start_ref_usfm": "DEU 4:9",
+"end_ref": "05004014",
+"end_ref_usfm": "DEU 4:14"
+},
+{
+"start_ref": "05004041",
+"start_ref_usfm": "DEU 4:41",
+"end_ref": "05004049",
+"end_ref_usfm": "DEU 4:49"
+},
+{
 "start_ref": "05005001",
 "start_ref_usfm": "DEU 5:1",
 "end_ref": "05005005",
@@ -5911,10 +6109,28 @@
 "end_ref_usfm": "DEU 5:33"
 },
 {
+"start_ref": "05006001",
+"start_ref_usfm": "DEU 6:1",
+"end_ref": "05006009",
+"end_ref_usfm": "DEU 6:9"
+},
+{
+"start_ref": "05006020",
+"start_ref_usfm": "DEU 6:20",
+"end_ref": "05006025",
+"end_ref_usfm": "DEU 6:25"
+},
+{
 "start_ref": "05007001",
 "start_ref_usfm": "DEU 7:1",
 "end_ref": "05007011",
 "end_ref_usfm": "DEU 7:11"
+},
+{
+"start_ref": "05007012",
+"start_ref_usfm": "DEU 7:12",
+"end_ref": "05007016",
+"end_ref_usfm": "DEU 7:16"
 },
 {
 "start_ref": "05008011",
@@ -5923,10 +6139,34 @@
 "end_ref_usfm": "DEU 8:20"
 },
 {
+"start_ref": "05011001",
+"start_ref_usfm": "DEU 11:1",
+"end_ref": "05011012",
+"end_ref_usfm": "DEU 11:12"
+},
+{
+"start_ref": "05011022",
+"start_ref_usfm": "DEU 11:22",
+"end_ref": "05011032",
+"end_ref_usfm": "DEU 11:32"
+},
+{
 "start_ref": "05012001",
 "start_ref_usfm": "DEU 12:1",
 "end_ref": "05012014",
 "end_ref_usfm": "DEU 12:14"
+},
+{
+"start_ref": "05016018",
+"start_ref_usfm": "DEU 16:18",
+"end_ref": "05017007",
+"end_ref_usfm": "DEU 17:7"
+},
+{
+"start_ref": "05017008",
+"start_ref_usfm": "DEU 17:8",
+"end_ref": "05017013",
+"end_ref_usfm": "DEU 17:13"
 },
 {
 "start_ref": "05030011",

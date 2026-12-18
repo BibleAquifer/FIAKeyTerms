@@ -29,7 +29,7 @@
 },
 "adaptation_notice": "<p><b>Familiarization, Internalization, Articulation (FIA) Key Terms</b> © 2025 Word Collective Released under CC BY-SA 4.0 license. <cite>Familiarization, Internalization, Articulation (FIA) Key Terms</cite> has been adapted in the following languages Tok Pisin, عربي, Français, हिंदी, Bahasa Indonesia, Português, Русский, Español, Kiswahili, 简体中文 from <cite>Familiarization, Internalization, Articulation (FIA)</cite> © 2025 Word Collective. Released under CC BY-SA 4.0 license by Mission Mutual</p>",
 "resource_code": "FIAKeyTerms",
-"date_created": "2026-12-07",
+"date_created": "2026-12-18",
 "language": "eng",
 "localizations": [
 "arb",
@@ -54,7 +54,7 @@
 "version": "1.0.0",
 "category": "source",
 "defaultLocale": "en",
-"dateCreated": "2026-12-07T10:22:19.935489"
+"dateCreated": "2026-12-18T10:14:16.025315"
 },
 "idAuthorities": {
 "aquifer": {
@@ -68,7 +68,7 @@
 "primary": {
 "aquifer": {
 "FIAKeyTerms": {
-"timestamp": "2026-12-07T10:22:19.935489"
+"timestamp": "2026-12-18T10:14:16.025315"
 }
 }
 },
@@ -100,7 +100,7 @@
 "ingredients": {
 "json/001.content.json": {
 "mimeType": "text/json",
-"size": 170968,
+"size": 171184,
 "scope": {
 "a": [
 "abba",
@@ -140,7 +140,7 @@
 },
 "json/002.content.json": {
 "mimeType": "text/json",
-"size": 160991,
+"size": 162333,
 "scope": {
 "b": [
 "Baal",
@@ -178,7 +178,7 @@
 },
 "json/003.content.json": {
 "mimeType": "text/json",
-"size": 256861,
+"size": 260835,
 "scope": {
 "c": [
 "Caesar",
@@ -236,7 +236,7 @@
 },
 "json/004.content.json": {
 "mimeType": "text/json",
-"size": 135861,
+"size": 136065,
 "scope": {
 "d": [
 "Dalmanutha",
@@ -280,7 +280,7 @@
 },
 "json/005.content.json": {
 "mimeType": "text/json",
-"size": 103718,
+"size": 103728,
 "scope": {
 "e": [
 "elder",
@@ -312,7 +312,7 @@
 },
 "json/006.content.json": {
 "mimeType": "text/json",
-"size": 139610,
+"size": 141158,
 "scope": {
 "f": [
 "faith",
@@ -354,7 +354,7 @@
 },
 "json/007.content.json": {
 "mimeType": "text/json",
-"size": 193947,
+"size": 193941,
 "scope": {
 "g": [
 "Gabriel",
@@ -396,7 +396,7 @@
 },
 "json/008.content.json": {
 "mimeType": "text/json",
-"size": 238304,
+"size": 238516,
 "scope": {
 "h": [
 "hades",
@@ -448,7 +448,7 @@
 },
 "json/009.content.json": {
 "mimeType": "text/json",
-"size": 87941,
+"size": 88597,
 "scope": {
 "i": [
 "I am",
@@ -472,7 +472,7 @@
 },
 "json/010.content.json": {
 "mimeType": "text/json",
-"size": 132150,
+"size": 135674,
 "scope": {
 "j": [
 "James",
@@ -500,7 +500,7 @@
 },
 "json/011.content.json": {
 "mimeType": "text/json",
-"size": 71937,
+"size": 71939,
 "scope": {
 "k": [
 "king",
@@ -514,7 +514,7 @@
 },
 "json/012.content.json": {
 "mimeType": "text/json",
-"size": 105093,
+"size": 105089,
 "scope": {
 "l": [
 "lament",
@@ -538,7 +538,7 @@
 },
 "json/013.content.json": {
 "mimeType": "text/json",
-"size": 83272,
+"size": 84374,
 "scope": {
 "m": [
 "magician",
@@ -564,7 +564,7 @@
 },
 "json/014.content.json": {
 "mimeType": "text/json",
-"size": 36825,
+"size": 37265,
 "scope": {
 "n": [
 "nation",
@@ -578,7 +578,7 @@
 },
 "json/015.content.json": {
 "mimeType": "text/json",
-"size": 135741,
+"size": 140141,
 "scope": {
 "o": [
 "oath",
@@ -614,7 +614,7 @@
 },
 "json/016.content.json": {
 "mimeType": "text/json",
-"size": 249695,
+"size": 254545,
 "scope": {
 "p": [
 "parable",
@@ -678,7 +678,7 @@
 },
 "json/018.content.json": {
 "mimeType": "text/json",
-"size": 79311,
+"size": 79537,
 "scope": {
 "r": [
 "rabbi",
@@ -704,7 +704,7 @@
 },
 "json/019.content.json": {
 "mimeType": "text/json",
-"size": 479730,
+"size": 485020,
 "scope": {
 "s": [
 "sabbath",
@@ -796,7 +796,7 @@
 },
 "json/020.content.json": {
 "mimeType": "text/json",
-"size": 142413,
+"size": 143519,
 "scope": {
 "t": [
 "tabernacle",
@@ -828,7 +828,7 @@
 },
 "json/021.content.json": {
 "mimeType": "text/json",
-"size": 29084,
+"size": 29524,
 "scope": {
 "v": [
 "vineyard",
@@ -842,7 +842,7 @@
 },
 "json/022.content.json": {
 "mimeType": "text/json",
-"size": 133450,
+"size": 134554,
 "scope": {
 "w": [
 "watchtower",
@@ -896,31 +896,31 @@
 },
 "md/008.content.md": {
 "mimeType": "text/markdown",
-"size": 68969
+"size": 69083
 },
 "md/009.content.md": {
 "mimeType": "text/markdown",
-"size": 24462
+"size": 24594
 },
 "md/003.content.md": {
 "mimeType": "text/markdown",
-"size": 73007
+"size": 73837
 },
 "md/004.content.md": {
 "mimeType": "text/markdown",
-"size": 40780
+"size": 40806
 },
 "md/011.content.md": {
 "mimeType": "text/markdown",
-"size": 16941
+"size": 17043
 },
 "md/016.content.md": {
 "mimeType": "text/markdown",
-"size": 79450
+"size": 80408
 },
 "md/020.content.md": {
 "mimeType": "text/markdown",
-"size": 44320
+"size": 44538
 },
 "md/017.content.md": {
 "mimeType": "text/markdown",
@@ -928,31 +928,31 @@
 },
 "md/010.content.md": {
 "mimeType": "text/markdown",
-"size": 38069
+"size": 38745
 },
 "md/005.content.md": {
 "mimeType": "text/markdown",
-"size": 30423
+"size": 30477
 },
 "md/002.content.md": {
 "mimeType": "text/markdown",
-"size": 45446
+"size": 45704
 },
 "md/021.content.md": {
 "mimeType": "text/markdown",
-"size": 8110
+"size": 8192
 },
 "md/012.content.md": {
 "mimeType": "text/markdown",
-"size": 27475
+"size": 27541
 },
 "md/015.content.md": {
 "mimeType": "text/markdown",
-"size": 40699
+"size": 41531
 },
 "md/007.content.md": {
 "mimeType": "text/markdown",
-"size": 50838
+"size": 50942
 },
 "md/023.content.md": {
 "mimeType": "text/markdown",
@@ -964,31 +964,31 @@
 },
 "md/006.content.md": {
 "mimeType": "text/markdown",
-"size": 49769
+"size": 50063
 },
 "md/001.content.md": {
 "mimeType": "text/markdown",
-"size": 48380
+"size": 48432
 },
 "md/014.content.md": {
 "mimeType": "text/markdown",
-"size": 9368
+"size": 9558
 },
 "md/013.content.md": {
 "mimeType": "text/markdown",
-"size": 27107
+"size": 27317
 },
 "md/022.content.md": {
 "mimeType": "text/markdown",
-"size": 30962
+"size": 31220
 },
 "md/019.content.md": {
 "mimeType": "text/markdown",
-"size": 140380
+"size": 141400
 },
 "md/018.content.md": {
 "mimeType": "text/markdown",
-"size": 24702
+"size": 24788
 },
 "docx/001.content.docx": {
 "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",

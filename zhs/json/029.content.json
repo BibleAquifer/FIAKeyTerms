@@ -703,6 +703,30 @@
 "end_ref_usfm": "NUM 14:25"
 },
 {
+"start_ref": "05004032",
+"start_ref_usfm": "DEU 4:32",
+"end_ref": "05004040",
+"end_ref_usfm": "DEU 4:40"
+},
+{
+"start_ref": "05006020",
+"start_ref_usfm": "DEU 6:20",
+"end_ref": "05006025",
+"end_ref_usfm": "DEU 6:25"
+},
+{
+"start_ref": "05007017",
+"start_ref_usfm": "DEU 7:17",
+"end_ref": "05007026",
+"end_ref_usfm": "DEU 7:26"
+},
+{
+"start_ref": "05011001",
+"start_ref_usfm": "DEU 11:1",
+"end_ref": "05011012",
+"end_ref_usfm": "DEU 11:12"
+},
+{
 "start_ref": "05012029",
 "start_ref_usfm": "DEU 12:29",
 "end_ref": "05013005",
@@ -1572,10 +1596,34 @@
 "end_ref_usfm": "DEU 10:11"
 },
 {
+"start_ref": "05017008",
+"start_ref_usfm": "DEU 17:8",
+"end_ref": "05017013",
+"end_ref_usfm": "DEU 17:13"
+},
+{
+"start_ref": "05017014",
+"start_ref_usfm": "DEU 17:14",
+"end_ref": "05017020",
+"end_ref_usfm": "DEU 17:20"
+},
+{
 "start_ref": "05018001",
 "start_ref_usfm": "DEU 18:1",
 "end_ref": "05018008",
 "end_ref_usfm": "DEU 18:8"
+},
+{
+"start_ref": "05019014",
+"start_ref_usfm": "DEU 19:14",
+"end_ref": "05019021",
+"end_ref_usfm": "DEU 19:21"
+},
+{
+"start_ref": "05020001",
+"start_ref_usfm": "DEU 20:1",
+"end_ref": "05020009",
+"end_ref_usfm": "DEU 20:9"
 },
 {
 "start_ref": "05021001",
@@ -1600,30 +1648,6 @@
 "start_ref_usfm": "JOS 4:15",
 "end_ref": "06005001",
 "end_ref_usfm": "JOS 5:1"
-},
-{
-"start_ref": "06006001",
-"start_ref_usfm": "JOS 6:1",
-"end_ref": "06006014",
-"end_ref_usfm": "JOS 6:14"
-},
-{
-"start_ref": "06006015",
-"start_ref_usfm": "JOS 6:15",
-"end_ref": "06006027",
-"end_ref_usfm": "JOS 6:27"
-},
-{
-"start_ref": "06008030",
-"start_ref_usfm": "JOS 8:30",
-"end_ref": "06008035",
-"end_ref_usfm": "JOS 8:35"
-},
-{
-"start_ref": "06014001",
-"start_ref_usfm": "JOS 14:1",
-"end_ref": "06014015",
-"end_ref_usfm": "JOS 14:15"
 }
 ],
 "resource": [],
@@ -1949,6 +1973,12 @@
 "end_ref_usfm": "DEU 12:28"
 },
 {
+"start_ref": "05018001",
+"start_ref_usfm": "DEU 18:1",
+"end_ref": "05018008",
+"end_ref_usfm": "DEU 18:8"
+},
+{
 "start_ref": "07006011",
 "start_ref_usfm": "JDG 6:11",
 "end_ref": "07006027",
@@ -2188,7 +2218,7 @@
 {
 "id": "keyterm:Offering",
 "type": "keyterm",
-"confidence": 0.645,
+"confidence": 0.6446,
 "match_method": "scored",
 "preferred_label": "奉献"
 }
